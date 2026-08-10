@@ -2,165 +2,215 @@
 <html lang="de"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Anmelden — vbv.agenticit.ch</title>
-<meta name="description" content="Lernplattform — Anmelden und weiterlernen.">
-<link rel="canonical" href="https://vbv.agenticit.ch/login.html">
+<title>Anmelden — Global Sana</title>
+<meta name="description" content="Lernplattform der Global Sana AG — Anmelden oder Konto erstellen.">
+<link rel="canonical" href="https://vbvglobalsana.agenticit.ch/login.html">
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#F7F8FA">
+<meta name="theme-color" content="#1770B7">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="vbv">
+<meta name="apple-mobile-web-app-title" content="Global Sana">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="vbv.agenticit.ch">
-<meta property="og:title" content="Anmelden — vbv.agenticit.ch">
-<meta property="og:description" content="Herzlich willkommen auf deiner Lernplattform.">
-<meta property="og:url" content="https://vbv.agenticit.ch/login.html">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="Global Sana Lernplattform">
+<meta property="og:title" content="Anmelden — Global Sana">
+<meta property="og:description" content="Lernplattform für die VBV-Prüfung — klar, flexibel, persönlich begleitet.">
+<meta property="og:url" content="https://vbvglobalsana.agenticit.ch/login.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F7F8FA;--card:#FFFFFF;--panel:#F3F4F8;--line:#ECEEF3;
-  --ink:#141824;--muted:#8A90A2;--lime:#8FE05A;--lime-hover:#9BE86D;--lime-ink:#122400;
-  --accent:#18824c;--signal:#18824c;--bad:#E5484D;
-  --r:22px;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);
-  --shadow:0 8px 28px rgba(20,24,60,.06);
+  --bg:#F5F8FC;--card:#FFFFFF;--panel:#EEF3F9;--line:#D5E2F0;
+  --ink:#1F2430;--muted:#5C6675;--primary:#1770B7;--accent:#9EBB27;
+  --accent-ink:#1a2a00;--bad:#D14343;
+  --r:20px;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);
+  --shadow:0 22px 55px rgba(23,112,183,.14);
+  --font:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
 body{
-  margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;
-  min-height:100svh;display:flex;flex-direction:column;
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  -webkit-font-smoothing:antialiased;min-height:100svh;display:flex;flex-direction:column;
   padding-top:var(--safe-t);padding-bottom:var(--safe-b);
 }
-a{text-decoration:none}
-h1,h2{margin:0;letter-spacing:-.4px}
+a{color:var(--primary);text-decoration:none;font-weight:700}
+a:hover{text-decoration:underline}
+h1,h2,h3{margin:0;letter-spacing:-.03em}
 
-.page{position:relative;flex:1;display:flex;flex-direction:column;background:var(--bg)}
-.wrap{position:relative;z-index:1;width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
+.page{
+  position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden;
+  background:
+    radial-gradient(1200px 600px at 8% -10%, rgba(23,112,183,.14), transparent 55%),
+    radial-gradient(900px 500px at 100% 10%, rgba(158,187,39,.16), transparent 50%),
+    linear-gradient(180deg, #F7FAFD 0%, var(--bg) 45%, #EEF4FA 100%);
+}
+.page::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M60 0v120M0 60h120' stroke='%231770B7' stroke-opacity='.04' stroke-width='1'/%3E%3C/svg%3E");
+}
+.wrap{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;padding:0 20px;flex:1;display:flex;flex-direction:column}
 
-.nav{display:flex;align-items:center;gap:12px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink)}
+.nav{display:flex;align-items:center;gap:12px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
 #topBrand{visibility:hidden}
 #topBrand.brand-ready,html.brand-ready #topBrand{visibility:visible}
-.brand b{font-size:16px;font-weight:800}
-.brand b .sig{color:var(--accent)}
-.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500}
-.brand-logo{display:none;height:52px;width:auto;max-width:min(320px,72vw);object-fit:contain}
+.brand b{font-size:17px;font-weight:800}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;margin-top:1px}
+.brand-logo{display:none;height:48px;width:auto;max-width:min(280px,68vw);object-fit:contain}
 .brand.has-logo .brand-logo{display:block}
 .brand.has-logo .brand-text{display:none}
-.brand.has-logo{gap:0}
 .nav .sp{margin-left:auto}
-.btn-ghost{
-  border:0;background:var(--panel);color:var(--ink);font-weight:700;font-size:13px;
-  padding:10px 14px;border-radius:14px;
+.nav-pill{
+  border:0;background:rgba(23,112,183,.08);color:var(--primary);font:inherit;font-weight:750;font-size:13px;
+  padding:10px 14px;border-radius:999px;cursor:pointer;text-decoration:none;
 }
+.nav-pill:hover{background:rgba(23,112,183,.14);text-decoration:none}
 
 .stage{
-  flex:1;display:grid;align-items:center;gap:28px;
-  grid-template-columns:1.1fr .9fr;padding:12px 0 28px;
+  flex:1;display:grid;align-items:center;gap:40px;
+  grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);
+  padding:18px 0 36px;
+  animation:rise .55s ease both;
 }
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
 .copy{min-width:0}
 .eyebrow{
-  display:inline-block;background:rgba(143,224,90,.18);color:#122400;
-  border-radius:999px;padding:6px 12px;
-  font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(23,112,183,.09);color:var(--primary);
+  border-radius:999px;padding:7px 12px;
+  font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
 }
 .copy h1{
-  margin-top:14px;font-size:clamp(28px,3.8vw,40px);font-weight:800;
-  line-height:1.12;letter-spacing:-1px;color:var(--ink);max-width:16ch;
+  margin-top:16px;font-size:clamp(30px,4.2vw,46px);font-weight:800;
+  line-height:1.08;color:var(--ink);max-width:14ch;
 }
-.copy h1 em{font-style:normal;color:var(--accent);font-weight:800}
-.lead{margin:12px 0 0;max-width:40ch;font-size:15px;font-weight:500;line-height:1.55;color:var(--muted)}
-.points{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
-.points li{display:flex;gap:9px;font-size:14px;font-weight:600;color:var(--ink);line-height:1.35}
-.chk{
-  width:20px;height:20px;margin-top:1px;border-radius:8px;flex:0 0 auto;
-  background:rgba(143,224,90,.22);color:#122400;display:grid;place-items:center;font-size:11px;font-weight:800;
+.copy h1 em{font-style:normal;color:var(--primary)}
+.lead{
+  margin:14px 0 0;max-width:38ch;font-size:16px;font-weight:500;line-height:1.55;color:var(--muted);
 }
 
-.card{
-  background:var(--card);color:var(--ink);border:0;
-  border-radius:var(--r);padding:24px 22px 20px;
-  box-shadow:var(--shadow);
+.features{margin:28px 0 0;display:grid;gap:18px}
+.feature{display:grid;gap:8px}
+.feature h2{
+  font-size:15px;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:10px;
 }
-.card h2{font-size:22px;font-weight:800;color:var(--ink)}
-.card .csub{color:var(--muted);margin:4px 0 12px;font-size:14px;font-weight:500}
-label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:var(--ink)}
+.feature h2 .dot{
+  width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto;
+  box-shadow:0 0 0 4px rgba(158,187,39,.18);
+}
+.feature ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.feature li{
+  display:flex;gap:10px;align-items:flex-start;
+  font-size:14px;font-weight:600;line-height:1.4;color:var(--ink);
+}
+.feature li .chk{
+  width:18px;height:18px;margin-top:1px;border-radius:6px;flex:0 0 auto;
+  background:rgba(158,187,39,.18);color:#3d5200;
+  display:grid;place-items:center;font-size:11px;font-weight:800;
+}
+
+.highlights{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.highlights li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:8px 12px;font-size:12.5px;font-weight:700;color:var(--ink);
+  box-shadow:0 4px 14px rgba(23,112,183,.04);
+}
+
+/* Auth panel */
+.auth{
+  background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);
+  border:1px solid rgba(23,112,183,.14);overflow:hidden;
+  animation:rise .65s .08s ease both;
+  position:relative;
+}
+.auth::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));
+}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);padding:6px;gap:4px}
+.tab{
+  border:0;background:transparent;color:var(--muted);font:inherit;font-weight:800;font-size:14px;
+  padding:12px 10px;border-radius:14px;cursor:pointer;min-height:46px;
+}
+.tab[aria-selected="true"]{
+  background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(20,40,80,.08);
+}
+.panel{display:none;padding:22px 22px 20px}
+.panel.active{display:block}
+.panel h2{font-size:22px;font-weight:800}
+.panel .csub{color:var(--muted);margin:4px 0 14px;font-size:13.5px;font-weight:500;line-height:1.45}
+.note{
+  background:rgba(23,112,183,.07);color:var(--primary);border-radius:12px;
+  padding:10px 12px;font-size:12.5px;font-weight:650;line-height:1.4;margin:0 0 12px;
+}
+label{display:block;font-size:13px;font-weight:750;margin:12px 0 6px;color:var(--ink)}
+.opt{color:var(--muted);font-weight:500}
 input{
-  width:100%;padding:13px 14px;border:0;border-radius:14px;
+  width:100%;padding:13px 14px;border:1px solid transparent;border-radius:14px;
   font-size:16px;font-family:inherit;background:var(--panel);color:var(--ink);
 }
-input:focus{outline:none;background:#fff;box-shadow:0 0 0 3px rgba(143,224,90,.35)}
+input:focus{outline:none;background:#fff;border-color:rgba(23,112,183,.35);box-shadow:0 0 0 3px rgba(23,112,183,.12)}
+input[readonly]{opacity:.75}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 button.go{
-  width:100%;margin-top:16px;background:var(--lime);color:var(--lime-ink);
+  width:100%;margin-top:16px;background:var(--accent);color:var(--accent-ink);
   border:0;padding:14px 18px;border-radius:16px;font-size:15px;font-weight:800;
-  cursor:pointer;font-family:inherit;min-height:50px;
+  cursor:pointer;font-family:inherit;min-height:52px;transition:transform .15s ease, filter .15s ease;
 }
-button.go:hover{background:var(--lime-hover)}
-button.go:disabled{opacity:.6;cursor:default}
-.err{color:var(--bad);font-size:13px;margin-top:10px;min-height:18px}
-.alt{text-align:center;margin-top:14px;font-size:13px;color:var(--muted);font-weight:500;line-height:1.4}
-.alt a{color:var(--accent);font-weight:700}
+button.go:hover{filter:brightness(1.04)}
+button.go:active{transform:scale(.985)}
+button.go:disabled{opacity:.6;cursor:default;transform:none}
+.err{color:var(--bad);font-size:13px;margin-top:10px;min-height:18px;font-weight:600}
+.legal{display:block;margin-top:12px;font-size:11.5px;line-height:1.45;color:var(--muted);font-weight:500}
+.legal a{font-weight:700}
+.alt{text-align:center;margin-top:14px;font-size:13px;color:var(--muted);font-weight:500}
+.alt button{
+  border:0;background:none;color:var(--primary);font:inherit;font-weight:800;cursor:pointer;padding:0;
+}
 
-.more{
-  margin:14px 0 0;border:0;border-radius:16px;
-  background:var(--card);box-shadow:var(--shadow);overflow:hidden;
+.trust{
+  display:flex;flex-wrap:wrap;gap:8px 14px;padding:0 0 22px;
+  color:var(--muted);font-size:12px;font-weight:650;
 }
-.more>summary{
-  list-style:none;cursor:pointer;padding:14px 16px;font-size:14px;font-weight:700;
-  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:10px;
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust i{
+  font-style:normal;width:18px;height:18px;border-radius:6px;
+  background:rgba(23,112,183,.1);color:var(--primary);
+  display:grid;place-items:center;font-size:10px;font-weight:800;
 }
-.more>summary::-webkit-details-marker{display:none}
-.more>summary::after{content:"▾";opacity:.5;font-size:12px}
-.more[open]>summary::after{transform:rotate(180deg)}
-.more-body{padding:0 16px 16px}
 
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 0 22px}
-.tcard{
-  border:0;background:var(--card);box-shadow:var(--shadow);
-  border-radius:16px;padding:14px 12px;text-align:center;
-}
-.tcard .ic{
-  width:28px;height:28px;margin:0 auto;border-radius:10px;
-  background:rgba(143,224,90,.2);color:#122400;display:grid;place-items:center;font-size:10px;font-weight:800;
-}
-.tcard b{display:block;margin-top:8px;font-size:12.5px;font-weight:800;color:var(--ink)}
-.tcard span{display:block;margin-top:2px;font-size:11px;color:var(--muted);font-weight:500}
-
-footer{position:relative;z-index:1;border-top:1px solid var(--line);background:var(--bg)}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);background:rgba(255,255,255,.55);backdrop-filter:blur(8px)}
 .fin{
-  max-width:1080px;margin:0 auto;padding:14px 18px calc(14px + var(--safe-b));
-  display:flex;gap:12px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px;
+  max-width:1120px;margin:0 auto;padding:14px 20px calc(14px + var(--safe-b));
+  display:flex;gap:12px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px;font-weight:600;
 }
-.fin a{color:var(--muted);font-weight:600}
+.fin a{color:var(--muted);font-weight:700}
 .fin a:hover{color:var(--ink)}
 .fin .brandf{font-weight:800;color:var(--ink)}
-.fin .brandf .sig{color:var(--accent)}
 
-@media(max-width:860px){
-  .stage{grid-template-columns:1fr;gap:16px;padding:6px 0 18px;align-items:start}
-  .card{order:-1}
-  .copy{order:0}
-  .copy .desk-only{display:none}
-  .copy h1{font-size:26px;max-width:none;margin-top:12px}
-  .lead-short{margin:8px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
-  .login-body{margin:14px 0 0;display:flex;flex-direction:column;gap:16px}
-  .login-sec{margin:0}
-  .login-sec h2{margin:0 0 6px;font-size:16px;font-weight:750;color:var(--ink);letter-spacing:-.01em;line-height:1.3}
-  .login-body .lead,.login-sec p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
-  .login-wish{color:var(--ink)!important;font-weight:600}
-  .copy h1{font-size:clamp(26px,3.2vw,34px);line-height:1.18}
-  .trust-wrap{order:1;padding-bottom:12px}
-  .trust{grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:900px){
+  .stage{grid-template-columns:1fr;gap:22px;padding:8px 0 24px;align-items:start}
+  .auth{order:-1}
+  .copy h1{font-size:clamp(28px,8vw,36px);max-width:none}
+  .lead{font-size:15px;max-width:none}
+  .features{margin-top:20px;gap:16px}
+  .highlights{margin-top:16px}
   .brand small{display:none}
-  .nav{padding:12px 0}
+  .nav{padding:12px 0 4px}
+  .panel{padding:18px 16px 16px}
+  .two{grid-template-columns:1fr}
 }
-@media(min-width:861px){
-  .lead-short,.more.mobile-more{display:none}
+@media(max-width:420px){
+  .wrap{padding:0 14px}
+  .tabs{padding:5px}
+  .tab{font-size:13px;padding:11px 8px}
 }
-@media(max-width:480px){
-  .fin span:nth-child(2){width:100%;order:3;line-height:1.4}
+@media(prefers-reduced-motion:reduce){
+  .stage,.auth{animation:none}
 }
 </style></head>
 <body>
@@ -170,101 +220,117 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:v
     <header class="nav">
       <a class="brand" id="topBrand" href="/login.html">
         <img class="brand-logo" id="topBrandLogo" alt="">
-        <span class="brand-text" id="topBrandText"><b id="topBrandName">vbv<span class="sig">.agenticit.ch</span></b><small id="topBrandClaim">by AgenticIT</small></span>
+        <span class="brand-text" id="topBrandText"><b id="topBrandName">Global Sana</b><small id="topBrandClaim">Lernplattform</small></span>
       </a>
       <span class="sp"></span>
-      <a class="btn-ghost" id="navReg" href="/register.html">Konto erstellen</a>
+      <button type="button" class="nav-pill" id="navReg" data-tab="register">Konto erstellen</button>
     </header>
 
     <div class="stage">
       <div class="copy" id="loginCopy">
-        <span class="eyebrow" id="loginEyebrow">Lernplattform</span>
-        <h1 id="loginTitle">Herzlich willkommen <em id="loginEmphasis">auf deiner Lernplattform</em></h1>
-        <p class="lead-short" id="loginLead">Für dich eingerichtet — klar, flexibel und persönlich begleitet.</p>
-        <div class="login-body desk-only" id="loginBody">
-          <section class="login-sec" id="loginSec1">
-            <h2 id="loginH21">Dein intelligenter Begleiter für mehr Fokus</h2>
-            <p id="loginP1">Hier lernst du mit kurzen Lektionen, Übungen und einem Coach an deiner Seite — dann, wenn es für dich passt.</p>
-          </section>
-          <section class="login-sec" id="loginSec2" hidden>
-            <h2 id="loginH22"></h2>
-            <p id="loginP2"></p>
-          </section>
-          <section class="login-sec" id="loginSec3" hidden>
-            <h2 id="loginH23"></h2>
-            <p id="loginP3"></p>
-          </section>
-          <p class="lead login-wish" id="loginWish" hidden></p>
-        </div>
-        <ul class="points desk-only" id="loginPoints">
-          <li><span class="chk">&#10003;</span><span>Individueller Coach an deiner Seite</span></li>
-          <li><span class="chk">&#10003;</span><span>Lernen im eigenen Rhythmus</span></li>
-          <li><span class="chk">&#10003;</span><span>Hilfe bei Fach- und Technikfragen</span></li>
-        </ul>
-        <details class="more mobile-more">
-          <summary>Mehr erfahren</summary>
-          <div class="more-body" id="loginMoreBody">
-            <section class="login-sec" id="loginSec1m">
-              <h2 id="loginH21m">Dein intelligenter Begleiter für mehr Fokus</h2>
-              <p id="loginP1m">Hier lernst du mit kurzen Lektionen, Übungen und einem Coach an deiner Seite.</p>
-            </section>
-            <section class="login-sec" id="loginSec2m" hidden>
-              <h2 id="loginH22m"></h2>
-              <p id="loginP2m"></p>
-            </section>
-            <section class="login-sec" id="loginSec3m" hidden>
-              <h2 id="loginH23m"></h2>
-              <p id="loginP3m"></p>
-            </section>
-            <p class="lead" id="loginWishm" hidden></p>
-            <ul class="points" id="loginPointsM">
-              <li><span class="chk">&#10003;</span><span>Individueller Coach an deiner Seite</span></li>
-              <li><span class="chk">&#10003;</span><span>Lernen im eigenen Rhythmus</span></li>
-              <li><span class="chk">&#10003;</span><span>Hilfe bei Fach- und Technikfragen</span></li>
+        <span class="eyebrow" id="loginEyebrow">Global Sana AG</span>
+        <h1 id="loginTitle">Lernplattform für deine VBV-Prüfung</h1>
+        <p class="lead" id="loginLead">Klar strukturiert, mobil nutzbar und mit persönlichem Coach — für dich und dein Team.</p>
+
+        <div class="features" id="loginFeatures">
+          <section class="feature" id="loginSec1">
+            <h2><span class="dot" aria-hidden="true"></span><span id="loginH21">Fokus statt Frontalunterricht</span></h2>
+            <ul id="loginP1">
+              <li><span class="chk">✓</span><span>Intuitive Bedienung ohne Umwege</span></li>
+              <li><span class="chk">✓</span><span>Persönlicher KI-Coach an deiner Seite</span></li>
+              <li><span class="chk">✓</span><span>Keine unnötigen Fahrzeiten</span></li>
             </ul>
-          </div>
-        </details>
+          </section>
+          <section class="feature" id="loginSec2">
+            <h2><span class="dot" aria-hidden="true"></span><span id="loginH22">Flexibel in deinem Rhythmus</span></h2>
+            <ul id="loginP2">
+              <li><span class="chk">✓</span><span>Lernen wann und wo du willst</span></li>
+              <li><span class="chk">✓</span><span>Inhalte auch unterwegs als Audio</span></li>
+              <li><span class="chk">✓</span><span>Coach zeigt, wo Vertiefung lohnt</span></li>
+            </ul>
+          </section>
+          <section class="feature" id="loginSec3">
+            <h2><span class="dot" aria-hidden="true"></span><span id="loginH23">Starkes Team im Rücken</span></h2>
+            <ul id="loginP3">
+              <li><span class="chk">✓</span><span>Fachfragen an Führung &amp; Verkaufsleitung</span></li>
+              <li><span class="chk">✓</span><span>IT-Support per Telefon oder Bildschirm</span></li>
+              <li><span class="chk">✓</span><span>Viel Erfolg auf deinem Lernweg</span></li>
+            </ul>
+          </section>
+        </div>
+
+        <ul class="highlights" id="loginPoints">
+          <li>Kurze Lektionen &amp; Übungen</li>
+          <li>Nullserien wie in der Prüfung</li>
+          <li>Für Firmen &amp; Mitarbeitende</li>
+        </ul>
       </div>
 
-      <div class="card" id="login">
-        <h2>Anmelden</h2>
-        <p class="csub">Zugang zu deinem Kurs.</p>
-        <label for="user">Benutzername oder E-Mail</label>
-        <input id="user" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="z. B. name@firma.ch" enterkeyhint="next">
-        <label for="pw">Passwort</label>
-        <input id="pw" type="password" autocomplete="current-password" placeholder="Passwort" enterkeyhint="go">
-        <button class="go" id="go" type="button">Anmelden</button>
-        <div class="err" id="err" role="alert"></div>
-        <div class="alt" id="regHint">Noch kein Konto? <a href="/register.html">Jetzt registrieren</a></div>
-      </div>
+      <aside class="auth" aria-label="Zugang">
+        <div class="tabs" role="tablist" aria-label="Zugang wählen">
+          <button type="button" class="tab" role="tab" id="tabLogin" aria-controls="panelLogin" aria-selected="true" data-tab="login">Anmelden</button>
+          <button type="button" class="tab" role="tab" id="tabRegister" aria-controls="panelRegister" aria-selected="false" data-tab="register">Registrieren</button>
+        </div>
+
+        <div class="panel active" id="panelLogin" role="tabpanel" aria-labelledby="tabLogin">
+          <h2>Anmelden</h2>
+          <p class="csub">Zugang zu deiner Lernplattform.</p>
+          <label for="user">Benutzername oder E-Mail</label>
+          <input id="user" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="z. B. name@globalsana.ch" enterkeyhint="next">
+          <label for="pw">Passwort</label>
+          <input id="pw" type="password" autocomplete="current-password" placeholder="Passwort" enterkeyhint="go">
+          <button class="go" id="go" type="button">Anmelden</button>
+          <div class="err" id="err" role="alert"></div>
+          <div class="alt">Noch kein Konto? <button type="button" data-tab="register">Jetzt registrieren</button></div>
+        </div>
+
+        <div class="panel" id="panelRegister" role="tabpanel" aria-labelledby="tabRegister" hidden>
+          <h2>Konto erstellen</h2>
+          <p class="csub" id="regSub">Für Mitarbeitende und Firmen — in wenigen Schritten startklar.</p>
+          <div class="note" id="inviteNote" hidden>Konten entstehen per Einladung. Firmen-Admins erhalten Links für ihre Mitarbeitenden — Code hier einfügen oder Link öffnen.</div>
+          <div id="inviteFieldWrap" hidden>
+            <label for="inviteCode">Einladungscode <span class="opt">(falls vorhanden)</span></label>
+            <input id="inviteCode" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Code aus der Einladungs-E-Mail">
+          </div>
+          <div class="two">
+            <div>
+              <label for="firstName">Vorname</label>
+              <input id="firstName" autocomplete="given-name" placeholder="Vorname">
+            </div>
+            <div>
+              <label for="lastName">Name</label>
+              <input id="lastName" autocomplete="family-name" placeholder="Nachname">
+            </div>
+          </div>
+          <label for="email">E-Mail</label>
+          <input id="email" type="email" autocomplete="email" placeholder="du@firma.ch">
+          <label for="phone">Telefon</label>
+          <input id="phone" type="tel" autocomplete="tel" placeholder="+41 …">
+          <label for="company">Firma <span class="opt">(optional)</span></label>
+          <input id="company" autocomplete="organization" placeholder="Global Sana AG">
+          <label for="regPw">Passwort</label>
+          <input id="regPw" type="password" autocomplete="new-password" placeholder="mindestens 8 Zeichen">
+          <button class="go" id="regGo" type="button">Konto erstellen</button>
+          <div class="err" id="regErr" role="alert"></div>
+          <span class="legal">Mit der Registrierung akzeptierst du die <a href="/agb.html">AGB</a> und die <a href="/datenschutz.html">Datenschutzerklärung</a>.</span>
+          <div class="alt">Schon ein Konto? <button type="button" data-tab="login">Anmelden</button></div>
+        </div>
+      </aside>
     </div>
 
-    <div class="trust-wrap">
-      <div class="trust desk-only" aria-label="Vertrauen">
-        <div class="tcard"><div class="ic">CH</div><b>Schweizer Server</b><span>Lokale Infrastruktur</span></div>
-        <div class="tcard"><div class="ic">DSG</div><b>DSG-konform</b><span>Schweizer Datenschutz</span></div>
-        <div class="tcard"><div class="ic">SSL</div><b>SSL-verschlüsselt</b><span>Sichere Verbindung</span></div>
-        <div class="tcard"><div class="ic">INV</div><b>Nur per Einladung</b><span>Geschlossener Zugang</span></div>
-      </div>
-      <details class="more mobile-more">
-        <summary>Sicherheit &amp; Hosting</summary>
-        <div class="more-body">
-          <div class="trust" style="padding:0">
-            <div class="tcard"><div class="ic">CH</div><b>Schweizer Server</b><span>Lokale Infrastruktur</span></div>
-            <div class="tcard"><div class="ic">DSG</div><b>DSG-konform</b><span>Schweizer Datenschutz</span></div>
-            <div class="tcard"><div class="ic">SSL</div><b>SSL-verschlüsselt</b><span>Sichere Verbindung</span></div>
-            <div class="tcard"><div class="ic">INV</div><b>Nur per Einladung</b><span>Geschlossener Zugang</span></div>
-          </div>
-        </div>
-      </details>
+    <div class="trust" aria-label="Vertrauen">
+      <span><i>CH</i> Schweizer Server</span>
+      <span><i>DSG</i> Datenschutz</span>
+      <span><i>SSL</i> Verschlüsselt</span>
+      <span id="trustInvite"><i>✓</i> Sicherer Zugang</span>
     </div>
   </div>
 </div>
 
 <footer>
   <div class="fin">
-    <span class="brandf">Agentic<span class="sig">IT</span></span>
-    <span>Made by <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a> in Switzerland · © <span id="yr"></span></span>
+    <span class="brandf" id="footBrand">Global Sana</span>
+    <span id="footLine">Powered by <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a> · © <span id="yr"></span></span>
     <a href="/agb.html">AGB</a>
     <a href="/datenschutz.html">Datenschutz</a>
     <a href="/kontakt.html">Kontakt</a>
@@ -274,6 +340,55 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:v
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
 
+var INVITE_ONLY = true;
+var INVITE_TOKEN = '';
+
+function splitBullets(raw){
+  var t = String(raw == null ? '' : raw).trim();
+  if(!t) return [];
+  if(t.indexOf('|') >= 0){
+    return t.split('|').map(function(x){ return x.trim(); }).filter(Boolean);
+  }
+  // Fallback: Sätze in kurze Punkte zerlegen
+  return t.split(/(?<=[.!?])\s+/).map(function(x){ return x.trim(); }).filter(function(x){ return x.length > 8; }).slice(0, 4);
+}
+function setBullets(ulId, raw){
+  var ul = document.getElementById(ulId);
+  if(!ul) return [];
+  var parts = splitBullets(raw);
+  if(!parts.length){
+    ul.innerHTML = '';
+    return [];
+  }
+  ul.innerHTML = parts.map(function(){
+    return '<li><span class="chk">✓</span><span></span></li>';
+  }).join('');
+  var spans = ul.querySelectorAll('li > span:last-child');
+  parts.forEach(function(p, i){ if(spans[i]) spans[i].textContent = p; });
+  return parts;
+}
+function setFeature(secId, hId, ulId, heading, body){
+  var sec = document.getElementById(secId);
+  var h = document.getElementById(hId);
+  var ht = String(heading == null ? '' : heading).trim();
+  var parts = setBullets(ulId, body);
+  if(!ht && !parts.length){
+    if(sec) sec.hidden = true;
+    return;
+  }
+  if(sec) sec.hidden = false;
+  if(h) h.textContent = ht || h.textContent;
+}
+function setHighlights(id, pipe){
+  var ul = document.getElementById(id);
+  if(!ul) return;
+  var parts = String(pipe || '').split('|').map(function(x){ return x.trim(); }).filter(Boolean);
+  if(!parts.length){ ul.hidden = true; return; }
+  ul.hidden = false;
+  ul.innerHTML = parts.map(function(){ return '<li></li>'; }).join('');
+  var lis = ul.querySelectorAll('li');
+  parts.forEach(function(p, i){ if(lis[i]) lis[i].textContent = p; });
+}
 function setTxt(id, text){
   var el = document.getElementById(id);
   if(!el) return;
@@ -282,94 +397,53 @@ function setTxt(id, text){
   el.hidden = false;
   el.textContent = t;
 }
-function setPoints(id, pipe){
-  var ul = document.getElementById(id);
-  if(!ul) return;
-  var parts = String(pipe || '').split('|').map(function(x){ return x.trim(); }).filter(Boolean);
-  if(!parts.length){ ul.hidden = true; ul.innerHTML = ''; return; }
-  ul.hidden = false;
-  ul.innerHTML = parts.map(function(){
-    return '<li><span class="chk">&#10003;</span><span></span></li>';
-  }).join('');
-  var spans = ul.querySelectorAll('li > span:last-child');
-  parts.forEach(function(p, i){ if(spans[i]) spans[i].textContent = p; });
-}
-function setSec(secId, hId, pId, heading, body){
-  var sec = document.getElementById(secId);
-  var h = document.getElementById(hId);
-  var p = document.getElementById(pId);
-  var ht = (heading == null ? '' : String(heading)).trim();
-  var bt = (body == null ? '' : String(body)).trim();
-  if(!ht && !bt){
-    if(sec) sec.hidden = true;
-    if(h) h.textContent = '';
-    if(p) p.textContent = '';
-    return;
-  }
-  if(sec) sec.hidden = false;
-  if(h){ h.textContent = ht; h.hidden = !ht; }
-  if(p){ p.textContent = bt; p.hidden = !bt; }
-}
 function applyLoginCopy(b){
-  if(!b || !b.login_title) return;
+  if(!b) return;
   setTxt('loginEyebrow', b.login_eyebrow || b.name || '');
   var title = document.getElementById('loginTitle');
-  if(title){
+  if(title && (b.login_title || b.login_emphasis)){
     var main = String(b.login_title || '').trim();
     var emph = String(b.login_emphasis || '').trim();
     title.textContent = '';
     title.appendChild(document.createTextNode(main + (emph ? ' ' : '')));
     if(emph){
       var emEl = document.createElement('em');
-      emEl.id = 'loginEmphasis';
       emEl.textContent = emph;
       title.appendChild(emEl);
     }
   }
   setTxt('loginLead', b.login_lead);
-  setSec('loginSec1', 'loginH21', 'loginP1', b.login_h2_1, b.login_p1);
-  setSec('loginSec2', 'loginH22', 'loginP2', b.login_h2_2, b.login_p2);
-  setSec('loginSec3', 'loginH23', 'loginP3', b.login_h2_3, b.login_p3);
-  setSec('loginSec1m', 'loginH21m', 'loginP1m', b.login_h2_1, b.login_p1 || b.login_lead);
-  setSec('loginSec2m', 'loginH22m', 'loginP2m', b.login_h2_2, b.login_p2);
-  setSec('loginSec3m', 'loginH23m', 'loginP3m', b.login_h2_3, b.login_p3);
-  setTxt('loginWish', b.login_wish);
-  setTxt('loginWishm', b.login_wish);
-  setPoints('loginPoints', b.login_points);
-  setPoints('loginPointsM', b.login_points);
+  setFeature('loginSec1', 'loginH21', 'loginP1', b.login_h2_1, b.login_p1);
+  setFeature('loginSec2', 'loginH22', 'loginP2', b.login_h2_2, b.login_p2);
+  setFeature('loginSec3', 'loginH23', 'loginP3', b.login_h2_3, b.login_p3);
+  setHighlights('loginPoints', b.login_points);
   var og = document.querySelector('meta[property="og:description"]');
   var desc = document.querySelector('meta[name="description"]');
-  var d = (b.login_p1 || b.login_lead || b.login_title || ('Lernplattform von ' + (b.name || ''))).slice(0, 160);
+  var d = (b.login_lead || b.login_title || ('Lernplattform von ' + (b.name || ''))).slice(0, 160);
   if(og) og.setAttribute('content', d);
   if(desc) desc.setAttribute('content', d);
 }
 function paintBrand(b){
   if(!b){
     document.documentElement.classList.add('brand-ready');
-    var el0=document.getElementById('topBrand');
+    var el0 = document.getElementById('topBrand');
     if(el0) el0.classList.add('brand-ready');
     return;
   }
   var root = document.documentElement;
   if(b.primary){
-    root.style.setProperty('--accent', b.primary);
-    root.style.setProperty('--signal', b.primary);
+    root.style.setProperty('--primary', b.primary);
+    root.style.setProperty('--accent-ink', '#122400');
   }
-  if(b.accent){
-    root.style.setProperty('--lime', b.accent);
-    root.style.setProperty('--lime-hover', b.accent);
-  }
+  if(b.accent) root.style.setProperty('--accent', b.accent);
   if(b.ink) root.style.setProperty('--ink', b.ink);
   if(b.muted) root.style.setProperty('--muted', b.muted);
   if(b.bg) root.style.setProperty('--bg', b.bg);
   var brand = document.getElementById('topBrand');
   var logo = document.getElementById('topBrandLogo');
   if(b.logoUrl && logo && brand){
-    var already = logo.getAttribute('src') === b.logoUrl || (logo.getAttribute('src')||'').indexOf('/api/brand/logo')===0;
-    if(!already){
-      logo.src = b.logoUrl;
-      logo.alt = b.name || 'Logo';
-    }
+    logo.src = b.logoUrl;
+    logo.alt = b.name || 'Logo';
     logo.style.display = 'block';
     brand.classList.add('has-logo');
   }
@@ -377,23 +451,45 @@ function paintBrand(b){
     document.title = 'Anmelden — ' + b.name;
     var og = document.querySelector('meta[property="og:title"]');
     if(og) og.setAttribute('content', 'Anmelden — ' + b.name);
+    var nm = document.getElementById('topBrandName');
+    if(nm) nm.textContent = b.name;
+    var fb = document.getElementById('footBrand');
+    if(fb) fb.textContent = b.name;
   }
-  var foot = document.querySelector('.fin .brandf');
-  if(foot && b.name) foot.textContent = b.name;
+  if(b.claim){
+    var cl = document.getElementById('topBrandClaim');
+    if(cl) cl.textContent = b.claim;
+  }
   applyLoginCopy(b);
   if(brand) brand.classList.add('brand-ready');
   root.classList.add('brand-ready');
 }
 
-paintBrand(window.__BRAND__);
+function showTab(name){
+  var login = name !== 'register';
+  document.getElementById('tabLogin').setAttribute('aria-selected', login ? 'true' : 'false');
+  document.getElementById('tabRegister').setAttribute('aria-selected', login ? 'false' : 'true');
+  var pLogin = document.getElementById('panelLogin');
+  var pReg = document.getElementById('panelRegister');
+  pLogin.classList.toggle('active', login);
+  pReg.classList.toggle('active', !login);
+  pLogin.hidden = !login;
+  pReg.hidden = login;
+  if(!login){
+    var focus = document.getElementById(INVITE_ONLY && !INVITE_TOKEN ? 'inviteCode' : 'firstName');
+    if(focus) setTimeout(function(){ focus.focus(); }, 40);
+  } else {
+    setTimeout(function(){ document.getElementById('user').focus(); }, 40);
+  }
+}
+document.querySelectorAll('[data-tab]').forEach(function(el){
+  el.addEventListener('click', function(){ showTab(el.getAttribute('data-tab')); });
+});
 
+paintBrand(window.__BRAND__);
 (async function applyHostBrandFallback(){
   try{
-    if(window.__BRAND__){
-      // Server injectierte Brand — Copy trotzdem anwenden (falls Sync schon lief)
-      applyLoginCopy(window.__BRAND__);
-      return;
-    }
+    if(window.__BRAND__){ applyLoginCopy(window.__BRAND__); return; }
     var r = await fetch('/api/brand', { credentials: 'include' });
     if(!r.ok){ document.documentElement.classList.add('brand-ready'); return; }
     var b = await r.json();
@@ -405,8 +501,7 @@ paintBrand(window.__BRAND__);
 
 async function doLogin(){
   var b = document.getElementById('go'), err = document.getElementById('err');
-  var userEl = document.getElementById('user');
-  var login = (userEl && userEl.value ? userEl.value : '').trim();
+  var login = (document.getElementById('user').value || '').trim();
   err.textContent = '';
   if(!login){ err.textContent = 'Bitte Benutzername oder E-Mail angeben.'; return; }
   b.disabled = true; b.textContent = 'Wird geprüft…';
@@ -427,20 +522,92 @@ document.getElementById('go').addEventListener('click', doLogin);
 document.getElementById('user').addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); document.getElementById('pw').focus(); }});
 document.getElementById('pw').addEventListener('keydown', function(e){ if(e.key==='Enter') doLogin(); });
 
-(async function checkInviteOnly(){
-  var inviteOnly = true;
+function val(id){ return (document.getElementById(id).value || '').trim(); }
+
+async function doRegister(){
+  var b = document.getElementById('regGo'), err = document.getElementById('regErr');
+  err.textContent = '';
+  var invite = val('inviteCode') || INVITE_TOKEN;
+  if(!val('firstName') || !val('lastName')){ err.textContent = 'Bitte Vor- und Nachname angeben.'; return; }
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))){ err.textContent = 'Bitte gültige E-Mail angeben.'; return; }
+  if(!val('phone')){ err.textContent = 'Bitte Telefonnummer angeben.'; return; }
+  if(document.getElementById('regPw').value.length < 8){ err.textContent = 'Passwort mindestens 8 Zeichen.'; return; }
+  if(INVITE_ONLY && !invite){
+    err.textContent = 'Für die Registrierung brauchst du einen Einladungscode von deiner Firma.';
+    return;
+  }
+  b.disabled = true; b.textContent = 'Wird erstellt…';
+  try{
+    var r = await fetch('/api/register', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({
+        firstName: val('firstName'), lastName: val('lastName'), email: val('email'),
+        phone: val('phone'), company: val('company'), password: document.getElementById('regPw').value,
+        invite: invite, plan: 'pro'
+      })
+    });
+    var d = {};
+    try{ d = await r.json(); }catch(e){}
+    if(r.ok){ location.href = '/app'; }
+    else if(r.status === 403){
+      err.textContent = d.error || 'Registrierung nur mit gültiger Einladung. Bitte wende dich an deine Ansprechperson.';
+    } else {
+      err.textContent = d.error || 'Registrierung nicht möglich. Bitte prüfe deine Angaben.';
+    }
+  }catch(e){ err.textContent = 'Netzwerkfehler. Bitte versuche es erneut.'; }
+  b.disabled = false; b.textContent = 'Konto erstellen';
+}
+document.getElementById('regGo').addEventListener('click', doRegister);
+document.getElementById('regPw').addEventListener('keydown', function(e){ if(e.key==='Enter') doRegister(); });
+
+(async function initAccess(){
   try{
     var r = await fetch('/api/config');
-    if(r.ok){ var d = await r.json(); inviteOnly = !!(d && d.inviteOnly); }
-  }catch(e){}
-  if(inviteOnly){
-    var nav = document.getElementById('navReg');
-    if(nav) nav.style.display = 'none';
-    var hint = document.getElementById('regHint');
-    if(hint){
-      hint.textContent = 'Konten nur per Einladung. Wende dich an deine Ansprechperson.';
+    if(r.ok){
+      var d = await r.json();
+      INVITE_ONLY = !!(d && d.inviteOnly);
     }
+  }catch(e){}
+
+  var params = new URLSearchParams(location.search);
+  var token = params.get('token') || params.get('invite') || '';
+  if(token){
+    INVITE_TOKEN = token;
+    try{
+      var ri = await fetch('/api/invite?token=' + encodeURIComponent(token));
+      if(ri.ok){
+        var di = await ri.json();
+        if(di && di.email){
+          document.getElementById('email').value = di.email || '';
+          document.getElementById('email').readOnly = true;
+          if(di.firstName) document.getElementById('firstName').value = di.firstName;
+          if(di.lastName) document.getElementById('lastName').value = di.lastName;
+          document.getElementById('regSub').textContent = 'Einladung für ' + (di.email || '') + (di.role === 'admin' ? ' (Administrator)' : '') + '. Passwort festlegen und starten.';
+          document.getElementById('inviteNote').hidden = true;
+          document.getElementById('inviteFieldWrap').hidden = true;
+          showTab('register');
+          document.body.setAttribute('data-ready', '1');
+          return;
+        }
+      }
+    }catch(e){}
   }
+
+  var note = document.getElementById('inviteNote');
+  var wrap = document.getElementById('inviteFieldWrap');
+  var trust = document.getElementById('trustInvite');
+  if(INVITE_ONLY){
+    note.hidden = false;
+    wrap.hidden = false;
+    if(trust) trust.innerHTML = '<i>✓</i> Nur per Einladung';
+    document.getElementById('regSub').textContent = 'Mitarbeitende mit Einladungscode — Firmen erhalten die Links von Global Sana.';
+  } else {
+    note.hidden = true;
+    wrap.hidden = true;
+    if(trust) trust.innerHTML = '<i>✓</i> Offene Registrierung';
+  }
+  if(params.get('tab') === 'register' || location.hash === '#register') showTab('register');
   document.body.setAttribute('data-ready', '1');
 })();
 

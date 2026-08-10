@@ -1,5 +1,5 @@
 // vbv.agenticit.ch Service Worker — Offline-Shell + Push-bereit
-const CACHE = "vbvapp-v43-login-structure";
+const CACHE = "vbvglobalsana-v44-login-bullets";
 // login.html NICHT precachen — ist host-/tenant-spezifisch (Logo-Inject)
 const ASSETS = [
   "/manifest.webmanifest",
