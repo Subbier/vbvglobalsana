@@ -1,0 +1,27 @@
+Von der Gefahrengemeinschaft zur modernen Versicherung.
+
+Eine Versicherung ist eine Gefahrengemeinschaft, die ein Versicherungsunternehmen organisiert. Vierzehn Merkmale erklären, wie dieser Ausgleich rechtlich, mathematisch und wirtschaftlich funktioniert.
+
+Mit dem Versicherungsvertrag verspricht der Versicherer Schutz. Die Kundin oder der Kunde schuldet dafür die Versicherungsprämie. Das Schriftstück zum Vertrag heisst Versicherungspolice. Die Prämien vieler Kundinnen und Kunden finanzieren Versicherungsleistungen und Verwaltungskosten. Zwischen den Versicherten besteht keine direkte Beziehung. Über den Versicherer gilt trotzdem das Prinzip der Gegenseitigkeit: Die Gemeinschaft trägt die Schäden einzelner Mitglieder.
+
+Ein Beispiel. Marc verursacht mit seinem Roller eine Kollision und Reparaturkosten von dreitausend Franken. Aufgrund des Vertrags besteht ein Rechtsanspruch auf die vereinbarte Leistung. Die Gemeinschaft trägt den Betrag mit, obwohl Marcs Jahresprämie tiefer ist.
+
+Kundinnen und Kunden kaufen nicht nur eine mögliche spätere Auszahlung. Sie kaufen Schutz und Sicherheit während der ganzen Vertragsdauer. Tritt ein versichertes Ereignis ein, entsteht ein Vermögensbedarf, also eine finanzielle Lücke. Die Versicherung gleicht diese Lücke im vereinbarten Umfang aus.
+
+Dabei gilt das Bereicherungsverbot. Niemand darf durch den Schadenfall finanziell besser gestellt werden als zuvor. Wer nach einem Einbruch einen tatsächlichen Schaden von sechstausend Franken als siebentausend Franken meldet, verstösst dagegen. Sorgloses Verhalten, weil die Versicherung ja zahlt, wird als Moral Hazard bezeichnet.
+
+Die Prämie muss zu Beginn der Versicherungsperiode feststehen, obwohl die künftigen Kosten noch unbekannt sind. Der Versicherer schätzt Verwaltungsaufwand und Leistungen anhand vergangener Erfahrungen. Grundlage ist das Gesetz der grossen Zahl. Je mehr gleichartige Fälle beobachtet werden, desto kleiner wird die relative Abweichung vom erwarteten Ergebnis. Im Würfelbeispiel sinkt die grösste Abweichung von achtzig Prozent bei dreissig Würfen auf zehn Prozent bei dreihundert Würfen.
+
+Dafür sind zwei Bedingungen wichtig. Erstens die Zufälligkeit: Versicherte dürfen das Ereignis nicht willentlich herbeiführen. Zweitens die Homogenität: Die Mitglieder einer Versichertengemeinschaft müssen ähnlich stark gefährdet sein. Deshalb werden unterschiedliche Gefahren in eigenen, teilweise weiter unterteilten Gemeinschaften zusammengefasst.
+
+Ein Kumul ist die Häufung vieler Schäden aus einem einzigen Ereignis. Brennt nach einer Explosion ein ganzes Dorf, können bei einem Versicherer sehr viele Leistungen gleichzeitig anfallen. Eine geografische Streuung des Bestands begrenzt dieses Risiko.
+
+Planmässigkeit bedeutet, dass ein Versicherungsunternehmen vor seiner Tätigkeit eine behördliche Bewilligung und einen Geschäftsplan braucht. Dieser zeigt insbesondere Tätigkeitsgebiet und Versicherungsarten, Rechnungsführung, Prämienfestlegung und Reserven. Wirtschaftlichkeit verlangt ein günstiges Verhältnis zwischen Aufwand und Ertrag.
+
+Kundin oder Kunde und Beratungsperson bilden schliesslich das Sicherungsteam. Die Beratung bringt Fachwissen über Gefahren und Lösungen ein. Die Kundschaft liefert Angaben zur persönlichen Situation.
+
+Die vierzehn Merkmale lauten: Versichertengemeinschaft, Rechtsanspruch, Gegenseitigkeit, Schutz und Sicherheit, Vermögensbedarf, Bereicherungsverbot, Prämie, Schätzbarkeit, Gesetz der grossen Zahl, Zufälligkeit, Kumul, Planmässigkeit, Wirtschaftlichkeit und Sicherungsteam.
+
+Rechtsgrundlagen sind Artikel drei des Versicherungsaufsichtsgesetzes zur Bewilligungspflicht und Artikel elf des Versicherungsvertragsgesetzes zum Inhalt der Versicherungspolice.
+
+Merke: Eine Versicherung funktioniert nur, wenn Prämien und Leistungen verlässlich geschätzt werden können und sich niemand am Schadenfall bereichert.

@@ -1,0 +1,1903 @@
+{
+  "ok": [
+    {
+      "fach": "leben",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "AHV und IV im Überblick (1. Säule)",
+      "lessons": 5,
+      "before": 7170,
+      "after": 7158
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 2",
+      "thema": "AHV und IV im Überblick (1. Säule)",
+      "lessons": 6,
+      "before": 5864,
+      "after": 5849
+    },
+    {
+      "fach": "leben",
+      "title": "Berufliche Vorsorge (BVG - 2. Säule)",
+      "thema": "Berufliche Vorsorge (BVG - 2. Säule)",
+      "lessons": 4,
+      "before": 7408,
+      "after": 7361
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 1",
+      "thema": "Gesetzliche Unfallversicherung (UVG - 2. Säule)",
+      "lessons": 8,
+      "before": 10183,
+      "after": 10122
+    },
+    {
+      "fach": "leben",
+      "title": "Krankentaggeldversicherung (KTG)",
+      "thema": "Krankentaggeldversicherung (KTG)",
+      "lessons": 7,
+      "before": 8555,
+      "after": 8411
+    },
+    {
+      "fach": "leben",
+      "title": "Rentenberechnung in der 1. Säule (AHV/IV)",
+      "thema": "Rentenberechnung in der 1. Säule (AHV/IV)",
+      "lessons": 3,
+      "before": 9131,
+      "after": 9128
+    },
+    {
+      "fach": "leben",
+      "title": "Rentenberechnung in der 2. Säule (BVG/UVG)",
+      "thema": "Rentenberechnung in der 2. Säule (BVG/UVG)",
+      "lessons": 3,
+      "before": 8600,
+      "after": 8589
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 5,
+      "before": 6249,
+      "after": 6258
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 4331,
+      "after": 4338
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 6112,
+      "after": 6112
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 4491,
+      "after": 4500
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 1",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 7,
+      "before": 10325,
+      "after": 10257
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 2",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 1,
+      "before": 1416,
+      "after": 1471
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 2",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 1,
+      "before": 1412,
+      "after": 1467
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Vorsorgeauftrag und Patientenverfügung (Selbstbestimmung)",
+      "lessons": 2,
+      "before": 4877,
+      "after": 4877
+    },
+    {
+      "fach": "leben",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Vorsorgeauftrag und Patientenverfügung (Selbstbestimmung)",
+      "lessons": 2,
+      "before": 3912,
+      "after": 3921
+    },
+    {
+      "fach": "leben",
+      "title": "Gebundene Selbstvorsorge (Säule 3a) und steuerliche Privilegien",
+      "thema": "Gebundene Selbstvorsorge (Säule 3a) und steuerliche Privilegien",
+      "lessons": 2,
+      "before": 2947,
+      "after": 2947
+    },
+    {
+      "fach": "leben",
+      "title": "Zusammenfassung: Unterschiede der Säulen 3a und 3b",
+      "thema": "Zusammenfassung: Unterschiede der Säulen 3a und 3b",
+      "lessons": 6,
+      "before": 8487,
+      "after": 8415
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Strolchenfahrten und Garantiefonds",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 5739,
+      "after": 5736
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 3,
+      "before": 3360,
+      "after": 3357
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Rechtsverhältnisse bei der Motorfahrzeughaftpflicht",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 1,
+      "before": 2040,
+      "after": 2040
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 1)",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 5,
+      "before": 5905,
+      "after": 5914
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 2)",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 6114,
+      "after": 6112
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Sachschäden bei Selbstunfall oder Kollision",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 3,
+      "before": 5709,
+      "after": 5706
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Zeitwert und Leistungen",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 3,
+      "before": 4729,
+      "after": 4729
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Vertragsprämie",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 4,
+      "before": 4522,
+      "after": 4531
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Hausratversicherung",
+      "lessons": 4,
+      "before": 5871,
+      "after": 5871
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Gefahren",
+      "thema": "Hausratversicherung",
+      "lessons": 3,
+      "before": 6894,
+      "after": 6887
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Leistung und Regress",
+      "thema": "Hausratversicherung",
+      "lessons": 5,
+      "before": 5058,
+      "after": 5064
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache",
+      "thema": "Wertsachenversicherung",
+      "lessons": 4,
+      "before": 5450,
+      "after": 5450
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Wertsachenversicherung",
+      "lessons": 2,
+      "before": 4161,
+      "after": 4168
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Wertsachenversicherung",
+      "lessons": 2,
+      "before": 2363,
+      "after": 2360
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Hausratkaskoversicherung",
+      "lessons": 3,
+      "before": 4943,
+      "after": 4952
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherungssumme",
+      "thema": "Hausratkaskoversicherung",
+      "lessons": 2,
+      "before": 3270,
+      "after": 3270
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen (Teil 1)",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 3,
+      "before": 4771,
+      "after": 4771
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen (Teil 2)",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 3,
+      "before": 4513,
+      "after": 4520
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Schäden und Garantiesumme",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 3,
+      "before": 4925,
+      "after": 4925
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 1,
+      "before": 1863,
+      "after": 1863
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Gefahren",
+      "thema": "Haustierversicherung",
+      "lessons": 2,
+      "before": 5671,
+      "after": 5672
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherungssumme",
+      "thema": "Haustierversicherung",
+      "lessons": 4,
+      "before": 3879,
+      "after": 3888
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Veloversicherung",
+      "lessons": 4,
+      "before": 4316,
+      "after": 4321
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Gefahren",
+      "thema": "Cyberversicherung",
+      "lessons": 4,
+      "before": 5712,
+      "after": 5709
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Cyberversicherung",
+      "lessons": 2,
+      "before": 3367,
+      "after": 3367
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Mietkautionsversicherung",
+      "thema": "Mietkautionsversicherung",
+      "lessons": 1,
+      "before": 1879,
+      "after": 1879
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Wozu eine Rechtsschutzversicherung?",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 4,
+      "before": 8716,
+      "after": 8722
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung (Teil 1)",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 2,
+      "before": 3035,
+      "after": 3044
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung (Teil 2)",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 3,
+      "before": 8445,
+      "after": 8454
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Wozu eine Verkehrsrechtsschutzversicherung?",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 5,
+      "before": 7238,
+      "after": 7245
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Reiseversicherung (Annullationskosten und Reiseschutz)",
+      "lessons": 4,
+      "before": 8593,
+      "after": 8602
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Reiseversicherung (Annullationskosten und Reiseschutz)",
+      "lessons": 3,
+      "before": 4514,
+      "after": 4523
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Reisegepäckversicherung",
+      "lessons": 3,
+      "before": 5476,
+      "after": 5474
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 3,
+      "before": 7410,
+      "after": 7410
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 3,
+      "before": 6766,
+      "after": 6763
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 4,
+      "before": 4627,
+      "after": 4681
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherungsleistungen",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 5,
+      "before": 5302,
+      "after": 5302
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Selbstbehalt und Bonus-Malus",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 5,
+      "before": 7180,
+      "after": 7175
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 3,
+      "before": 4187,
+      "after": 4175
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Halter und versicherte Personen",
+      "thema": "Gebäudehaftpflichtversicherung",
+      "lessons": 6,
+      "before": 8733,
+      "after": 8733
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Schäden und Garantiesumme",
+      "thema": "Gebäudehaftpflichtversicherung",
+      "lessons": 5,
+      "before": 5855,
+      "after": 5864
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 5,
+      "before": 7691,
+      "after": 7700
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 3,
+      "before": 7277,
+      "after": 7277
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Gefahren (Teil 1)",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 3,
+      "before": 4354,
+      "after": 4363
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Gefahren (Teil 2)",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 3,
+      "before": 5023,
+      "after": 5023
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 7,
+      "before": 7737,
+      "after": 7741
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Strolchenfahrten und Garantiefonds",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 5739,
+      "after": 5736
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 4811,
+      "after": 4865
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Rechtsverhältnisse bei der Motorfahrzeughaftpflicht",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 1,
+      "before": 2040,
+      "after": 2040
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 1)",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 5,
+      "before": 5905,
+      "after": 5914
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 2)",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 6114,
+      "after": 6112
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Motorfahrzeughaftpflichtversicherung",
+      "lessons": 4,
+      "before": 6550,
+      "after": 6509
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Sachschäden bei Selbstunfall oder Kollision",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 3,
+      "before": 5709,
+      "after": 5706
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zeitwert und Leistungen",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 3,
+      "before": 4729,
+      "after": 4729
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Vertragsprämie",
+      "thema": "Motorfahrzeugkaskoversicherung",
+      "lessons": 4,
+      "before": 4522,
+      "after": 4531
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Hausratversicherung",
+      "lessons": 6,
+      "before": 8719,
+      "after": 8719
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Gefahren",
+      "thema": "Hausratversicherung",
+      "lessons": 3,
+      "before": 6894,
+      "after": 6887
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Leistung und Regress",
+      "thema": "Hausratversicherung",
+      "lessons": 5,
+      "before": 5058,
+      "after": 5064
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Wertsachenversicherung",
+      "lessons": 4,
+      "before": 4426,
+      "after": 4480
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Wertsachenversicherung",
+      "lessons": 4,
+      "before": 6165,
+      "after": 6124
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Hausratkaskoversicherung",
+      "lessons": 5,
+      "before": 8532,
+      "after": 8532
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherungssumme",
+      "thema": "Hausratkaskoversicherung",
+      "lessons": 2,
+      "before": 3270,
+      "after": 3270
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen (Teil 1)",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 3,
+      "before": 4771,
+      "after": 4771
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen (Teil 2)",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 3,
+      "before": 4513,
+      "after": 4520
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Schäden und Garantiesumme",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 5,
+      "before": 5855,
+      "after": 5864
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Privathaftpflichtversicherung",
+      "lessons": 4,
+      "before": 6433,
+      "after": 6392
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Gefahren",
+      "thema": "Haustierversicherung",
+      "lessons": 2,
+      "before": 6654,
+      "after": 6647
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherungssumme",
+      "thema": "Haustierversicherung",
+      "lessons": 4,
+      "before": 3879,
+      "after": 3888
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Veloversicherung",
+      "lessons": 4,
+      "before": 4426,
+      "after": 4480
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Gefahren",
+      "thema": "Cyberversicherung",
+      "lessons": 2,
+      "before": 6654,
+      "after": 6647
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Cyberversicherung",
+      "lessons": 4,
+      "before": 4426,
+      "after": 4480
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Mietkautionsversicherung",
+      "thema": "Mietkautionsversicherung",
+      "lessons": 1,
+      "before": 1879,
+      "after": 1879
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Wozu eine Rechtsschutzversicherung?",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 4,
+      "before": 8716,
+      "after": 8722
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung (Teil 1)",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 2,
+      "before": 3035,
+      "after": 3044
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung (Teil 2)",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 3,
+      "before": 8445,
+      "after": 8454
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 4,
+      "before": 4717,
+      "after": 4771
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Wozu eine Verkehrsrechtsschutzversicherung?",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 5,
+      "before": 7238,
+      "after": 7245
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherungsleistungen",
+      "thema": "Rechtsschutzversicherung",
+      "lessons": 5,
+      "before": 5392,
+      "after": 5392
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Reiseversicherung (Annullationskosten und Reiseschutz)",
+      "lessons": 6,
+      "before": 8836,
+      "after": 8836
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Reiseversicherung (Annullationskosten und Reiseschutz)",
+      "lessons": 4,
+      "before": 4730,
+      "after": 4784
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Reisegepäckversicherung",
+      "lessons": 6,
+      "before": 8836,
+      "after": 8836
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 6,
+      "before": 8733,
+      "after": 8733
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 4,
+      "before": 4627,
+      "after": 4681
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherungsleistungen",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 5,
+      "before": 5302,
+      "after": 5302
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Selbstbehalt und Bonus-Malus",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 5,
+      "before": 7180,
+      "after": 7175
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Gebäudesachversicherung",
+      "lessons": 4,
+      "before": 6366,
+      "after": 6325
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Halter und versicherte Personen",
+      "thema": "Gebäudehaftpflichtversicherung",
+      "lessons": 6,
+      "before": 8733,
+      "after": 8733
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Schäden und Garantiesumme",
+      "thema": "Gebäudehaftpflichtversicherung",
+      "lessons": 5,
+      "before": 5855,
+      "after": 5864
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Gebäudehaftpflichtversicherung",
+      "lessons": 4,
+      "before": 6366,
+      "after": 6325
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 4,
+      "before": 6366,
+      "after": 6325
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Gefahren (Teil 1)",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 3,
+      "before": 4354,
+      "after": 4363
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Gefahren (Teil 2)",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 3,
+      "before": 5023,
+      "after": 5023
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Ausschlüsse und örtliche Geltung",
+      "thema": "Bauversicherungen (Rohbau-, Bauwesen- und Bauherrenhaftpflicht)",
+      "lessons": 4,
+      "before": 4627,
+      "after": 4681
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "AHV und IV im Überblick (1. Säule)",
+      "lessons": 5,
+      "before": 7170,
+      "after": 7158
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Berufliche Vorsorge (BVG - 2. Säule)",
+      "thema": "Berufliche Vorsorge (BVG - 2. Säule)",
+      "lessons": 4,
+      "before": 7408,
+      "after": 7361
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 1",
+      "thema": "Gesetzliche Unfallversicherung (UVG - 2. Säule)",
+      "lessons": 8,
+      "before": 10183,
+      "after": 10122
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Krankentaggeldversicherung (KTG)",
+      "thema": "Krankentaggeldversicherung (KTG)",
+      "lessons": 7,
+      "before": 8555,
+      "after": 8411
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Rentenberechnung in der 1. Säule (AHV/IV)",
+      "thema": "Rentenberechnung in der 1. Säule (AHV/IV)",
+      "lessons": 3,
+      "before": 9131,
+      "after": 9128
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Rentenberechnung in der 2. Säule (BVG/UVG)",
+      "thema": "Rentenberechnung in der 2. Säule (BVG/UVG)",
+      "lessons": 3,
+      "before": 8600,
+      "after": 8589
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 5,
+      "before": 6249,
+      "after": 6258
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 4331,
+      "after": 4338
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 6112,
+      "after": 6112
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 3,
+      "before": 4491,
+      "after": 4500
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Private Altersrentenversicherungen (Leibrenten)",
+      "lessons": 4,
+      "before": 6360,
+      "after": 6319
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 1",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 8,
+      "before": 10629,
+      "after": 10568
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 2",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 1,
+      "before": 1398,
+      "after": 1453
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 2",
+      "thema": "Begünstigung und gesetzliche Rangordnung (Säule 2, 3a und 3b)",
+      "lessons": 1,
+      "before": 1398,
+      "after": 1453
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 1)",
+      "thema": "Vorsorgeauftrag und Patientenverfügung (Selbstbestimmung)",
+      "lessons": 2,
+      "before": 4877,
+      "after": 4877
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Einstieg (Teil 2)",
+      "thema": "Vorsorgeauftrag und Patientenverfügung (Selbstbestimmung)",
+      "lessons": 2,
+      "before": 3912,
+      "after": 3921
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Prämie und Zusammenfassung",
+      "thema": "Vorsorgeauftrag und Patientenverfügung (Selbstbestimmung)",
+      "lessons": 4,
+      "before": 6165,
+      "after": 6124
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Gebundene Selbstvorsorge (Säule 3a) und steuerliche Privilegien",
+      "thema": "Gebundene Selbstvorsorge (Säule 3a) und steuerliche Privilegien",
+      "lessons": 2,
+      "before": 2947,
+      "after": 2947
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zusammenfassung: Unterschiede der Säulen 3a und 3b",
+      "thema": "Zusammenfassung: Unterschiede der Säulen 3a und 3b",
+      "lessons": 6,
+      "before": 8487,
+      "after": 8415
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Von der gegenseitigen Hilfe zur Gefahrengemeinschaft",
+      "thema": "Was Versicherung ist",
+      "lessons": 5,
+      "before": 5332,
+      "after": 5332
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Versicherung – ein vielschichtiges Geschäft",
+      "thema": "Das Versicherungsunternehmen",
+      "lessons": 3,
+      "before": 6925,
+      "after": 6924
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Welche Rolle spielt die Versicherung in der Schweizer Wirtschaft?",
+      "thema": "Das Versicherungsunternehmen",
+      "lessons": 3,
+      "before": 4609,
+      "after": 4618
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Die drei Finanzierungssysteme (Deckungsverfahren)",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "lessons": 4,
+      "before": 6714,
+      "after": 6720
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Aufsicht des Staates über die Versicherungen",
+      "thema": "Versicherungsrecht",
+      "lessons": 3,
+      "before": 5954,
+      "after": 5954
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Dauer und Beendigung des Versicherungsvertrags",
+      "thema": "Versicherungsrecht",
+      "lessons": 2,
+      "before": 6303,
+      "after": 6303
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Haftung",
+      "thema": "Versicherungsrecht",
+      "lessons": 6,
+      "before": 8896,
+      "after": 8894
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Antrag und Vertrag",
+      "thema": "Versicherungsrecht",
+      "lessons": 4,
+      "before": 7644,
+      "after": 7644
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Ende der Versicherung",
+      "thema": "Versicherungsrecht",
+      "lessons": 4,
+      "before": 6926,
+      "after": 6935
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gesetzliche Beraterpflichten",
+      "thema": "Versicherungsrecht",
+      "lessons": 2,
+      "before": 6189,
+      "after": 6189
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Datenschutzgesetz (DSG)",
+      "thema": "Compliance",
+      "lessons": 3,
+      "before": 5746,
+      "after": 5746
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Geldwäschereigesetz (GwG)",
+      "thema": "Compliance",
+      "lessons": 6,
+      "before": 9375,
+      "after": 9359
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+      "thema": "Compliance",
+      "lessons": 2,
+      "before": 4050,
+      "after": 4067
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Kartellgesetz (KG)",
+      "thema": "Compliance",
+      "lessons": 3,
+      "before": 4123,
+      "after": 4123
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "VVG im Versicherungsalltag",
+      "thema": "Einstieg in die Versicherungswirtschaft",
+      "lessons": 3,
+      "before": 3580,
+      "after": 3580
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Die obligatorische Krankenpflegeversicherung (OKP)",
+      "thema": "Krankenversicherung",
+      "lessons": 14,
+      "before": 19488,
+      "after": 19501
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Krankentaggeldversicherung",
+      "thema": "Krankenversicherung",
+      "lessons": 5,
+      "before": 6420,
+      "after": 6420
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Zusammenfassung KTG",
+      "thema": "Krankenversicherung",
+      "lessons": 4,
+      "before": 5815,
+      "after": 5833
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Obligatorische Unfallversicherung nach UVG",
+      "thema": "Unfall und berufliche Vorsorge",
+      "lessons": 6,
+      "before": 8304,
+      "after": 8313
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Grund- und Zusatzversicherungen",
+      "thema": "Beratung in der Praxis · Familie Boss",
+      "lessons": 3,
+      "before": 3638,
+      "after": 3638
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Das Gespräch kommt zum Abschluss",
+      "thema": "Beratung in der Praxis · Familie Boss",
+      "lessons": 3,
+      "before": 3416,
+      "after": 3416
+    }
+  ],
+  "skip": [
+    {
+      "fach": "leben",
+      "title": "Teil 2"
+    },
+    {
+      "fach": "leben",
+      "title": "Teil 2"
+    },
+    {
+      "fach": "leben",
+      "title": "Prämie und Zusammenfassung"
+    },
+    {
+      "fach": "leben",
+      "title": "Hinterlassenenleistungen der AHV und des BVG"
+    },
+    {
+      "fach": "leben",
+      "title": "Prämie und Zusammenfassung"
+    },
+    {
+      "fach": "leben",
+      "title": "Freie Selbstvorsorge (Säule 3b) und Kapitalisationsgeschäfte"
+    },
+    {
+      "fach": "leben",
+      "title": "Vorsorge- und Versicherungsbedarf von Selbstständigerwerbenden"
+    },
+    {
+      "fach": "leben",
+      "title": "Freiwillige Absicherungsmöglichkeiten (BVG und UVG für Selbstständige)"
+    },
+    {
+      "fach": "leben",
+      "title": "Unternehmensversicherungen im Überblick (Riskmanagement)"
+    },
+    {
+      "fach": "leben",
+      "title": "Geschäftssachversicherung (Fahrhabe- und Stichtagsversicherung)"
+    },
+    {
+      "fach": "leben",
+      "title": "Geschäftsvermögensversicherungen (Betriebsunterbrechung, Betriebshaftpflicht, Betriebsrechtsschutz)"
+    },
+    {
+      "fach": "leben",
+      "title": "Technische und Transportversicherungen"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Obligatorium und Zweck"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Zweck und versicherte Sache"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Zweck und Abgrenzung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Leistungen und Beratung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Zweck und Abgrenzung zur Kasko"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Leistungen und Beratung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Ausschlüsse und örtliche Geltung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherungsleistungen"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Zeitliche Geltung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Prämie und Zusammenfassung"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 1)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 2)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Vorsorge- und Versicherungsbedarf von Selbstständigerwerbenden"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Freiwillige Absicherungsmöglichkeiten (BVG und UVG für Selbstständige)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Unternehmensversicherungen im Überblick (Riskmanagement)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Geschäftssachversicherung (Fahrhabe- und Stichtagsversicherung)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Geschäftsvermögensversicherungen (Betriebsunterbrechung, Betriebshaftpflicht, Betriebsrechtsschutz)"
+    },
+    {
+      "fach": "nichtleben",
+      "title": "Technische und Transportversicherungen"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Obligatorium und Zweck"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zweck und versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zweck und Abgrenzung"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Leistungen und Beratung"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zweck und Abgrenzung zur Kasko"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Leistungen und Beratung"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Zeitliche Geltung"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Versicherte Sache"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 1)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Selbstbehalt und Bonus-Malus (Teil 2)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Vorsorge- und Versicherungsbedarf von Selbstständigerwerbenden"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Freiwillige Absicherungsmöglichkeiten (BVG und UVG für Selbstständige)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Unternehmensversicherungen im Überblick (Riskmanagement)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Geschäftssachversicherung (Fahrhabe- und Stichtagsversicherung)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Geschäftsvermögensversicherungen (Betriebsunterbrechung, Betriebshaftpflicht, Betriebsrechtsschutz)"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Technische und Transportversicherungen"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 2"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 2"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Teil 2"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Hinterlassenenleistungen der AHV und des BVG"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Freie Selbstvorsorge (Säule 3b) und Kapitalisationsgeschäfte"
+    },
+    {
+      "fach": "allfinanz",
+      "title": "Soziale Krankenpflegeversicherung (KVG) und private Zusatzversicherungen (VVG)"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Von der Gefahrengemeinschaft zur modernen Versicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gefahr, Risiko, Sicherheit und Unsicherheit"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Risikomanagement – systematisch mit Risiken umgehen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Der Versicherer betreibt selbst Risikomanagement"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Überblick über die Rückversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Wer stellt welche Ansprüche an einen Versicherer?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Unternehmen Versicherung in Zahlen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Was nützt Versicherung dem Versicherten und seinem Umfeld?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Rolle des Versicherungsvermittlers"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Aufgaben des Versicherungsvermittlers"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Versicherungsbedarf ermitteln – Methoden und Schritte"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Entschädigung des Versicherungsvermittlers"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Einteilungskriterien – der Überblick"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Personen-, Sach- oder Vermögensversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Lebens- oder Nichtlebensversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Schaden- oder Summenversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Privatversicherung oder öffentlich-rechtliche Versicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Freiwillige oder obligatorische Versicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Einzel- oder Kollektivversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Einkommens- oder Vermögensversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Versicherungslexikon A–Z"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Basiswissen Versicherung – Intro"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Weshalb stellt der Staat Regeln für das Versicherungswesen auf?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Fundstellen rund um den Versicherungsvertrag"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Wie entsteht ein Versicherungsvertrag?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Rechte und Pflichten der Parteien"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Streitschlichtung und Gerichtsbarkeiten"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vermittleraufsicht"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gebundener Vermittler: Rechtsbeziehung zu Versicherer und Kunde"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Broker: Rechtsbeziehung zu Kunde und Versicherer"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Inhalt des Vertrags"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Schadenfall"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Hintergrundwissen zum VVG"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Compliance – Überblick"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Kollektivanlagengesetz (KAG)"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Beraterpflichten im Compliance-Alltag"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Was ist eine Versicherung?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vertrauen ist die Grundlage"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Was ist ein Versicherungsvertrag?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Fristen, Haftpflicht und Schadenfall"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Versicherungsbereiche und Abkürzungen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Beraterpflichten – Zusammenfassung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Kunde und Bedürfnisse – Einstieg"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Weshalb kaufen Kunden Versicherungen?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Das Produkt Versicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Kundengruppen und Sortiment"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Versicherungsvermittlung im Verkaufsalltag"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vom Ersttermin bis zum Abschluss"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Richtig vorbereitet ins Gespräch"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Ein geglückter Einstieg"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Mit den richtigen Fragen zur Analyse"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Die passende Lösung finden"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Der Abschluss als Anfang der Kundenbeziehung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Verkaufsgrundlagen – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Leads generieren im Alltag"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Wie spreche ich potenzielle Kunden an?"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Durch Kundenempfehlung zum Erstkontakt"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Einwänden gekonnt begegnen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Der erste Eindruck zählt"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Kundenakquise – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Soziale Medien: Auf dem Weg zur Arbeit"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Dein eigenes Profil"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Am Abend im Ausgang"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Schütze dich und deine Kundschaft"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Soziale Medien – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Checkliste Gesprächsvorbereitung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gesprächsagenda"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Beratungsinformation nach Art. 45 VAG (Muster)"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Bedarfsbogen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Beratungsprotokoll"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Beobachtungsbogen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Hilfsraster Vorsorgeanalyse: Alter, Tod, Invalidität"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Lösungsraster: Tod, Invalidität, Alter"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Budgetvorlage"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Anlegerprofil"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vollmacht AHV/IV"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Patientenverfügung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vorsorgeauftrag – Beispiel"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Testament – Beispiel"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Tragbarkeitsrechner Wohneigentum"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Checkliste Lenkernachweis"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Hausrat: Versicherungssumme ermitteln"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Bedarfsbogen KMU"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "KMU: Versicherungssumme ermitteln"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "SUVA UVG-Leistungsübersicht"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Bedarfsbogen und Beratungsprotokoll Krankenversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Zusammenfassung KVG"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Private Unfallversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "UVG-Zusatzversicherungen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Zusammenfassung UVG"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Rentenberechnung BVG und UVG"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Familie Boss – herzlich willkommen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Danijela Boss kontaktiert dich"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Bereite das Gespräch vor"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Starte ins Beratungsgespräch"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Einstieg – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Analyse – die Ausgangslage"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Setze den Bedarfsbogen ein"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Das Kind versichern"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Analyse – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Lösung – die Ausgangslage"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Gut versichert: die Grundversicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Sicherheit fürs Baby"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Prämien optimieren"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Lösung – das Wichtigste in Kürze"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Abschluss – die Ausgangslage"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Dean wechselt die Versicherung"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Lass dich weiterempfehlen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Prämienrechner BAG und weitere Quellen"
+    },
+    {
+      "fach": "krankenzusatz",
+      "title": "Vermittler 3.0 – Telefonwerbung und Regeln"
+    }
+  ],
+  "fail": []
+}

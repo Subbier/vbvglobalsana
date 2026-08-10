@@ -1,0 +1,11 @@
+Selbstbehalt und Bonus-Malus, Teil zwei.
+
+Im Beispielsmodell sinkt die Einstufung nach einem schadenfreien Jahr um eine Stufe oder zehn Prozentpunkte. Nach einem Schaden steigt sie um vier Stufen oder vierzig Prozentpunkte. Die Skala reicht von Stufe eins mit vierzig Prozent bis Stufe dreizehn mit einhundertsechzig Prozent der Vertragstarifprämie. Werte über einhundert Prozent sind ein Malus.
+
+Nino startet auf Stufe sieben mit einhundert Prozent. Nach vier schadenfreien Jahren erreicht er Stufe drei mit sechzig Prozent. Ein Schaden führt zurück auf Stufe sieben, ein zweiter auf Stufe elf mit einhundertvierzig Prozent.
+
+Ein Schaden wird trotzdem gemeldet. Die geschädigte Person hat ein direktes Forderungsrecht, und der Versicherer wehrt unberechtigte Ansprüche ab. Nach der Regulierung kann die versicherte Person die Entschädigung zurückzahlen und so die Rückstufung vermeiden.
+
+Sandra bezahlt bei einer Vertragstarifprämie von eintausend Franken auf Stufe eins vierhundert Franken. Ein Schaden von siebenhundertfünfzig Franken verursacht über vier Jahre Mehrprämien von insgesamt eintausend Franken. Mit der Rückzahlung spart sie zweihundertfünfzig Franken.
+
+Ein Bonusschutz kann die Rückstufung begrenzen. Für bestimmte kleine Motorräder, Invalidenfahrzeuge, Motorfahrräder und schnelle elektrische Fahrräder gilt eine feste Prämie. Massgebend sind stets die Versicherungsbedingungen.

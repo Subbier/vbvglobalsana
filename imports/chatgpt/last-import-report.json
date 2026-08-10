@@ -1,0 +1,67 @@
+{
+  "at": "2026-08-05T22:21:03.189Z",
+  "updated": 10,
+  "skipped": 0,
+  "report": [
+    {
+      "file": "batch-018.json",
+      "id": "vbv_das_gespr_ch_kommt_zum_abschluss_128",
+      "index": 128,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_lass_dich_weiterempfehlen_129",
+      "index": 129,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_pr_mienrechner_bag_und_weitere_quellen_130",
+      "index": 130,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_vermittler_3_0_telefonwerbung_und_regeln_131",
+      "index": 131,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung",
+      "index": 132,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung_motorfahrzeughaftpflichtversicherung_strolchenfahr_2",
+      "index": 133,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung_motorfahrzeughaftpflichtversicherung_ausschlusse_u_3",
+      "index": 134,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung_motorfahrzeughaftpflichtversicherung_rechtsverhalt_4",
+      "index": 135,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung_motorfahrzeughaftpflichtversicherung_selbstbehalt__5",
+      "index": 136,
+      "status": "ok"
+    },
+    {
+      "file": "batch-018.json",
+      "id": "vbv_nichtleben_fahrzeug_motorfahrzeughaftpflichtversicherung_motorfahrzeughaftpflichtversicherung_selbstbehalt__5_teil2",
+      "index": 137,
+      "status": "ok"
+    }
+  ]
+}

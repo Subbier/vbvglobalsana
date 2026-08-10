@@ -1,0 +1,7 @@
+Checkliste Lenkernachweis.
+
+Die Checkliste erfasst den Fahrzeughalter und, falls abweichend, die Person, die das Auto am häufigsten lenkt. Dazu gehören Name, Adresse, Geburtsdatum, Führerausweisdatum, Nationalität und Bewilligung. Beim Fahrzeug werden Marke, Typ, Kontrollschild, Stammnummer, erste Inverkehrssetzung, Hubraum, Kilometerstand, Katalogpreis, Zubehör sowie Leasingangaben dokumentiert.
+
+Das Führerausweisdatum zeigt die Fahrpraxis. Die erste Inverkehrssetzung zeigt das Fahrzeugalter. Beide Angaben beeinflussen Risikoeinstufung und Prämie. Die Checkliste wird beim Abschluss und bei einem Wechsel der hauptsächlich lenkenden Person aktualisiert.
+
+Wird ein günstiger Halter angegeben, obwohl tatsächlich eine andere, risikoreichere Person hauptsächlich fährt, liegt eine nicht gemeldete Gefahrerhöhung vor. Nach einem Unfall kann der Versicherer die Leistung kürzen oder verweigern.

@@ -1,0 +1,27 @@
+Unternehmen Versicherung in Zahlen.
+
+Der Geschäftsbericht zeigt, wie ein Versicherungsunternehmen finanziell dasteht. Jede Versicherungsgesellschaft informiert mindestens einmal jährlich über ihre Tätigkeit. Der Berichtsteil umfasst den Jahres- oder Lagebericht, bei Konzernen den Konzernbericht. Der Zahlenteil enthält die Jahresrechnung mit Erfolgsrechnung, Bilanz und Anhang. Bei Konzernen kommt eine Geldflussrechnung hinzu.
+
+Aktionäre beurteilen Sicherheit und Rentabilität ihres Eigenkapitals. Gläubiger und Kreditgeber stellen Fremdkapital bereit. Die Eidgenössische Finanzmarktaufsicht bewilligt und überwacht den Geschäftsbetrieb und prüft die Jahresrechnung. Weitere Interessierte sind Kundschaft, Mitarbeitende, Konkurrenten, Medien und der Staat.
+
+Ein Konzern besteht aus rechtlich selbstständigen Unternehmen unter einheitlicher Leitung. Die Zusammenfassung ihrer Jahresrechnungen heisst Konsolidierung. Ein Nichtleben-Versicherer darf Lebensversicherungen nur über eine eigene Tochtergesellschaft anbieten. Deshalb sind viele Versicherungsgruppen Konzerne.
+
+Die Erfolgsrechnung stellt Aufwand und Ertrag einer Berichtsperiode gegenüber. Sie zeigt Gewinn oder Verlust. Bei Versicherern umfasst sie das technische Ergebnis aus dem Versicherungsgeschäft, das Ergebnis aus dem Finanzgeschäft und das Ergebnis des Gesamtgeschäfts.
+
+Ausgangspunkt des Versicherungsgeschäfts ist die Bruttoprämie. Nach Abzug der Prämien an Rückversicherer und Berücksichtigung des Prämienübertrags entstehen die verdienten Prämien für eigene Rechnung. Daraus werden Schadenaufwand, allfällige Gewinnanteile der Kundschaft und Betriebskosten finanziert. Ein negativer technischer Erfolg kann vorübergehend durch Erträge aus Kapitalanlagen ausgeglichen werden.
+
+Bei der Mustergesellschaft betragen die Bruttoprämien zweitausendzweihundertdreiundachtzig Millionen Franken. Zweihundertacht Millionen gehen an die Rückversicherung. Die verdienten Prämien für eigene Rechnung betragen zweitausenddreiunddreissig Millionen. Der Schadenaufwand für eigene Rechnung liegt bei eintausendvierhundertfünfzehn Millionen, die Kosten bei sechshunderteinundsiebzig Millionen. Das technische Ergebnis beträgt minus neunundsiebzig Millionen. Das Finanzgeschäft erzielt hundertvierundsechzig Millionen. Der Jahresgewinn nach Steuern beträgt zweiundsechzig Millionen Franken.
+
+Das positive Finanzgeschäft gleicht den technischen Verlust im Beispiel mehr als aus. Auf Dauer kann es ein schwaches technisches Ergebnis aber nicht ersetzen. Dann müssen Prämien angepasst werden. Bei Lebensversicherern fallen hohe technische Rückstellungen auf. Ein grosser Teil des Ertragsüberschusses wird als Überschussanteil oder Rückstellung für künftige Beteiligungen gutgeschrieben.
+
+Die Bilanz zeigt den Zustand an einem Stichtag, meist am einunddreissigsten Dezember. Sie stellt Vermögen, also Aktiven, dem Kapital, also Passiven, gegenüber. Beide Seiten sind immer gleich gross.
+
+Bei Versicherern liegen rund achtzig Prozent der Aktiven in Kapitalanlagen. Dazu zählen Obligationen, Aktien, Grundstücke und Bauten, Darlehen, Hypotheken und Beteiligungen. Die Anlagen müssen sicher, rentabel und teilweise leicht verfügbar sein.
+
+Auf der Passivseite stehen Fremd- und Eigenkapital. Den grössten Posten bilden technische Rückstellungen. Dazu gehören Prämienübertrag, Schadenrückstellungen, Rentendeckungskapital und Gewinnanteilrückstellung. Sie decken Verpflichtungen gegenüber der Kundschaft. Das Eigenkapital, auch Haftungskapital genannt, bietet zusätzliche Sicherheit.
+
+Für das Nichtleben-Geschäft sind drei Kennzahlen zentral. Der Schadensatz ist der Schadenaufwand geteilt durch die Prämien. Der Kostensatz sind die Kosten des Versicherungsgeschäfts geteilt durch die Prämien. Die Combined Ratio ist Schadenaufwand plus Kosten, geteilt durch die Prämien.
+
+Eine Combined Ratio von einhundert Prozent bedeutet, dass Schäden und Betriebskosten genau den Prämieneinnahmen entsprechen. Bei einhundertfünf Prozent ist das technische Geschäft defizitär. Nur ein gutes Finanzgeschäft kann dies noch ausgleichen.
+
+Merke: Die Erfolgsrechnung zeigt den Erfolg einer Periode, die Bilanz den Vermögensstand am Stichtag und die Combined Ratio die Wirtschaftlichkeit des technischen Nichtleben-Geschäfts.

@@ -1,0 +1,7 @@
+Hilfsraster Vorsorgeanalyse: Alter, Tod, Invalidität.
+
+Das Raster prüft drei Risiken. Beim Alter werden die voraussichtlichen Renten aus der Alters- und Hinterlassenenversicherung, der beruflichen Vorsorge und privaten Mitteln betrachtet. Beim Tod zählen Witwen- und Waisenrenten, Todesfallkapital oder Hinterlassenenrente der Pensionskasse und private Lebensversicherungen. Bei Invalidität werden Invalidenrenten der ersten und zweiten Säule sowie eine mögliche Erwerbsausfallversicherung erfasst.
+
+Der Bedarf zeigt, was der Kunde im Ereignisfall zur Sicherung seines Lebensstandards benötigt. Die Deckung umfasst die erwarteten Leistungen aus allen drei Säulen. Die Differenz ist die Vorsorgelücke.
+
+Zur ersten Säule gehören die Alters- und Hinterlassenenversicherung sowie die Invalidenversicherung. Die zweite Säule ist die berufliche Vorsorge. Die dritte Säule ist die private Vorsorge. Das Raster folgt auf den Bedarfsbogen. Wer nur die zweite Säule betrachtet, schätzt die tatsächliche Lücke falsch ein.

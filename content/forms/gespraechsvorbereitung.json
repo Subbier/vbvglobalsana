@@ -1,0 +1,68 @@
+{
+  "id": "gespraechsvorbereitung",
+  "title": "Checkliste Gesprächsvorbereitung",
+  "category": "Allgemein",
+  "pages": 1,
+  "description": "Kompakte Checkliste vor dem Kundengespräch — leer drucken oder ausfüllen und teilen.",
+  "fields": [
+    {
+      "id": "kunde",
+      "label": "Kunde / Firma",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "datum",
+      "label": "Datum",
+      "type": "date"
+    },
+    {
+      "id": "berater",
+      "label": "Berater/in",
+      "type": "text"
+    },
+    {
+      "id": "ziel",
+      "label": "Gesprächsziel",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "unterlagen",
+      "label": "Mitgebrachte Unterlagen",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "offen",
+      "label": "Offene Punkte",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "check1",
+      "label": "Bedarf vorbereitet",
+      "type": "check"
+    },
+    {
+      "id": "check2",
+      "label": "Produkte geprüft",
+      "type": "check"
+    },
+    {
+      "id": "check3",
+      "label": "Termin bestätigt",
+      "type": "check"
+    },
+    {
+      "id": "notiz",
+      "label": "Notiz",
+      "type": "textarea",
+      "rows": 3,
+      "wide": true
+    }
+  ]
+}

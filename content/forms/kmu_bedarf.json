@@ -1,0 +1,62 @@
+{
+  "id": "kmu_bedarf",
+  "title": "Bedarfsbogen KMU (kurz)",
+  "category": "KMU",
+  "pages": 1,
+  "description": "Kompakter KMU-Bedarf — Risiken und nächste Schritte.",
+  "fields": [
+    {
+      "id": "firma",
+      "label": "Firma",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "branche",
+      "label": "Branche",
+      "type": "text"
+    },
+    {
+      "id": "datum",
+      "label": "Datum",
+      "type": "date"
+    },
+    {
+      "id": "mitarbeitende",
+      "label": "Mitarbeitende",
+      "type": "text"
+    },
+    {
+      "id": "risiken",
+      "label": "Zentrale Risiken",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "bestand",
+      "label": "Bestehende Policen",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "prioritaet",
+      "label": "Priorität",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "naechster",
+      "label": "Nächster Schritt",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "berater",
+      "label": "Berater/in",
+      "type": "text"
+    }
+  ]
+}

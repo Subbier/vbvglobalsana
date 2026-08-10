@@ -1,0 +1,317 @@
+﻿<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registrieren â€” vbv.agenticit.ch</title>
+<meta name="description" content="Konto fÃ¼r vbv.agenticit.ch erstellen â€” nur mit persÃ¶nlicher Einladung.">
+<link rel="canonical" href="https://vbv.agenticit.ch/register.html">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="vbv.agenticit.ch">
+<meta property="og:title" content="Registrieren â€” vbv.agenticit.ch">
+<meta property="og:description" content="Konto fÃ¼r vbv.agenticit.ch erstellen â€” nur mit persÃ¶nlicher Einladung.">
+<meta property="og:url" content="https://vbv.agenticit.ch/register.html">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --carbon:#000000;--card-dark:#1A1A1A;--line-dark:#333333;--muted-dark:#B0B0B0;
+  --lime:#95D66C;--lime-hover:#A4E07C;--lime-ink:#000000;
+  --smaragd-text:#000000;--accent-soft:#F2F2F2;
+  --paper:#F9F9F8;--card:#FFFFFF;--grau:#F2F2F2;--line:#E0E0E0;
+  --ink:#000000;--muted:#757575;--bad:#E7000B;
+  --r:8px;--r-sm:6px;
+  --disp:'Inter',Arial,sans-serif;
+  --text-f:'Inter',-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:'Inter',ui-monospace,Menlo,monospace;
+  --shadow-sm:none;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--text-f);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+a{text-decoration:none}
+h1,h2{font-family:var(--disp);letter-spacing:-.01em;margin:0}
+
+.band{background:var(--carbon)}
+.bandwrap{max-width:680px;margin:0 auto;padding:0 20px}
+
+.nav{display:flex;align-items:center;gap:14px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.logo{width:34px;height:34px;border-radius:var(--r-sm);background:var(--carbon);border:1px solid var(--line-dark);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.02em}
+.brand b{font-size:15px;color:#fff}
+.brand small{display:block;color:var(--muted-dark);font-size:12px;font-weight:400}
+.nav .sp{margin-left:auto}
+.lnk{color:var(--muted-dark);font-weight:600;font-size:14px;padding:6px 8px}
+.lnk:hover{color:#fff}
+.btn-ghost{border:1px solid var(--line-dark);color:#fff;font-weight:600;font-size:13px;padding:9px 16px;border-radius:var(--r-sm)}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+
+.intro{padding:20px 0 44px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin:0 0 12px}
+.intro h1{font-size:30px;color:#fff;line-height:1.15;margin-bottom:10px}
+.intro p.lead{color:var(--muted-dark);font-size:16px;margin:0 0 18px;max-width:460px}
+.benes{list-style:none;padding:0;margin:0 0 20px}
+.benes li{padding:6px 0;font-size:14px;color:#fff;display:flex;align-items:center;gap:10px}
+.benes b{font-family:var(--mono)}
+.chk{width:18px;height:18px;border-radius:5px;background:rgba(143,224,90,.16);color:var(--lime);display:grid;place-items:center;font-size:11px;font-weight:700;flex:0 0 auto}
+.trust{color:var(--muted-dark);font-size:13px;margin:0}
+
+main.light{flex:1;background:var(--paper);display:flex;align-items:flex-start;justify-content:center;padding:36px 20px 48px}
+.card{width:100%;max-width:440px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm)}
+.card h2{font-size:20px;color:var(--ink);margin-bottom:4px}
+.card .csub{color:var(--muted);margin:0 0 18px;font-size:14px}
+
+/* ---- Formular-Zustand ---- */
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 5px;color:var(--ink)}
+.opt-tag{color:var(--muted);font-weight:400}
+input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:var(--r);font-size:15px;font-family:inherit;background:var(--paper);color:var(--ink)}
+input:focus{outline:none;border-color:#95D66C;background:#fff;box-shadow:0 0 0 3px rgba(149,214,108,.25)}
+input[readonly]{background:var(--grau);color:var(--muted)}
+.two{display:flex;gap:10px}
+.two>div{flex:1}
+.plans{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 2px}
+.plan{flex:1;min-width:88px;border:1px solid var(--line);background:#fff;border-radius:var(--r-sm);padding:10px 8px;font:inherit;font-weight:700;font-size:13px;color:var(--ink);cursor:pointer}
+.plan .sub{display:block;font-weight:400;font-size:11px;color:var(--muted);margin-top:2px}
+.plan.sel{border-color:#000;background:#000;color:#fff}
+.plan.sel .sub{color:rgba(255,255,255,.7)}
+button.go{width:100%;margin-top:20px;background:var(--lime);color:var(--lime-ink);border:1px solid var(--lime);padding:13px;border-radius:var(--r);font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+button.go:hover{background:var(--lime-hover);border-color:var(--lime-hover)}
+button.go:disabled{opacity:.6;cursor:default}
+.err{color:var(--bad);font-size:14px;margin-top:12px;min-height:18px}
+.legal{color:var(--muted);font-size:12px;margin-top:14px;display:block}
+.legal a{color:#000;font-weight:600}
+.alt{text-align:center;margin-top:18px;font-size:14px;color:var(--muted)}
+.alt a{color:#000;font-weight:600}
+
+/* ---- Hinweis-ZustÃ¤nde (kein Formular) ---- */
+.notice p{color:var(--muted);font-size:15px;line-height:1.55;margin:0 0 20px}
+.notice .btn-back{display:inline-block;width:100%;text-align:center;background:var(--lime);color:var(--lime-ink);border:1px solid var(--lime);padding:13px;border-radius:var(--r);font-size:15px;font-weight:700;box-sizing:border-box}
+.notice .btn-back:hover{background:var(--lime-hover);border-color:var(--lime-hover)}
+
+.hidden{display:none}
+
+footer.band{border-top:1px solid var(--card-dark)}
+.fin{display:flex;gap:16px;flex-wrap:wrap;align-items:center;color:var(--muted-dark);font-size:13px;padding:18px 20px}
+.fin a{color:var(--muted-dark);font-weight:600}
+.fin a:hover{color:var(--lime)}
+.fin .sp{margin-left:auto}
+
+@media(max-width:600px){
+  .intro h1{font-size:26px}
+  .nav{flex-wrap:wrap}
+}
+</style></head>
+<body>
+
+<div class="band">
+  <div class="bandwrap">
+    <header class="nav">
+      <a class="brand" href="https://vbv.agenticit.ch/"><span><b>vbv.agenticit.ch</b><small>Prüfungsvorbereitung</small></span></a>
+      <span class="sp"></span>
+      <a class="lnk" href="https://vbv.agenticit.ch/">Startseite</a>
+      <a class="btn-ghost" href="/login.html">Anmelden</a>
+    </header>
+    <div class="intro">
+      <p class="eyebrow">VBV-PrÃ¼fungsvorbereitung</p>
+      <h1>Konto erstellen</h1>
+      <p class="lead">FÃ¼r die PrÃ¼fungsvorbereitung mit interaktiven Modulen, Ãœbungsfragen und KI-Coach.</p>
+      <ul class="benes">
+        <li><span class="chk">&#10003;</span><b>115</b>&nbsp;Lektionen in <b>23</b>&nbsp;Modulen</li>
+        <li><span class="chk">&#10003;</span>KI-Coach erstellt Ãœbungsfragen und Fallstudien</li>
+        <li><span class="chk">&#10003;</span>Fortschritt, Fehlerquiz und Zertifikat</li>
+      </ul>
+      <p class="trust">In der Schweiz entwickelt. SSL-verschlÃ¼sselt.</p>
+    </div>
+  </div>
+</div>
+
+<main class="light">
+
+  <!-- Zustand: nur Einladung mÃ¶glich, kein Token in der URL -->
+  <div class="card notice hidden" id="stateInviteOnly">
+    <h2>Registrierung</h2>
+    <p>Ein Konto fÃ¼r vbv.agenticit.ch entsteht nur Ã¼ber eine persÃ¶nliche Einladung. Wende dich an deine Ansprechperson, wenn du noch keine Einladung erhalten hast.</p>
+    <a class="btn-back" href="/login.html">Zur Anmeldung</a>
+  </div>
+
+  <!-- Zustand: Token vorhanden, aber ungÃ¼ltig oder bereits verwendet -->
+  <div class="card notice hidden" id="stateInvalid">
+    <h2>Einladung ungÃ¼ltig</h2>
+    <p>Diese Einladung ist ungÃ¼ltig oder wurde bereits verwendet. Bitte wende dich an deine Ansprechperson fÃ¼r eine neue Einladung.</p>
+    <a class="btn-back" href="/login.html">Zur Anmeldung</a>
+  </div>
+
+  <!-- Zustand: Formular (gÃ¼ltige Einladung oder freie Registrierung) -->
+  <div class="card hidden" id="stateForm">
+    <h2>Konto erstellen</h2>
+    <p class="csub" id="csub">Registriere dich fÃ¼r die PrÃ¼fungsvorbereitung.</p>
+    <div class="two">
+      <div><label for="firstName">Vorname</label><input id="firstName" autocomplete="given-name" placeholder="Vorname"></div>
+      <div><label for="lastName">Name</label><input id="lastName" autocomplete="family-name" placeholder="Nachname"></div>
+    </div>
+    <label for="email">E-Mail</label>
+    <input id="email" type="email" autocomplete="email" placeholder="du@beispiel.ch">
+    <label for="phone">Telefon</label>
+    <input id="phone" type="tel" autocomplete="tel" placeholder="079 123 45 67">
+    <label for="company">Firmenname <span class="opt-tag">(optional)</span></label>
+    <input id="company" autocomplete="organization" placeholder="Firma">
+    <div id="planBlock">
+      <label>Dein Paket</label>
+      <div class="plans" id="planPick">
+        <button type="button" class="plan" data-p="free">Free</button>
+        <button type="button" class="plan" data-p="starter">Starter</button>
+        <button type="button" class="plan" data-p="pro">Pro<span class="sub">empfohlen</span></button>
+      </div>
+    </div>
+    <label for="pw">Passwort</label>
+    <input id="pw" type="password" autocomplete="new-password" placeholder="mindestens 8 Zeichen">
+    <button class="go" id="go" type="button">Konto erstellen</button>
+    <div class="err" id="err" role="alert"></div>
+    <span class="legal">Mit der Registrierung akzeptierst du die <a href="/agb.html">AGB</a> und die <a href="/datenschutz.html">DatenschutzerklÃ¤rung</a>.</span>
+    <div class="alt">Schon ein Konto? <a href="/login.html">Anmelden</a></div>
+  </div>
+
+</main>
+
+<footer class="band">
+  <div class="bandwrap fin">
+    <span>Made by <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a> in Switzerland · © <span id="yr"></span> AgenticIT · Mitglied swissICT, SWICO, swiss MARKETING</span>
+    <a href="/agb.html">AGB</a><a href="/datenschutz.html">Datenschutz</a><a href="/kontakt.html">Kontakt</a><a href="/kontakt.html">Impressum</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+var INVITE_TOKEN = '';
+var PLAN = 'pro';
+
+function showState(id){
+  ['stateInviteOnly','stateInvalid','stateForm'].forEach(function(s){
+    document.getElementById(s).classList.toggle('hidden', s !== id);
+  });
+}
+
+function pickPlan(p){
+  PLAN = p;
+  document.querySelectorAll('#planPick .plan').forEach(function(b){
+    b.classList.toggle('sel', b.getAttribute('data-p') === p);
+  });
+}
+document.querySelectorAll('#planPick .plan').forEach(function(b){
+  b.addEventListener('click', function(){ pickPlan(b.getAttribute('data-p')); });
+});
+
+function val(id){ return document.getElementById(id).value.trim(); }
+
+function showForm(opts){
+  showState('stateForm');
+  var planBlock = document.getElementById('planBlock');
+  var csub = document.getElementById('csub');
+  if(opts && opts.invite){
+    INVITE_TOKEN = opts.token;
+    var email = document.getElementById('email');
+    email.value = opts.data.email || '';
+    email.readOnly = true;
+    if(opts.data.firstName) document.getElementById('firstName').value = opts.data.firstName;
+    if(opts.data.lastName) document.getElementById('lastName').value = opts.data.lastName;
+    planBlock.style.display = 'none';
+    PLAN = 'pro';
+    csub.textContent = 'Einladung fÃ¼r ' + (opts.data.email || '') + (opts.data.role === 'admin' ? ' (Administrator)' : '') + '. Lege dein Passwort fest.';
+  } else {
+    INVITE_TOKEN = '';
+    planBlock.style.display = '';
+    pickPlan('pro');
+    csub.textContent = 'Registriere dich fÃ¼r die PrÃ¼fungsvorbereitung.';
+  }
+}
+
+async function reg(){
+  var b = document.getElementById('go'), err = document.getElementById('err');
+  err.textContent = '';
+  if(!val('firstName') || !val('lastName')){ err.textContent = 'Bitte Vor- und Nachname angeben.'; return; }
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))){ err.textContent = 'Bitte gÃ¼ltige E-Mail angeben.'; return; }
+  if(!val('phone')){ err.textContent = 'Bitte Telefonnummer angeben.'; return; }
+  if(document.getElementById('pw').value.length < 8){ err.textContent = 'Passwort mindestens 8 Zeichen.'; return; }
+  b.disabled = true; b.textContent = 'Wird erstelltâ€¦';
+  try{
+    var r = await fetch('/api/register', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({
+        firstName: val('firstName'), lastName: val('lastName'), email: val('email'),
+        phone: val('phone'), company: val('company'), password: document.getElementById('pw').value,
+        invite: INVITE_TOKEN, plan: PLAN
+      })
+    });
+    var d = {};
+    try{ d = await r.json(); }catch(e){}
+    if(r.ok){
+      location.href = '/app';
+    } else if(r.status === 403){
+      err.textContent = d.error || 'Diese Registrierung ist nur mit einer gÃ¼ltigen Einladung mÃ¶glich. Bitte wende dich an deine Ansprechperson.';
+    } else {
+      err.textContent = d.error || 'Registrierung nicht mÃ¶glich. Bitte prÃ¼fe deine Angaben.';
+    }
+  }catch(e){ err.textContent = 'Netzwerkfehler. Bitte versuche es erneut.'; }
+  b.disabled = false; b.textContent = 'Konto erstellen';
+}
+document.getElementById('go').addEventListener('click', reg);
+document.getElementById('pw').addEventListener('keydown', function(e){ if(e.key==='Enter') reg(); });
+
+async function init(){
+  var cfg = { inviteOnly: true };
+  try{
+    var rc = await fetch('/api/config');
+    if(rc.ok){ var dc = await rc.json(); if(dc && typeof dc.inviteOnly === 'boolean') cfg = dc; }
+  }catch(e){ /* im Zweifel: Einladung voraussetzen, wie Server-Standard */ }
+
+  var params = new URLSearchParams(location.search);
+  var token = params.get('token') || params.get('invite') || '';
+
+  if(token){
+    try{
+      var ri = await fetch('/api/invite?token=' + encodeURIComponent(token));
+      if(ri.ok){
+        var di = await ri.json();
+        if(di && di.email){
+          showForm({ invite:true, token: token, data: di });
+          document.body.setAttribute('data-ready','1');
+          return;
+        }
+      }
+      showState('stateInvalid');
+    }catch(e){
+      showState('stateInvalid');
+    }
+    document.body.setAttribute('data-ready','1');
+    return;
+  }
+
+  if(cfg.inviteOnly){
+    showState('stateInviteOnly');
+  } else {
+    showForm({ invite:false });
+  }
+  document.body.setAttribute('data-ready','1');
+}
+init();
+</script>
+
+<script>
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  var FLAG='vbv_purged_v8';
+  function nuke(){
+    var jobs=[];
+    if(window.caches&&caches.keys){jobs.push(caches.keys().then(function(k){return Promise.all(k.map(function(x){return caches.delete(x);}));}));}
+    jobs.push(navigator.serviceWorker.getRegistrations().then(function(r){return Promise.all(r.map(function(x){return x.unregister();}));}));
+    return Promise.all(jobs);
+  }
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('/sw-v8.js?v=8').catch(function(){});
+    nuke().then(function(){
+      if(sessionStorage.getItem(FLAG)==='1') return;
+      sessionStorage.setItem(FLAG,'1');
+      var u=new URL(location.href); u.searchParams.set('_vbv','8'); location.replace(u.toString());
+    }).catch(function(){});
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,7 @@
+Tragbarkeitsrechner Wohneigentum.
+
+Als Faustregel braucht die Kundschaft mindestens zwanzig Prozent des Kaufpreises als Eigenkapital. Die Hypothek beträgt meist achtzig Prozent der Anlagekosten. Bei bestimmten Objekten wie Zweitwohnungen kann sie nur fünfzig bis sechzig Prozent betragen.
+
+Für die laufende Belastung wird mit einem kalkulatorischen Hypothekarzins von fünf Komma null Prozent gerechnet, nicht mit dem aktuellen Marktzins. Dazu kommen Amortisation und Nebenkosten. Die zweite Hypothek wird üblicherweise über fünfzehn Jahre zurückbezahlt. Einmalige Nebenkosten betragen als Faustregel rund ein Prozent des Kaufpreises, ohne Kapitalsteuern.
+
+Zins, Amortisation und Nebenkosten ergeben die Jahresbelastung. Multipliziert mit drei ergibt sie das nötige Zieleinkommen. Die Belastung darf höchstens ein Drittel des Jahreseinkommens ausmachen. Der Rechner ist ein Hilfsmittel und ersetzt weder persönliche Beratung noch die Finanzierungszusage der Bank.

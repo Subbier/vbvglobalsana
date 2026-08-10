@@ -1,0 +1,20 @@
+{
+  "version": "2026.1",
+  "updated": "2026-08-07",
+  "note": "Referenzwerte für Formulare und Lehrgang — wird über den Content-Kanal aktualisiert.",
+  "ahv": {
+    "min_rente_monat": 1260,
+    "max_rente_monat": 2520,
+    "beitragssatz_an": 0.053,
+    "beitragssatz_ag": 0.053
+  },
+  "bvg": {
+    "koordinationsabzug": 26460,
+    "eintrittsschwelle": 22680,
+    "max_versicherter_lohn": 90720
+  },
+  "saeule3a": {
+    "max_mit_pk": 7258,
+    "max_ohne_pk": 36288
+  }
+}

@@ -1,0 +1,17 @@
+Personen-, Sach- oder Vermögensversicherung.
+
+Dieses Einteilungskriterium fragt nach dem versicherten Objekt. Wird eine Person, ein körperlicher Gegenstand oder das Geldvermögen geschützt?
+
+Bei der Personenversicherung ist das versicherte Risiko eine Person. Die Leistung wird fällig, wenn sich eine Gefahr an dieser Person verwirklicht. Die Lebensversicherung schützt vor finanziellen Folgen des Todes. Die Unfallversicherung schützt vor finanziellen Folgen eines Unfalls. Die Krankenversicherung schützt vor finanziellen Folgen einer Krankheit. Die Invalidenversicherung schützt vor finanziellen Folgen einer Invalidität.
+
+Bei der Sachversicherung ist ein körperlicher Gegenstand versichert. Der Schutz greift, wenn dieser Gegenstand beschädigt oder zerstört wird oder abhandenkommt. Beispiele sind die Feuerversicherung für ein Haus, die Hausratversicherung für die Wohnungseinrichtung bei Diebstahl oder Wasserschaden und die Kaskoversicherung für ein Fahrzeug.
+
+Bei der Vermögensversicherung ist das Geldvermögen einer Person oder eines Unternehmens versichert. Die Haftpflichtversicherung übernimmt einen Schaden, der einer anderen Person versehentlich zugefügt wird. Die Rechtsschutzversicherung übernimmt Anwalts- und Gerichtskosten. Die Betriebsunterbrechungsversicherung übernimmt Stillstandkosten nach einer Betriebspanne. Die Hagelversicherung schützt Bauern und Gärtnereien vor Ernteausfällen.
+
+Die Zuordnung beginnt immer mit der Frage: Was ist unmittelbar geschützt? Verwirklicht sich die Gefahr an einer Person, handelt es sich um eine Personenversicherung. Ist ein körperlicher Gegenstand betroffen, ist es eine Sachversicherung. Wird das Geldvermögen gemindert, ist es eine Vermögensversicherung.
+
+Die Rechtsschutzversicherung gehört damit zur Vermögensversicherung. Sie deckt die Vermögensminderung durch Anwalts- und Gerichtskosten und schützt weder eine Person noch eine Sache unmittelbar.
+
+Ein Vertrag kann mehrere Kategorien enthalten. Bei einer Motorfahrzeugversicherung ist der Kaskoteil eine Sachversicherung. Der Haftpflichtteil ist eine Vermögensversicherung. In der Prüfung muss deshalb der jeweilige Vertragsteil beurteilt werden.
+
+Merke: Frage zuerst, was unmittelbar geschützt wird: eine Person, eine Sache oder das Vermögen.

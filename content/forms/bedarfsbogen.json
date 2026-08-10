@@ -1,0 +1,63 @@
+{
+  "id": "bedarfsbogen",
+  "title": "Bedarfsbogen (kurz)",
+  "category": "Allgemein",
+  "pages": 1,
+  "description": "Kurzer Bedarfsbogen für das Erstgespräch — eine Seite.",
+  "fields": [
+    {
+      "id": "kunde",
+      "label": "Kunde",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "datum",
+      "label": "Datum",
+      "type": "date"
+    },
+    {
+      "id": "situation",
+      "label": "Lebens-/Firmentsituation",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "prioritaet",
+      "label": "Priorität (Tod / IV / Alter / Sach)",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "bestand",
+      "label": "Bestehende Deckungen",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "luecken",
+      "label": "Erkannte Lücken",
+      "type": "textarea",
+      "rows": 2,
+      "wide": true
+    },
+    {
+      "id": "naechster",
+      "label": "Nächster Schritt",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "unterschrift",
+      "label": "Unterschrift Kunde",
+      "type": "text"
+    },
+    {
+      "id": "berater",
+      "label": "Berater/in",
+      "type": "text"
+    }
+  ]
+}

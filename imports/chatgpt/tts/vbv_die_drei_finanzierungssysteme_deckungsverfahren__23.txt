@@ -1,0 +1,21 @@
+Die drei Finanzierungssysteme, auch Deckungsverfahren genannt.
+
+Ein Versicherer muss Leistungen zum richtigen Zeitpunkt finanzieren. Es gibt Umlage-, Kapitaldeckungs- und Bedarfsdeckungsverfahren.
+
+Beim Umlageverfahren finanzieren laufende Beiträge direkt die laufenden Leistungen. Das passt zu obligatorischen Versicherungen mit grossen Beständen. Die Alters- und Hinterlassenenversicherung sowie die Invalidenversicherung arbeiten so und sichern ein Grundeinkommen in der Grössenordnung von zweitausend Franken monatlich. Erwerbstätige finanzieren Renten für Alte, Hinterlassene und Invalide. Steigende Lebenserwartung und sinkende Geburtenrate belasten das System. Der Staat leistet Zuschüsse, und ein Ausgleichsfonds stabilisiert schlechte Jahre.
+
+Beim Kapitaldeckungsverfahren spart jede Person mit eigenen Prämien für sich. Prämien, technischer Zins und allfällige Überschüsse bilden Deckungskapital. Das Verfahren passt zur beruflichen Vorsorge und zum Sparanteil von Lebensversicherungen.
+
+Lorenz Wehrli ist achtundzwanzig und schliesst eine gemischte Lebensversicherung ab. Stirbt er, erhält seine Frau das Todesfallkapital. Erlebt er das Vertragsende, erhält er sein angespartes Kapital für eine Weltreise. Der technische Zinssatz beträgt im Beispiel null Komma fünfundzwanzig Prozent pro Jahr. Bei höheren Marktzinsen kommt eine Überschussbeteiligung hinzu.
+
+Beim Bedarfsdeckungsverfahren wird die Prämie vorausberechnet. Ein Teil bildet eine technische Reserve für Irrtums- und Zufallsrisiken sowie künftige Fälle. Der Rest deckt laufende Leistungen. Für gemeldete, aber später bezahlte Fälle werden Rückstellungen gebildet. Das Verfahren passt zu konstanten, gut schätzbaren Risiken und Laufzeiten von meist einem bis fünf Jahren. Es ist in der Schweizer Privatversicherung am weitesten verbreitet.
+
+Warum eignet sich Umlage weniger für freiwillige Privatversicherungen? Bei zwanzigtausend Rechtsschutzversicherten und Prozesskosten von zwei Millionen Franken beträgt die Risikoprämie einhundert Franken. Kündigen eintausend Mitglieder, sinken die Einnahmen auf eine Million neunhunderttausend Franken, während laufende Fälle kaum abnehmen. Es fehlen fast einhunderttausend Franken.
+
+Reserven sind allgemeine Sicherheitspolster für schlechte Zeiten sowie Irrtums- und Zufallsrisiken. Rückstellungen betreffen absehbare Auslagen, deren genaue Höhe noch nicht feststeht, etwa einen gemeldeten Schaden.
+
+Unabhängig vom Verfahren kann die Prämie gleichmässig oder individuell verteilt werden. Beim Prämiendurchschnitt zahlen alle gleich viel. Bei individueller Bemessung folgt die Prämie dem persönlichen Risiko.
+
+Merke: Umlage finanziert laufend, Kapitaldeckung spart individuell und Bedarfsdeckung arbeitet mit vorausberechneter Prämie, Reserven und Rückstellungen.
+
+Rechtsgrundlage sind Artikel siebzehn folgende des Versicherungsaufsichtsgesetzes.

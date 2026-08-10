@@ -1,0 +1,29 @@
+Der Versicherer betreibt selbst Risikomanagement.
+
+Ein Versicherer legt Prämien fest, bevor die tatsächlichen Leistungen bekannt sind. Versicherungsmathematiker werten zuerst Schadenzahlen vergangener Jahre aus. Diese Diagnose rechnen sie mit mathematischen Methoden in die Zukunft hoch. Weil die Zukunft nicht exakt bekannt ist, kann das Ergebnis von der Prognose abweichen. Diese Abweichung ist das versicherungstechnische Risiko.
+
+Es gibt zwei Arten. Beim Zufallsrisiko schwankt die Schadenzahl zufällig um den erwarteten Wert. Statt rund viertausend Einbrüchen treten beispielsweise in einem Jahr viertausendeinundzwanzig, im nächsten dreitausendneunhundertneunzig auf. Solche Schwankungen lassen sich einrechnen.
+
+Beim Irrtumsrisiko war die Diagnose oder Prognose fehlerhaft, weil sich Gegebenheiten unbemerkt verändert hatten. Vor dem elften September zweitausendeins fehlte die Gefahr gezielter Selbstmordattentate mit Flugzeugen in bisherigen Prognosen. Irrtumsrisiken sind gefährlicher, weil unbekannte Gefahren nicht eingeplant werden können.
+
+Der Versicherer kann Risiken meiden, vermindern, abwälzen oder selbst tragen. Massnahmen im Verhältnis zur Kundschaft heissen primäre Risikobegrenzung. Die Übertragung an andere Risikoträger heisst sekundäre Risikobegrenzung.
+
+Primär baut der Versicherer grosse, homogene Bestände auf. Gefahren, Kundengruppen und maximale Leistungen sollen ähnlich sein, damit das Gesetz der grossen Zahl wirkt. Geografische Streuung vermindert Kumule.
+
+Der Versicherer kann Anträge ablehnen, wenn die erwarteten Leistungen die Prämie wahrscheinlich übersteigen. Eine Ausnahme sind Bereiche mit gesetzlicher Versicherungspflicht, etwa die Grundversicherung der Krankenversicherung. Allgemeine Ausschlüsse gelten für den ganzen Bestand, zum Beispiel das Kriegsrisiko. Besondere Ausschlüsse gelten nur für eine Police, zum Beispiel eine bestehende Krankheit bei einer Lebensversicherung.
+
+Eine weitere Massnahme ist die Selbstbeteiligung. Selbstbehalt oder Franchise lassen die versicherte Person einen Teil des Schadens tragen. Das senkt Leistungen, fördert sorgfältiges Verhalten und spart Bearbeitungskosten bei Bagatellschäden.
+
+Bei der prozentualen Selbstbeteiligung trägt die Kundschaft einen festen Prozentsatz. Bei der Abzugsfranchise wird ein fester Betrag abgezogen. Bei der Integralfranchise zahlt die Kundschaft unterhalb der Schwelle alles; oberhalb zahlt der Versicherer den ganzen Schaden. Ein Deckungslimit begrenzt die maximale Leistung. Bei der Wartefrist beginnt die Leistung erst nach einer bestimmten Zeit ab Schaden. Mischformen kombinieren mehrere Arten.
+
+Bei einer Integralfranchise von fünftausend Franken trägt das Unternehmen einen Schaden von viertausend Franken selbst. Einen Schaden von sechstausend Franken zahlt der Versicherer vollständig. Bei einer Jahresfranchise von dreihundert Franken zahlt die Krankenversicherung erst die darüberliegenden Kosten. Danach können zusätzlich zehn Prozent Selbstbeteiligung anfallen, höchstens siebenhundert Franken pro Jahr. Ein Türschaden von einhundertneunzig Franken bleibt bei einem Selbstbehalt von zweihundert Franken vollständig bei Familie Bosshard.
+
+Wartefrist und Karenzfrist dürfen nicht verwechselt werden. Die Wartefrist beginnt mit dem Schadenfall. Die Karenzfrist beginnt mit dem Vertragsabschluss; erst nach ihrem Ablauf ist der Vertrag in Kraft.
+
+Bei der Mitversicherung teilen mehrere Versicherer eine grosse Versicherung. Ein führender Versicherer übernimmt die Administration und erhält eine Führungsprovision. In einem Versicherungspool bringen Versicherer besondere Risiken in einen gemeinsamen Topf ein. Beispiele sind Pools für Elementarschäden, Erdbebendeckung, Nuklearrisiken und Luftfahrtversicherungen. Der Luftfahrtpool nimmt seit zweitausendsieben keine neuen Geschäfte an.
+
+Rückversicherung ist die Versicherung des Versicherers. Der Erstversicherer überträgt gegen Prämie einen Teil seiner Risiken. So gibt er Zufalls- und Irrtumsrisiken weiter, kann grössere Verträge abschliessen und nutzt weltweites Fachwissen. Beispiele sind Swiss Re und SCOR.
+
+Rechtsgrundlage ist Artikel zweiundzwanzig des Versicherungsaufsichtsgesetzes zu Geschäftsorganisation und angemessenem Risikomanagement.
+
+Merke: Der Versicherer begrenzt Risiken zuerst gegenüber der Kundschaft und danach gegenüber Pool oder Rückversicherer.

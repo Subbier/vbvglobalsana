@@ -1,0 +1,77 @@
+{
+  "id": "vorsorge_hilfsraster",
+  "title": "Hilfsraster Vorsorge (Alter / Tod / IV)",
+  "category": "Vorsorge",
+  "pages": 1,
+  "description": "Eine Seite für die Vorsorgeanalyse — Beträge und Lücken.",
+  "fields": [
+    {
+      "id": "kunde",
+      "label": "Kunde",
+      "type": "text",
+      "wide": true
+    },
+    {
+      "id": "datum",
+      "label": "Datum",
+      "type": "date"
+    },
+    {
+      "id": "einkommen",
+      "label": "Jahreseinkommen (CHF)",
+      "type": "text"
+    },
+    {
+      "id": "bedarf_alter",
+      "label": "Bedarf Alter",
+      "type": "text"
+    },
+    {
+      "id": "deckung_alter",
+      "label": "Deckung Alter",
+      "type": "text"
+    },
+    {
+      "id": "luecke_alter",
+      "label": "Lücke Alter",
+      "type": "text"
+    },
+    {
+      "id": "bedarf_tod",
+      "label": "Bedarf Tod",
+      "type": "text"
+    },
+    {
+      "id": "deckung_tod",
+      "label": "Deckung Tod",
+      "type": "text"
+    },
+    {
+      "id": "luecke_tod",
+      "label": "Lücke Tod",
+      "type": "text"
+    },
+    {
+      "id": "bedarf_iv",
+      "label": "Bedarf Invalidität",
+      "type": "text"
+    },
+    {
+      "id": "deckung_iv",
+      "label": "Deckung Invalidität",
+      "type": "text"
+    },
+    {
+      "id": "luecke_iv",
+      "label": "Lücke Invalidität",
+      "type": "text"
+    },
+    {
+      "id": "empfehlung",
+      "label": "Empfehlung",
+      "type": "textarea",
+      "rows": 3,
+      "wide": true
+    }
+  ]
+}

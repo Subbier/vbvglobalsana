@@ -1,0 +1,4 @@
+VBV Testvorlagen (Neutral)
+Quelle: G:\...\VBV App\Downloads\Neutral\*.docx
+Format: Word .docx — bearbeitbar und ausdruckbar.
+Stand: Testversion für die Akademie-App.

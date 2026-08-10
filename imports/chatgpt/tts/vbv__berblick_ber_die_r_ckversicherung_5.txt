@@ -1,0 +1,29 @@
+Überblick über die Rückversicherung.
+
+Rückversicherung ist die Versicherung des Versicherers. Sie verteilt Grossrisiken weiter und schützt den Erstversicherer vor finanzieller Überlastung. Die Kundschaft hat dabei nur einen Vertrag mit dem Erstversicherer. Der Rückversicherer steht nie direkt mit der Kundschaft in einem Vertragsverhältnis.
+
+Zuerst wird nach fakultativer und obligatorischer Rückversicherung unterschieden. Bei der fakultativen Rückversicherung wird ein einzelner Vertrag gezielt rückversichert, etwa eine grosse Versicherung für ein Grossunternehmen. Bei der obligatorischen Rückversicherung vereinbaren Erst- und Rückversicherer die Deckung eines ganzen Bestands. Bestehende und künftige Verträge einer Sparte sind automatisch erfasst. Deshalb spricht man auch von Vertragsrückversicherung.
+
+Eine zweite Unterscheidung lautet proportional oder nicht proportional. Bei der proportionalen Rückversicherung beteiligt sich der Rückversicherer mit einem festen Prozentsatz an Haftung, Prämie und Schaden. Sie wird auch Summenrückversicherung genannt. Obergrenze ist die Vertragslimite.
+
+Bei der nicht proportionalen Rückversicherung beteiligt sich der Rückversicherer nur an Schäden, die einen vereinbarten Selbstbehalt übersteigen. Dieser Selbstbehalt heisst Priorität. Die Leistung reicht bis zur Deckungsobergrenze. Diese Form wird auch Schadenrückversicherung genannt.
+
+Merke: Fakultativ oder obligatorisch bestimmt den Umfang der rückversicherten Verträge. Proportional oder nicht proportional bestimmt die Beteiligung des Rückversicherers.
+
+Proportionale Rückversicherung sieht äusserlich wie Mitversicherung aus. Der Unterschied ist die Vertragsbeziehung. Der Rückversicherer hat nur einen Vertrag mit dem Erstversicherer, nie mit der Kundschaft.
+
+Ein Rechenbeispiel. Die Versicherungssumme beträgt fünf Millionen Franken, die Prämie zehntausend Franken und der Schaden drei Millionen Franken. Werden proportional fünfzig Prozent abgegeben, übernimmt der Rückversicherer zweieinhalb Millionen Franken Haftung, fünftausend Franken Prämie und eineinhalb Millionen Franken Schaden.
+
+Bei einer nicht proportionalen Deckung mit einer Priorität von zweieinhalb Millionen Franken und einer Deckung von fünfhunderttausend Franken übernimmt der Rückversicherer fünfhunderttausend Franken vom Schaden. Die Prämie für diese Deckung wird separat vereinbart.
+
+Bei der proportionalen Rückversicherung gibt es zwei wichtige Formen. In der Quoten-Rückversicherung gilt ein fester Prozentsatz für alle Verträge des Bestands bis zur Vertragslimite. Behält der Erstversicherer vierzig Prozent, gibt er sechzig Prozent ab, beispielsweise bis zu einer Vertragslimite von einer Million Franken.
+
+Beim Summenexzedenten trägt der Erstversicherer jeden Vertrag bis zu einem Selbstbehalt allein. Dieser heisst ein Maximum. Der Rückversicherer übernimmt nur den übersteigenden Teil. Der Prozentsatz ist deshalb je Vertrag verschieden. Bei siebenhunderttausend Franken Haftung und fünfhunderttausend Franken Selbstbehalt übernimmt der Rückversicherer zweihunderttausend Franken. Das sind zwei Siebtel von Haftung, Prämie und Schaden.
+
+Auch die nicht proportionale Rückversicherung hat zwei wichtige Formen. Bei der Deckung pro Risiko wird jeder Einzelschaden separat geprüft. Dreissig Autos mit Kaskoschäden aus demselben Hagelschlag gelten als dreissig einzelne Risiken.
+
+Bei der Deckung pro Ereignis werden alle Schäden aus demselben Ereignis zu einem Gesamtschaden addiert. Derselbe Hagelschlag zählt dann als ein einziges Ereignis. Der Rückversicherer leistet, wenn dieser Gesamtschaden die Priorität übersteigt.
+
+Rechtsgrundlage ist Artikel siebzehn des Versicherungsaufsichtsgesetzes zur Rückversicherung und zur angemessenen Risikodeckung des Erstversicherers.
+
+Für die Prüfung gilt: Quote bedeutet ein fester Prozentsatz für den Bestand. Beim Summenexzedenten trägt der Erstversicherer zuerst sein Maximum; nur der darüberliegende Teil wird abgegeben.

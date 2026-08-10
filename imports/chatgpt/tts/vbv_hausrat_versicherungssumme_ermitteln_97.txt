@@ -1,0 +1,7 @@
+Hausrat: Versicherungssumme ermitteln.
+
+Massgebend ist der heutige Neuwert des gesamten Hausrats. Separat versicherte Wertsachen werden nicht nochmals eingerechnet.
+
+Bei der Schnellberechnung gilt ein Richtwert nach Zimmer- und Personenzahl. Kinder unter vierzehn Jahren zählen als halbe Person. Für eine einfache Einrichtung gilt der Faktor null Komma sieben, für eine gehobene Einrichtung der Faktor eins Komma drei. Danach werden Hobby- und Freizeitgegenstände, Elektronik, Sammlungen, Schmuck und der übrige Haushalt ergänzt. Bei der detaillierten Berechnung wird jeder Raum einzeln erfasst.
+
+Auf das Zwischentotal kommt eine empfohlene Reserve von zehn Prozent für Neuanschaffungen. Erst danach ergibt sich die Versicherungssumme. Ist sie zu tief, liegt Unterversicherung vor. Der Versicherer kürzt die Leistung im Verhältnis von Versicherungssumme zu tatsächlichem Wert. Das Hilfsblatt wird beim Abschluss und nach grösseren Veränderungen aktualisiert.

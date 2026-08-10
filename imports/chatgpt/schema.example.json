@@ -1,0 +1,21 @@
+[
+  {
+    "id": "vbv_von_der_gegenseitigen_hilfe_zur_gefahrengemeinscha_0",
+    "title": "Von der gegenseitigen Hilfe zur Gefahrengemeinschaft",
+    "bereich": "grundwissen",
+    "fach": "krankenzusatz",
+    "thema": "Was Versicherung ist",
+    "html": "<h1>Von der gegenseitigen Hilfe zur Gefahrengemeinschaft</h1>\n<p>Beispieltext.</p>\n<figure class=\"viz\" data-viz=\"v1\"><figcaption>Von Hilfe zur Versicherung</figcaption></figure>\n<h2>Prüfungs-Check</h2>\n<ul><li>Punkt 1</li></ul>",
+    "visuals": [
+      {
+        "id": "v1",
+        "type": "timeline",
+        "title": "Entwicklung",
+        "caption": "Von Nachbarschaftshilfe zur Gefahrengemeinschaft.",
+        "svg": "<svg viewBox=\"0 0 640 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"160\" rx=\"18\" fill=\"#F7F8FA\"/><text x=\"32\" y=\"40\" fill=\"#141824\" font-size=\"16\" font-family=\"system-ui,sans-serif\" font-weight=\"700\">Hilfe → Gemeinschaft → Versicherung</text><circle cx=\"80\" cy=\"100\" r=\"14\" fill=\"#8FE05A\"/><circle cx=\"320\" cy=\"100\" r=\"14\" fill=\"#8FE05A\"/><circle cx=\"560\" cy=\"100\" r=\"14\" fill=\"#8FE05A\"/><line x1=\"94\" y1=\"100\" x2=\"306\" y2=\"100\" stroke=\"#ECEEF3\" stroke-width=\"6\"/><line x1=\"334\" y1=\"100\" x2=\"546\" y2=\"100\" stroke=\"#ECEEF3\" stroke-width=\"6\"/></svg>"
+      }
+    ],
+    "tts_script": "Von der gegenseitigen Hilfe zur Gefahrengemeinschaft. Beispieltext zum Vorlesen.",
+    "tts_filename": "lektion-vbv_von_der_gegenseitigen_hilfe_zur_gefahrengemeinscha_0.mp3"
+  }
+]

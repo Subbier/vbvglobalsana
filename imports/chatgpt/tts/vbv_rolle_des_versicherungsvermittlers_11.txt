@@ -1,0 +1,27 @@
+Rolle des Versicherungsvermittlers.
+
+Bei Versicherungsvermittlern zählt nicht die Berufsbezeichnung, sondern die Tätigkeit und das Treueverhältnis. Diese Einteilung bestimmt insbesondere, wer als ungebunden gilt und sich ins Vermittlerregister eintragen darf.
+
+Nach Artikel vierzig des Versicherungsaufsichtsgesetzes ist Versicherungsvermittler, wer im Interesse eines Versicherungsunternehmens oder einer anderen Person Versicherungsverträge anbietet oder abschliesst. Ein ungebundener Vermittler steht in einem Treueverhältnis zur versicherten Person und handelt in deren Interesse. Alle anderen Vermittler gelten als gebunden. Wer nur Daten oder Informationen liefert, gilt nicht als Vermittler.
+
+Für die Einteilung zählen drei Kriterien. Die Funktion lautet Agent oder Broker. Der vertragsrechtliche Status lautet Arbeitnehmer oder selbstständig erwerbend. Der aufsichtsrechtliche Status lautet gebunden oder ungebunden. Diese Kriterien beantworten unterschiedliche Fragen und dürfen nicht vermischt werden.
+
+Der Agent handelt im Auftrag des Versicherungsunternehmens. Er hat einen Vertrag mit dem Versicherer und vertritt dessen Interessen. Vertritt er mehrere Versicherer, heisst er Mehrfachagent. Weitere Formen sind Exklusivagent, Annexvermittler und Gelegenheitsagent.
+
+Der Broker, auch Makler genannt, handelt im Auftrag der versicherten Person. Er hat einen Vertrag mit ihr und vertritt ihre Interessen gegenüber Versicherern. Dazu gehören unabhängige Broker und ihre angestellten Vermittler sowie Versicherungsbüros und Finanzdienstleister ohne Bindung an einen Versicherer.
+
+Vertragsrechtlich können Vermittler angestellt oder selbstständig sein. Angestellte Vermittler arbeiten aufgrund eines Einzelarbeitsvertrags oder eines Handelsreisendenvertrags. Letzterer gilt, wenn mehr als fünfzig Prozent der Arbeitszeit ausserhalb der Geschäftsräume des Arbeitgebers geleistet werden. Massgebend sind Artikel dreihundertsiebenundvierzig folgende und ergänzend Artikel dreihundertneunzehn folgende des Obligationenrechts.
+
+Selbstständige Vermittler arbeiten aufgrund eines Auftrags, insbesondere eines Agenturvertrags, nicht aufgrund eines Arbeitsvertrags. Massgebend sind Artikel dreihundertvierundneunzig folgende und Artikel vierhundertachtzehn a folgende des Obligationenrechts.
+
+Zu den unselbstständigen Vermittlern gehören etwa Regie-Generalagenten, angestellte Kundenberater und angestellte Vermittler eines Brokerunternehmens. Selbstständig sind etwa Unternehmer-Generalagenten, Exklusiv- oder Mehrfachagenten, Gelegenheitsvermittler und ungebundene Broker.
+
+Aufsichtsrechtlich entscheidet das Treueverhältnis. Ungebundene Vermittler stehen im Treueverhältnis zur versicherten Person. Eine Zusammenarbeit mit einem Versicherer darf sie nicht daran hindern, auch für andere Versicherer tätig zu sein. Dazu gehören selbstständige Broker und ihre angestellten Vermittler.
+
+Gebundene Vermittler stehen im Treueverhältnis zu einem Versicherungsunternehmen. Dazu gehören angestellte Kundenberater, Regie-Generalagenten sowie gebundene Unternehmer-Generalagenten und Gelegenheitsvermittler.
+
+Nach Artikel einundvierzig des Versicherungsaufsichtsgesetzes können sich grundsätzlich nur ungebundene Vermittler in das Register nach Artikel zweiundvierzig eintragen. Gebundene Vermittler nur, wenn sie eine Auslandtätigkeit nachweisen und der betreffende Staat einen Registereintrag in der Schweiz verlangt.
+
+Inhouse-Broker sind Angestellte eines Unternehmens, die dessen Versicherungsfragen bearbeiten und mit Versicherern verhandeln. Weil sie beim Versicherungsnehmer selbst angestellt sind, besteht kein entsprechender Schutzbedarf. Sie gelten aufsichtsrechtlich nicht als Vermittler.
+
+Merke: Der Agent vertritt den Versicherer, der Broker die versicherte Person. Ungebunden ist nur, wer im Treueverhältnis zur versicherten Person steht.

@@ -1,0 +1,30 @@
+# vbvglobalsana.agenticit.ch hinter Traefik
+# Eigenständiges Projekt: https://github.com/Subbier/vbvglobalsana
+services:
+  vbvapp:
+    build: .
+    container_name: vbvglobalsana
+    restart: unless-stopped
+    env_file: .env
+    expose:
+      - "3000"
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - vbvglobalsana_data:/app/data
+      - ./brand:/app/brand
+      - ./tenants:/app/tenants
+      - ./traefik-dynamic:/app/traefik-dynamic
+      - ./content:/app/content
+      - ./audio:/app/audio
+    labels:
+      - traefik.enable=true
+      - traefik.http.services.vbvglobalsana.loadbalancer.server.port=3000
+
+      - traefik.http.routers.vbvglobalsana.rule=Host(`vbvglobalsana.agenticit.ch`)
+      - traefik.http.routers.vbvglobalsana.entrypoints=websecure
+      - traefik.http.routers.vbvglobalsana.tls.certresolver=letsencrypt
+      - traefik.http.routers.vbvglobalsana.service=vbvglobalsana
+
+volumes:
+  vbvglobalsana_data:

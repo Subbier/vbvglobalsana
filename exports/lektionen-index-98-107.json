@@ -1,0 +1,464 @@
+{
+  "note": "Batch 10er Index 98-107",
+  "count": 10,
+  "lessons": [
+    {
+      "index": 98,
+      "id": "vbv_bedarfsbogen_kmu_98",
+      "title": "Bedarfsbogen KMU",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Werkzeugkasten",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Bedarfsbogen KMU"
+        },
+        {
+          "tag": "h3",
+          "text": "Wozu dient das Formular"
+        },
+        {
+          "tag": "h3",
+          "text": "Wann wird es eingesetzt"
+        },
+        {
+          "tag": "h3",
+          "text": "Die vier grossen Themenblöcke"
+        },
+        {
+          "tag": "h3",
+          "text": "Typische Schwellenwerte im Formular"
+        },
+        {
+          "tag": "h3",
+          "text": "Der häufigste Fehler"
+        }
+      ],
+      "text": "Bedarfsbogen KMU\n\n Bevor du einem Unternehmen eine Versicherungslösung vorschlägst, musst du seine Situation kennen. Der Bedarfsbogen KMU führt strukturiert durch die ganze Bedarfsanalyse eines Betriebs – prüfungsrelevant, weil er zeigt, wie eine bedarfsgerechte Beratung abläuft.\n Formular Bedarfsbogen für KMU\n Eiger Versicherungen · Exemplarisches Formular, 14 Seiten\n\n Angaben zum Betrieb\n Firma\n Rechtsform\n NOGA-Code\n Ansprechperson\n\n Ihre Prioritäten im Betrieb\n Persönliche Sicherheit\n Personal\n Sachwerte\n Haftpflichtansprüche\n Lieferanten und Kunden\n Risikomanagement\n\n Deckungen\n Berufliche Vorsorge BVG\n UVG / UVG-Zusatz\n Sachversicherung\n Betriebshaftpflicht\n\n Warum genau diese zwei Felder zählen Persönliche Sicherheit zeigt, wie gut Inhaber/-in und Familie abgesichert sind — oft die grösste Lücke bei KMU. Risikomanagement erfasst die Risikofähigkeit des Betriebs, die Grundlage jeder Deckungsempfehlung.\n\n Aufbau des 14-seitigen KMU-Bedarfsbogens von den Betriebsangaben über die Prioritäten bis zu den konkreten Deckungen.\n\n Wozu dient das Formular\n\n Es erfasst Ziele, Prioritäten und die Ist-Situation eines Unternehmens, bevor eine Offerte erstellt wird. Damit zeigst du, dass deine Empfehlung auf den tatsächlichen Bedürfnissen der Kundschaft beruht – und nicht nur auf einem Produktkatalog.\n\n Wann wird es eingesetzt\n\n Beim Erstgespräch mit einem KMU und bei der periodischen Überprüfung der Versicherungssituation, insbesondere im Zusammenspiel mit den Sozialversicherungen.\n\n Die vier grossen Themenblöcke\n\n Block Kerninhalt\n\n Prioritäten des Betriebs persönliche Sicherheit, Personal, Sachwerte, Haftpflicht, Abhängigkeiten, Risikomanagement – nach Wichtigkeit priorisiert\n\n Ist-Situation Fragen zu Vorsorge, Sachwerten, Haftung, Rechtsfällen und Risikomanagement\n\n Betriebsangaben Rechtsform, NOGA-Code, Mitarbeitende, Lohnsummen, Risikostandorte, Sicherheitsinstallationen\n\n Sparten im Detail berufliche Vorsorge, UVG, Sachversicherung, Betriebshaftpflicht, Gebäude, Fahrzeugflotte\n\n Am Schluss folgt die Zusammenfassung: Ist die Kundschaft bereit, eine passende Lösung umzusetzen? Wer beeinflusst den Entscheid mit? Und wann ist der nächste Termin?\n\n Typische Schwellenwerte im Formular\n\n Einige Fragen sind bewusst mit konkreten Grenzwerten formuliert, damit die Antwort direkt vergleichbar ist:\n\n Fahrzeugflotte: Gibt es lenkende Personen über 65 Jahren? Gab es in den letzten 3 Jahren Schadenfälle?\n\n Sachversicherung: Besondere Wertgegenstände über CHF 100’000 müssen separat deklariert werden.\n\n Betriebshaftpflicht: Der Selbstbehalt ist wählbar, meist zwischen CHF 200 und CHF 5’000.\n\n Der häufigste Fehler\n\n Wer direkt zu den Produktfragen springt und Standortbestimmung sowie Prioritätenfragen überspringt, verpasst die eigentliche Bedarfsanalyse. Die Empfehlung wirkt dann unbegründet – und im Streitfall fehlt der Nachweis einer bedarfsgerechten Beratung.\n\n Warum beginnt der Bedarfsbogen KMU nicht direkt mit den Versicherungsprodukten, sondern mit Zielen und Prioritäten des Betriebs?\n\n Nur wer Prioritäten und Ist-Situation kennt, kann eine bedarfsgerechte Lösung empfehlen. Das ist zugleich der Nachweis einer korrekten Beratung.\n\n Merke: Eine KMU-Beratung beginnt mit der Bedarfsanalyse, nicht mit dem Produkt.\n\n In der Praxis Der ausgefüllte Bedarfsbogen dient auch als Nachweis, dass die Beratung auf die tatsächliche Situation des Betriebs abgestimmt war."
+    },
+    {
+      "index": 99,
+      "id": "vbv_kmu_versicherungssumme_ermitteln_99",
+      "title": "KMU: Versicherungssumme ermitteln",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Werkzeugkasten",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "KMU: Versicherungssumme ermitteln"
+        },
+        {
+          "tag": "h3",
+          "text": "Wozu dient das Formular"
+        },
+        {
+          "tag": "h3",
+          "text": "Wann wird es eingesetzt"
+        },
+        {
+          "tag": "h3",
+          "text": "Welche Bewertung für welche Kategorie gilt"
+        },
+        {
+          "tag": "h3",
+          "text": "Der häufigste Fehler"
+        }
+      ],
+      "text": "KMU: Versicherungssumme ermitteln\n\n Auch bei der Betriebsinventarversicherung muss die Versicherungssumme stimmen. Dieses Hilfsblatt zeigt, wie ein Unternehmen seinen Versicherungswert korrekt berechnet.\n Formular Betriebsinventar — Ermittlung der Versicherungssumme\n Eiger Versicherungen · Exemplarisches Formular\n\n Betrieb\n Firma\n Jahresumsatz in CHF\n\n Berechnung nach Bewertungsart\n Waren (Marktpreis)\n Einrichtung (Neuwert)\n Maschinen, Werkzeuge (Neuwert)\n Betriebsfahrzeuge (Zeitwert)\n\n Ergebnis\n Zwischentotal\n Reserve für Neuanschaffungen +10 %\n Total Versicherungssumme\n\n Warum genau diese zwei Felder zählen Nur mit der Reserve von +10 % für Neuanschaffungen entspricht die Versicherungssumme dem Vollwertprinzip — sonst droht eine Unterversicherung, sobald der Betrieb wächst oder die Preise steigen.\n\n Ermittlung der Versicherungssumme fürs Betriebsinventar nach dem Vollwertprinzip.\n\n Wozu dient das Formular\n\n Es hilft, die Versicherungssumme für das Betriebsinventar nach dem Vollwertprinzip zu bestimmen: Die Summe muss dem Versicherungswert entsprechen, also dem Tageswert aller versicherten Sachen. Das Hilfsblatt selbst ist nicht Teil der Police.\n\n Wann wird es eingesetzt\n\n Beim Abschluss einer Sachversicherung für ein Unternehmen und bei jeder Überprüfung, etwa nach Investitionen oder einem veränderten Warenbestand.\n\n Welche Bewertung für welche Kategorie gilt\n\n Kategorie Bewertungsgrundlage\n\n Waren (Verkauf/Verbrauch) Marktpreis/Verkaufspreis\n\n Einrichtung, elektronische und bauliche Einrichtung, Maschinen/Werkzeuge Neuwert\n\n Fahrzeuge zum Verkauf Einstandspreis\n\n Betriebsfahrzeuge Zeitwert\n\n Anvertrautes Dritteigentum Verkaufs- bzw. Einstandspreis\n\n Auch Sachen, die im Umlauf sind – etwa Ware auf dem Weg zur Kundschaft –, zählen zur Versicherungssumme. Auf das Zwischentotal kommt eine Reserve für Neuanschaffungen von empfohlenen 10 %.\n\n Der häufigste Fehler\n\n Wird pauschal überall der Neuwert eingesetzt, obwohl zum Beispiel Betriebsfahrzeuge zum Zeitwert gehören, stimmt die Summe nicht. Wird die Summe zu tief angesetzt, entsteht eine Unterversicherung mit gekürzter Leistung im Schadenfall.\n\n Nach welchem Grundsatz muss die Versicherungssumme beim Betriebsinventar bestimmt werden?\n\n Nach dem Vollwertprinzip: Die Versicherungssumme muss dem Tageswert (Versicherungswert) aller versicherten Sachen entsprechen, inklusive Reserve für Teuerung und Neuanschaffungen.\n\n Merke: Jede Inventarkategorie hat ihre eigene Bewertungsgrundlage – Neuwert, Zeitwert und Einstandspreis dürfen nicht verwechselt werden.\n\n In der Praxis Eine falsch berechnete Versicherungssumme führt im Schadenfall zur anteiligen Kürzung der Entschädigung wegen Unterversicherung."
+    },
+    {
+      "index": 100,
+      "id": "vbv_suva_uvg_leistungs_bersicht_100",
+      "title": "SUVA UVG-Leistungsübersicht",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Werkzeugkasten",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "SUVA UVG-Leistungsübersicht"
+        },
+        {
+          "tag": "h3",
+          "text": "Wozu dient die Übersicht"
+        },
+        {
+          "tag": "h3",
+          "text": "Pflegeleistungen und Kostenvergütungen"
+        },
+        {
+          "tag": "h3",
+          "text": "Geldleistungen im Überblick"
+        },
+        {
+          "tag": "h3",
+          "text": "Wann Leistungen gekürzt werden"
+        },
+        {
+          "tag": "h3",
+          "text": "Der häufigste Fehler"
+        }
+      ],
+      "text": "SUVA UVG-Leistungsübersicht\n X/Y-Skala · UVG-Leistungen X = Anteil am versicherten Verdienst, Y = Leistungsart. So liest du die gesetzlichen UVG-Sätze auf einen Blick.\n\n Die Suva-Übersicht zeigt kompakt, welche Leistungen die obligatorische Unfallversicherung (UVG) bei Berufs- und Nichtberufsunfällen erbringt. Diese Zahlen gehören zum Grundwissen für die Prüfung.\n\n Wozu dient die Übersicht\n\n Sie fasst die gesetzlichen Leistungen der UVG-Grundversicherung zusammen. Als Vermittler/-in nutzt du sie, um zu erkennen, welche Risiken bereits über das UVG gedeckt sind – und wo eine Zusatzversicherung sinnvoll sein kann.\n\n Pflegeleistungen und Kostenvergütungen\n\n Freie Wahl von Arzt, Zahnarzt und Chiropraktiker sowie freie Spitalwahl in der allgemeinen Abteilung\n\n Nach- und Badekuren auf ärztliche Anordnung in den Suva-eigenen Kliniken\n\n Heilbehandlung im Ausland: in EU/EFTA-Staaten gemäss Sozialversicherungsabkommen, sonst höchstens der doppelte Betrag der Schweizer Kosten\n\n Hauspflege bei ärztlicher Verordnung\n\n Reise-, Transport- und Rettungskosten sowie Hilfsmittel, wenn medizinisch notwendig\n\n Geldleistungen im Überblick\n\n Leistung Höhe\n\n Taggeld 80 % des versicherten Verdiensts, ab dem 3. Tag nach dem Unfall\n\n Invalidenrente (Vollinvalidität) 80 % des versicherten Verdiensts, zeitlich unbegrenzt\n\n Hinterbliebenenrente Witwe/Witwer 40 % des versicherten Verdiensts\n\n Halbwaisenrente 15 % des versicherten Verdiensts\n\n Vollwaisenrente 25 % des versicherten Verdiensts\n\n Hinterbliebenenrenten total höchstens 70 % des versicherten Verdiensts\n\n Kombination mit AHV/IV-Rente Ergänzungsrente bis höchstens 90 % des versicherten Verdiensts\n\n Dazu kommen die Integritätsentschädigung als einmalige Kapitalleistung bei bleibender Schädigung, die Hilflosenentschädigung bei dauernder Pflegebedürftigkeit und eine Teuerungszulage auf laufenden Renten.\n\n Wann Leistungen gekürzt werden\n\n Der Versicherer kürzt Geldleistungen bei grobfahrlässig herbeigeführten Nichtberufsunfällen befristet auf zwei Jahre, bei Verbrechen oder Vergehen sowie bei aussergewöhnlichen Gefahren zeitlich unbegrenzt.\n\n Der häufigste Fehler\n\n Viele gehen davon aus, das UVG decke jeden Verdienstausfall vollständig. Tatsächlich gilt die 90-Prozent-Grenze beim Zusammentreffen mit AHV/IV-Renten, und der versicherte Verdienst ist nach oben begrenzt. Wer mehr verdient, braucht für den übersteigenden Teil eine Zusatzlösung.\n\n Bis zu welcher Gesamthöhe dürfen UVG-Invalidenrente und AHV/IV-Rente zusammen den versicherten Verdienst ausmachen?\n\n Höchstens 90 % des versicherten Verdiensts. Übersteigt die Summe diese Grenze, wird die UVG-Ergänzungsrente entsprechend gekürzt.\n\n Merke: Das UVG deckt Taggeld und Invalidenrente mit 80 %, begrenzt die Gesamtleistung im Zusammenspiel mit AHV/IV aber auf 90 % des versicherten Verdiensts.\n\n Fundstelle Art. 15–31 UVG"
+    },
+    {
+      "index": 101,
+      "id": "vbv_bedarfsbogen_und_beratungsprotokoll_krankenversich_101",
+      "title": "Bedarfsbogen und Beratungsprotokoll Krankenversicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Werkzeugkasten",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Bedarfsbogen und Beratungsprotokoll Krankenversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Wozu dient das Formular"
+        },
+        {
+          "tag": "h3",
+          "text": "Wann wird es eingesetzt"
+        },
+        {
+          "tag": "h3",
+          "text": "Bedarfsteil: was erfasst wird"
+        },
+        {
+          "tag": "h3",
+          "text": "Protokollteil: worüber informiert werden muss"
+        },
+        {
+          "tag": "h3",
+          "text": "Der häufigste Fehler"
+        }
+      ],
+      "text": "Bedarfsbogen und Beratungsprotokoll Krankenversicherung\n\n Bei der Krankenversicherung erfüllt ein einziges Formular zwei Aufgaben: den Bedarf der Kundschaft erfassen und die Beratung rechtssicher dokumentieren. Für die Prüfung musst du beide Funktionen kennen.\n Formular Bedarfsbogen und Beratungsprotokoll Krankenversicherung\n Eiger Versicherungen · Exemplarisches Formular, 6 Seiten\n\n Personenangaben\n Vorname / Name\n Geburtsdatum\n Grund des Besuchs\n\n Basisfragen je Familienmitglied\n In Behandlung / Therapie?\n Medikamente?\n Stationäre Behandlung letzte 5 Jahre?\n Zahn-/Kieferfehlstellung Kinder?\n\n Gewählte Produkte\n Grundversicherung: Modell, Franchise\n Zusatzversicherung: ambulant, Spital, Zahn\n Karenzfrist Zahn-/Mutterschaftszusatz\n\n Bestätigung\n Unterschrift Kundin/Kunde\n Unterschrift Berater/-in\n\n Warum genau diese zwei Felder zählen Die Gesundheitsfragen entscheiden, ob eine Zusatzversicherung überhaupt angenommen wird. Die Karenzfrist bestimmt, ab wann eine neu abgeschlossene Zahn- oder Mutterschaftsdeckung tatsächlich zu leisten beginnt.\n\n Kombiniertes Formular: Bedarfsbogen und Beratungsprotokoll für die Krankenversicherung in einem Dokument.\n\n Wozu dient das Formular\n\n Im ersten Teil erfasst du die Situation der Familie: Gesundheit, laufende Behandlungen, Medikamente, stationäre Behandlungen oder Operationen der letzten fünf Jahre, ambulante Behandlungen der letzten drei Jahre sowie die Wünsche zu Grundversicherung und Zusatzversicherungen. Im zweiten Teil hältst du fest, worüber du die Kundschaft informiert hast – das Beratungsprotokoll.\n\n Wann wird es eingesetzt\n\n Bei jeder Beratung zur Krankenversicherung: bei einem Neuabschluss ebenso wie bei einer Überprüfung der bestehenden Lösung für die ganze Familie.\n\n Bedarfsteil: was erfasst wird\n\n Personenangaben von Kundschaft, Partner/-in und Kindern, inklusive Beruf und Gesundheitsfragen\n\n Modell der Grundversicherung: freie Arztwahl, Hausarzt-, HMO- oder Telefonmodell, gewünschte Franchise\n\n Zusatzversicherungen: ambulant, Spital, Zahn, Pflege, Risikoschutz bei Tod oder Invalidität, Rechtsschutz\n\n Protokollteil: worüber informiert werden muss\n\n Das Protokoll bestätigt, dass die Kundschaft über folgende Punkte aufgeklärt wurde.\n\n Thema Bedeutung\n\n Versicherungsbeginn und -dauer pro abgeschlossenem Produkt\n\n Gesundheitsdeklaration Folgen unrichtiger oder verschwiegener Angaben\n\n Unterversicherung Folgen einer ungenügenden Deckungshöhe\n\n AVB/BB Funktion und Inhalt der Vertragsbedingungen, die ausgehändigt wurden\n\n Karenzfristen bei Zahn-Zusatzversicherung und bei Mutterschaft\n\n Mit ihrer Unterschrift bestätigt die Kundschaft, dass sie beraten wurde und dass die gewählten wie auch die abgelehnten Produkte ihren Wünschen entsprechen.\n\n Der häufigste Fehler\n\n Wird das Beratungsprotokoll nicht vollständig ausgefüllt oder nicht unterschrieben, kann später nicht nachgewiesen werden, dass die Kundschaft korrekt informiert wurde. Im Streitfall geht das zulasten der vermittelnden Person.\n\n Warum ist die Unterschrift der Kundschaft auf dem Beratungsprotokoll so wichtig?\n\n Sie ist der Nachweis, dass die Kundschaft über Vertragsbeginn, Gesundheitsdeklaration, Unterversicherung, AVB/BB und Karenzfristen informiert wurde. Ohne diesen Nachweis fehlt im Streitfall der Beweis der korrekten Beratung.\n\n Merke: Das Beratungsprotokoll ist der Beweis, dass eine Beratung stattgefunden hat – nicht nur eine Formalität.\n\n Fundstelle Art. 45 VAG (Informations- und Aufklärungspflichten des Versicherungsvermittlers)"
+    },
+    {
+      "index": 102,
+      "id": "vbv_die_obligatorische_krankenpflegeversicherung_okp__102",
+      "title": "Die obligatorische Krankenpflegeversicherung (OKP)",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Krankenversicherung",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Die obligatorische Krankenpflegeversicherung (OKP)"
+        },
+        {
+          "tag": "h3",
+          "text": "Gesetzliche Grundlage und Zuständigkeit"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer ist versicherungspflichtig?"
+        },
+        {
+          "tag": "h3",
+          "text": "Freie Wahl und Aufnahmepflicht"
+        },
+        {
+          "tag": "h3",
+          "text": "Beginn der Versicherung: rechtzeitiger oder verspäteter Beitritt"
+        },
+        {
+          "tag": "h3",
+          "text": "Versicherungsformen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wahlfranchise"
+        },
+        {
+          "tag": "h3",
+          "text": "Modelle mit eingeschränkter Wahl der Leistungserbringer"
+        },
+        {
+          "tag": "h3",
+          "text": "Bonusversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Finanzierung und Prämien"
+        },
+        {
+          "tag": "h3",
+          "text": "Prämienverbilligung"
+        },
+        {
+          "tag": "h3",
+          "text": "Kostenbeteiligung: Franchise und Selbstbehalt"
+        },
+        {
+          "tag": "h3",
+          "text": "Zwei Rechenbeispiele zur Kostenbeteiligung"
+        },
+        {
+          "tag": "h3",
+          "text": "Ausnahmen von der Kostenbeteiligung"
+        },
+        {
+          "tag": "h3",
+          "text": "Umfang des Versicherungsschutzes: welche Risiken sind versichert?"
+        },
+        {
+          "tag": "h3",
+          "text": "Leistungen im Ausland"
+        },
+        {
+          "tag": "h3",
+          "text": "Leistungskatalog und WZW-Kriterien"
+        },
+        {
+          "tag": "h3",
+          "text": "Wahl von Arzt und Spital"
+        },
+        {
+          "tag": "h3",
+          "text": "Rechnungsstellung"
+        },
+        {
+          "tag": "h3",
+          "text": "Sistierung: Versicherung vorübergehend aussetzen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wechsel des Versicherers und Ende der Versicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Ausblick: Zusatzversicherungen nach VVG"
+        }
+      ],
+      "text": "Die obligatorische Krankenpflegeversicherung (OKP)\n Die OKP ist das Fundament des Schweizer Gesundheitssystems und der wichtigste Baustein für jede Beratung im Bereich Krankenzusatz. Nur wer die Grundversicherung genau kennt, kann Kundinnen und Kunden sinnvoll ergänzen. Dieses Thema ist in der Prüfung besonders gewichtig und verlangt Detailwissen zu Pflicht, Leistungen, Kosten und Fristen.\n Fristen Eltern und Zuzügerinnen haben 3 Monate Zeit für die Anmeldung. Der Kassenwechsel ist mit 3 Monaten Frist auf Ende Juni oder Dezember möglich, bei einer Prämienerhöhung reicht 1 Monat.\n\n Gesetzliche Grundlage und Zuständigkeit\n Das Bundesgesetz über die Krankenversicherung (KVG) regelt die soziale Krankenversicherung der Schweiz. Es umfasst zwei Versicherungen: die obligatorische Krankenpflegeversicherung (OKP) und die freiwillige Taggeldversicherung. Zuständig sind das Eidgenössische Departement des Innern (EDI) und das Bundesamt für Gesundheit (BAG). Das BAG beaufsichtigt die Krankenversicherer und kontrolliert, ob sie Gesetz und Verordnungen einhalten.\n Wer ist versicherungspflichtig?\n Es gilt das Wohnsitzprinzip: Jede Person mit Wohnsitz in der Schweiz muss eine OKP abschliessen, von der Geburt bis zum Tod oder bis zum dauerhaften Wegzug aus der Schweiz. Asylsuchende sind der Wohnbevölkerung gleichgestellt und ebenfalls versicherungspflichtig. Personen mit Wohnsitz im Ausland sind grundsätzlich nicht versicherbar; Ausnahmen bestehen im Rahmen der bilateralen Verträge mit der EU/EFTA.\n Eltern müssen ihr Kind innert 3 Monaten nach der Geburt versichern.\n Wer aus dem Ausland in die Schweiz zieht, hat ebenfalls 3 Monate Zeit für den Abschluss.\n Freie Wahl und Aufnahmepflicht\n Jede versicherungspflichtige Person darf ihren Krankenversicherer frei wählen. Einzige Bedingung: Der Versicherer muss am Wohnort der Person tätig sein. Ist das der Fall, muss er sie aufnehmen. Eine Ablehnung wegen hohen Alters, schlechtem Gesundheitszustand oder ein Vorbehalt für bestehende Krankheiten ist verboten.\n Beispiel: Frau Seeler zieht schwer erkrankt aus den USA zurück in die Schweiz. Der Krankenversicherer an ihrem neuen Wohnort muss sie ohne Gesundheitsfragen und ohne Vorbehalt aufnehmen.\n Beginn der Versicherung: rechtzeitiger oder verspäteter Beitritt\n Ab Wohnsitznahme oder Geburt hast du 3 Monate Zeit, einen Versicherer zu finden. Schliesst du innerhalb dieser Frist ab, beginnt die Deckung rückwirkend ab dem Tag der Wohnsitznahme oder Geburt. Das nennt man den rechtzeitigen Beitritt.\n Rechtzeitiger Beitritt Verspäteter Beitritt\n Abschluss innert 3 Monaten nach Wohnsitznahme oder Geburt. Die Versicherung beginnt rückwirkend am Tag der Wohnsitznahme oder Geburt. Keine Deckungslücke, kein Zuschlag.\n\n Abschluss erst nach Ablauf der 3-Monats-Frist. Die Versicherung beginnt erst am Tag des Beitritts. Bereits entstandene Kosten trägt die versicherte Person selbst, zusätzlich fällt ein Prämienzuschlag an.\n\n Der Prämienzuschlag beträgt je nach finanzieller Lage 30 bis 50 % der Prämie . Er ist während der doppelten Dauer der Verspätung geschuldet. Wer sich also 2 Jahre zu spät anmeldet, zahlt den Zuschlag für die folgenden 4 Jahre. Die Kantone informieren die Bevölkerung periodisch über die Versicherungspflicht und weisen säumige Personen notfalls von Amtes wegen einem Versicherer zu.\n Versicherungsformen\n Die ordentliche Versicherung ist die einzige Form, die jeder Versicherer anbieten muss: freie Arztwahl, Franchise (jährlicher Selbstbehalt-Sockel) CHF 0 für Kinder und CHF 300 für Erwachsene. Daneben gibt es besondere Versicherungsformen, die der Versicherer anbieten kann, aber nicht muss: die Wahlfranchise, Modelle mit eingeschränkter Wahl der Leistungserbringer und die Bonusversicherung.\n Wahlfranchise\n Wer eine höhere Franchise akzeptiert, erhält einen Prämienrabatt: Je höher die gewählte Franchise, desto tiefer die Prämie. Der Rabatt ist gesetzlich auf höchstens 70 % des zusätzlich übernommenen Risikos begrenzt (Differenz zwischen Wahlfranchise und der gesetzlichen Franchise von CHF 300). Die genauen Rabattbeträge je Franchisestufe legt jeder Versicherer im Rahmen der KVV-Vorgaben selbst fest und veröffentlicht sie in seiner Prämientabelle.\n Rechenbeispiel: Bei der höchsten Franchise von CHF 2’500 beträgt das zusätzliche Risiko CHF 2’200 (2’500 minus 300). 70 % davon sind CHF 1’540 pro Jahr, das ergibt höchstens CHF 128.35 Rabatt pro Monat.\n Wahlfranchise Erwachsene Max. Rabatt pro Jahr Max. Rabatt pro Monat\n CHF 500 CHF 140 CHF 11.65\n CHF 1’000 CHF 490 CHF 40.85\n CHF 1’500 CHF 840 CHF 70.00\n CHF 2’000 CHF 1’190 CHF 99.15\n CHF 2’500 CHF 1’540 CHF 128.55\n Bei Kindern reichen die wählbaren Franchisen von CHF 100 bis CHF 600, mit entsprechend kleineren Rabatten (maximal CHF 420 pro Jahr bzw. CHF 35.00 pro Monat bei CHF 600 Franchise). Ein Wechsel der Franchise ist immer per 1. Januar möglich: Eine Senkung musst du bis Ende November melden, eine Erhöhung bis Ende Dezember. Welche Franchise sinnvoll ist, hängt vom Gesundheitszustand, den finanziellen Reserven und der Rabatthöhe ab. Vergleichsportale wie comparis.ch helfen bei der Berechnung.\n Modelle mit eingeschränkter Wahl der Leistungserbringer\n Wer sich freiwillig bei der Arztwahl einschränkt, profitiert ebenfalls von einem Rabatt. Ziel dieser Modelle ist eine koordinierte, kostengünstigere Behandlung. Jeder Versicherer legt die genauen Spielregeln im eigenen Reglement fest.\n HMO Hausarzt Telmed Kombi\n HMO steht für Health Maintenance Organization. Du suchst bei gesundheitlichen Anliegen immer zuerst die gewählte Praxis oder Praxisgemeinschaft auf. Diese entscheidet über eine Überweisung an Spezialisten oder Spital.\n\n Du wählst einen festen Hausarzt aus der Liste des Versicherers. Er ist die erste Anlaufstelle und entscheidet über weitere Schritte.\n\n Vor jedem Arztbesuch rufst du zuerst das telemedizinische Zentrum des Versicherers an. Es berät dich und entscheidet, ob eine Überweisung nötig ist.\n\n Kombination aus den anderen Modellen. Du kannst je nach Situation frei wählen, ob du zuerst das Telmed-Zentrum oder den definierten Hausarzt kontaktierst.\n\n Ein Wechsel von der ordentlichen Versicherung zu einem Modell ist jederzeit möglich, ebenso die Kombination von Wahlfranchise und Modell. Der Wechsel zurück zur freien Arztwahl ist dagegen nur per 1. Januar möglich, mit Meldung bis Ende November.\n Bonusversicherung\n Dieses Modell bieten heute nur noch wenige Versicherer an. Im ersten Jahr zahlst du 110 % der ordentlichen Prämie. Beziehst du keine Leistungen, sinkt die Prämie im Folgejahr um 15 %, mit jedem weiteren leistungsfreien Jahr steigt der Rabatt bis maximal 45 %. Beziehst du in einem Jahr Leistungen, wirst du eine Stufe zurückgestuft. Wahlfranchise und Bonusversicherung lassen sich je mit einem Modell der eingeschränkten Arztwahl kombinieren; der maximale Gesamtrabatt bleibt gesetzlich begrenzt.\n Finanzierung und Prämien\n Die OKP wird nach dem Bedarfsdeckungsverfahren finanziert: Die Einnahmen eines Kalenderjahres müssen dessen Ausgaben decken. Die Einnahmen bestehen im Wesentlichen aus den Prämien. Die Ausgaben umfassen Leistungskosten (Arzt, Spital, Medikamente), Verwaltungskosten, Beiträge an den Risikoausgleich und Rückstellungen. Zum Schutz der Versicherten müssen die Versicherer gesetzlich vorgeschriebene Schwankungs- und Sicherheitsreserven bilden.\n Die Prämienhöhe richtet sich nach drei Faktoren:\n Alter: drei Stufen – Kinder (bis 18), junge Erwachsene (19–25, tiefer als Erwachsene) und Erwachsene (ab 26, höchste Prämien).\n Wohnort: Jeder Kanton hat eine eigene Prämie, teilweise mit bis zu drei regionalen Prämienregionen.\n Versicherungsform: Wahlfranchise, Modell oder Bonusversicherung wirken sich zusätzlich aus.\n Prämienverbilligung\n Personen in bescheidenen wirtschaftlichen Verhältnissen können eine Prämienverbilligung beantragen. Die Kantone legen die Voraussetzungen fest, etwa Einkommensgrenzen und Richtprämien, und entscheiden über die Gesuche. Finanziert wird die Prämienverbilligung von Bund und Kantonen gemeinsam. Weil die Prämien in den letzten Jahren stark gestiegen sind, betrifft die finanzielle Belastung zunehmend auch die Mittelschicht. Eine höhere Franchise oder ein Modell mit eingeschränkter Arztwahl kann die monatliche Belastung zusätzlich senken.\n Kostenbeteiligung: Franchise und Selbstbehalt\n Zusätzlich zur Prämie beteiligt sich jede versicherte Person an den jährlichen Behandlungskosten. Diese Kostenbeteiligung besteht aus der gewählten Franchise und einem gesetzlichen Selbstbehalt von 10 % der die Franchise übersteigenden Kosten. Massgebend ist immer das Behandlungsdatum, nicht das Rechnungsdatum.\n Franchise Selbstbehalt (max.) Max. Kostenbeteiligung\n CHF 300 CHF 700 CHF 1'000\n CHF 500 CHF 700 CHF 1'200\n CHF 1'000 CHF 700 CHF 1'700\n CHF 1'500 CHF 700 CHF 2'200\n CHF 2'000 CHF 700 CHF 2'700\n CHF 2'500 CHF 700 CHF 3'200\n Für Kinder gilt eine familienfreundliche Regel: Sind mehrere Kinder beim gleichen Versicherer, ist die Kostenbeteiligung für alle Kinder zusammen gedeckelt (je nach Franchise zwischen CHF 900 und CHF 1'900 pro Familie, bei einer Einzelfranchise von CHF 0 bis 600 und einem Selbstbehalt von max. CHF 350).\n Zusätzlich gilt ein Spitaltagbeitrag von CHF 15 pro Tag (ohne Austritts- und Urlaubstage), zeitlich unbegrenzt. Kinder, junge Erwachsene in Ausbildung bis 25 und Frauen bei Mutterschaftsleistungen bezahlen ihn nicht. Bei der Abrechnung gilt immer diese Reihenfolge: zuerst der Spitalbeitrag, dann die Franchise, dann der Selbstbehalt.\n Zwei Rechenbeispiele zur Kostenbeteiligung\n Ambulante Behandlung, Franchise CHF 300: Frau Strebel bezahlt ihre Arztrechnungen zuerst selbst und reicht sie danach beim Versicherer ein.\n Behandlung Rechnung Franchise Selbstbehalt Vergütung Versicherer\n Rheumatologe CHF 370 CHF 300 CHF 7 (10 % von CHF 70) CHF 63\n Physiotherapie CHF 600 CHF 0 (bereits erreicht) CHF 60 (10 % von CHF 600) CHF 540\n Grippebehandlung CHF 120 CHF 0 CHF 12 (10 % von CHF 120) CHF 108\n Sobald der Selbstbehalt in diesem Jahr die CHF 700 erreicht, übernimmt der Versicherer weitere Rechnungen vollständig.\n Stationäre Behandlung, Franchise CHF 300: Herr Moser liegt vom Montag bis Freitag im Spital, also 5 Tage; der Austrittstag zählt beim Spitalbeitrag nicht mit.\n Spitalrechnung Spitalbeitrag Franchise Selbstbehalt Vergütung Versicherer\n CHF 7’000 CHF 60 (4 × CHF 15) CHF 300 CHF 664 (10 % von CHF 6’640) CHF 5’976\n Ausnahmen von der Kostenbeteiligung\n Gesetzliche Mutterschaftsleistungen: keine Kostenbeteiligung und kein Spitalbeitrag. Ab der 13. Schwangerschaftswoche bis 8 Wochen nach der Geburt entfällt die Kostenbeteiligung sogar für alle Erkrankungen und Pflegeleistungen.\n Bestimmte Medikamente der Spezialitätenliste (Generika-Rubrik): Selbstbehalt von 40 % statt 10 %.\n Einzelne Präventionsleistungen sind von der Franchise befreit.\n Umfang des Versicherungsschutzes: welche Risiken sind versichert?\n Die OKP deckt Pflegeleistungen und Heilungskosten bei Krankheit, Unfall, Mutterschaft und Geburtsgebrechen. Ein Ausfall des Erwerbseinkommens ist nicht mitversichert, dafür braucht es eine Taggeldversicherung.\n Begriff Definition\n Krankheit Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit, die nicht Unfallfolge ist und eine Behandlung oder Arbeitsunfähigkeit zur Folge hat.\n Unfall Plötzliche, nicht beabsichtigte, schädigende Einwirkung eines ungewöhnlichen äusseren Faktors auf den Körper mit Gesundheitsschädigung oder Tod als Folge.\n Mutterschaft Schwangerschaft, Niederkunft und die anschliessende Erholungszeit der Mutter.\n Geburtsgebrechen Krankheiten, die bereits bei der vollendeten Geburt bestehen.\n Wichtig für die Beratung: Die Mutterschaftsentschädigung (Taggeld für den Erwerbsausfall nach der Geburt) und die Krankenversicherung (Übernahme der Pflegekosten während Schwangerschaft und Geburt) sind zwei unabhängige Leistungen mit unterschiedlichem Zweck. Bei Geburtsgebrechen übernimmt bis zum Alter von 20 Jahren primär die Invalidenversicherung (IV) die medizinischen Massnahmen, sofern sie der Eingliederung dienen.\n Leistungen im Ausland\n Es gilt das Territorialprinzip: Die OKP deckt grundsätzlich nur Behandlungen in der Schweiz. Zwei Ausnahmen sind prüfungsrelevant:\n Medizinischer Notfall im Ausland (z. B. während den Ferien): Der Versicherer übernimmt höchstens das Doppelte des Betrags, der für dieselbe Behandlung in der Schweiz vergütet würde. Den übersteigenden Betrag trägst du selbst, ausser du hast eine Zusatzversicherung.\n Behandlungen, die in der Schweiz nicht möglich sind: ebenfalls nur betragsmässig begrenzt gedeckt.\n Für EU- und EFTA-Staaten gelten die bilateralen Verträge: Eine Notfallbehandlung wird über das Krankenversicherungssystem des betreffenden Staates abgerechnet, das dann via Gemeinsame Einrichtung KVG mit dem Schweizer Versicherer abrechnet. Für Reisen in diese Staaten lohnt sich die Krankenversicherungskarte, auf deren Rückseite die Europäische Versicherungskarte aufgedruckt ist.\n Leistungskatalog und WZW-Kriterien\n Der Leistungskatalog der OKP ist gesetzlich detailliert festgelegt. Die Versicherer dürfen ihn weder kürzen noch erweitern. Eine Leistung wird nur aufgenommen, wenn sie die WZW-Kriterien erfüllt: W irksam, Z weckmässig und W irtschaftlich. Der Leistungserbringer (Arzt, Spital) entscheidet über die Behandlung, muss sich aber an die vorgegebenen Tarife halten (Tarifschutz), für ambulante Behandlungen gilt der Tarif Tardoc. Nicht gelistete Leistungen bezahlst du selbst, ausser du bist entsprechend zusatzversichert.\n Zum Katalog gehören unter anderem ärztliche Behandlungen und verordnete Medikamente der Spezialitätenliste, verordnete Therapien wie Physiotherapie, der Spitalaufenthalt in der allgemeinen Abteilung zum Tarif des Wohnkantons, Rehabilitation, Hilfsmittel gemäss Liste sowie bestimmte Komplementärmedizin (z. B. Akupunktur, TCM), wenn ein Arzt mit entsprechender Zusatzausbildung behandelt. Bei Mutterschaft sind 7 Kontrollen vor und 1 nach der Geburt, 2 Ultraschalluntersuchungen, die Entbindung, ein Beitrag an die Geburtsvorbereitung und die Stillberatung gedeckt; Komplikationen und ein legaler Schwangerschaftsabbruch werden wie eine Krankheit behandelt. Zahnärztliche Behandlungen sind nur bei schwerer, unvermeidbarer Erkrankung des Kausystems, als Folge einer schweren Allgemeinerkrankung, zur Behandlung einer Krankheit oder nach einem Zahnunfall versichert.\n Wahl von Arzt und Spital\n Du darfst jeden KVG-anerkannten Leistungserbringer frei wählen, etwa Ärzte, Chiropraktoren, Spitäler, Physiotherapeuten, Apotheken oder Pflegepersonal. Bei geplanten stationären Behandlungen zahlt die OKP voll, wenn das Spital auf der Spitalliste deines Wohnkantons steht. Wählst du freiwillig ein KVG-anerkanntes Spital ausserhalb dieser Liste, übernimmt die OKP höchstens den Betrag, den die Behandlung im Wohnkanton gekostet hätte; die Differenz trägst du selbst oder über eine Zusatzversicherung. Ist das gewählte Spital weder auf der Liste noch KVG-anerkannt, zahlt die OKP nichts. Bei einem medizinischen Notfall ausserhalb des Wohnkantons übernimmt die OKP dagegen die vollen Kosten.\n Rechnungsstellung\n Tiers garant Tiers payant Tiers soldant\n Der gesetzliche Regelfall: Der Leistungserbringer stellt dir die Rechnung, du bezahlst sie und reichst sie dem Versicherer zur Rückerstattung ein.\n\n Vertraglich vereinbarte Direktzahlung: Der Leistungserbringer stellt dem Versicherer Rechnung, dieser zahlt direkt und verlangt danach nur die Kostenbeteiligung von dir. Du erhältst zwingend eine Rechnungskopie.\n\n Abtretung: Du trittst dem Leistungserbringer das Recht ab, direkt mit dem Versicherer abzurechnen. Kostenbeteiligung und nicht versicherte Kosten fordert der Leistungserbringer direkt bei dir ein.\n\n Tiers garant und Tiers payant sind die in der Praxis häufigsten Systeme.\n Sistierung: Versicherung vorübergehend aussetzen\n Zwei Fälle sind möglich. Wer mindestens 8 Stunden pro Woche beim gleichen Arbeitgeber tätig und dadurch voll nach UVG gegen Unfall versichert ist, kann das Unfallrisiko in der OKP schriftlich sistieren lassen. Die Sistierung beginnt frühestens am ersten Tag des Folgemonats, der Prämienrabatt beträgt maximal 7 %. Sinkt das Arbeitspensum unter die UVG-Schwelle, muss das Unfallrisiko in der OKP rückwirkend, maximal 5 Jahre, wieder eingeschlossen werden – eine Deckungslücke ist nicht zulässig. Zweiter Fall: Wer mehr als 60 Tage der Militärversicherung untersteht (Militär- oder Zivildienst), kann die gesamte OKP sistieren. Zusatzversicherungen laufen in dieser Zeit weiter und decken allfällige Lücken der Militärversicherung.\n Wechsel des Versicherers und Ende der Versicherung\n Dank der Aufnahmepflicht ist ein Versichererwechsel unkompliziert. Das KVG kennt eine ordentliche und eine ausserordentliche Kündigungsfrist.\n Frist Regel\n Ordentlich, ordentliche OKP 3 Monate auf Ende Semester\n Ordentlich, besondere Versicherungsform 3 Monate auf Ende Kalenderjahr\n Ausserordentlich, bei Prämienänderung 1 Monat auf Ende des Monats vor der neuen Prämie (unabhängig ob höher, tiefer oder gleich)\n Wegzug aus dem Tätigkeitsgebiet Keine Kündigungsfrist\n Für den Wechsel selbst brauchst du zusätzlich eine Bestätigung des neuen Versicherers über eine nahtlose Deckung sowie keine gemahnten Ausstände bis einen Monat vor Ablauf der Kündigungsfrist.\n Achtung: Die Aufnahmepflicht gilt nur für die OKP. Bei Zusatzversicherungen nach VVG darf der neue Versicherer Anträge ablehnen oder mit Vorbehalt annehmen. Kündige eine Zusatzversicherung deshalb erst, wenn die Deckungszusage des neuen Versicherers vorliegt.\n Die Versicherungspflicht endet mit dem Todestag oder mit dem gemeldeten Wegzug ins Ausland – ausser für Personen, die unter die bilateralen Verträge fallen.\n Ausblick: Zusatzversicherungen nach VVG\n Die OKP sichert eine gute Grundversorgung für alle. Wer mehr Komfort oder zusätzliche Leistungen wünscht, ergänzt sie mit Zusatzversicherungen nach dem Versicherungsvertragsgesetz (VVG). Anders als bei der OKP gilt hier die Kontrahierungsfreiheit: Der Versicherer darf Anträge ablehnen, Vorbehalte anbringen und die Produkte frei gestalten.\n Baustein Typische Leistungen\n Ambulantversicherung Nicht kassenpflichtige Medikamente, Brillen, Hörgeräte, nichtärztliche Psychotherapie\n Alternativversicherung Zusätzliche Komplementärmedizin über die 5 KVG-Methoden hinaus\n Spitalzusatzversicherung Freie Spital- und Arztwahl, halbprivate/private Abteilung, weltweite Geltung\n Zahnversicherung Prophylaxe, Kieferorthopädie, Zahnersatz\n Reiseversicherung Heilungskosten, Rettung, Heimschaffung, Annullationskosten\n Krankentaggeld nach VVG Ersatz des Erwerbseinkommens bei Krankheit oder Unfall\n Massgebend für Umfang und Bedingungen sind stets die Allgemeinen Versicherungsbedingungen (AVB) des jeweiligen Produkts.\n Herr Wiprecht zieht am 1. April aus Deutschland in die Schweiz und schliesst am 30. Juni eine OKP ab. Wann beginnt seine Versicherung?\n\n Am 1. April – dem Tag der Wohnsitznahme. Der Abschluss erfolgte innert 3 Monaten, also rechtzeitig.\n\n Wie hoch ist der maximale Selbstbehalt pro Jahr bei einem erwachsenen Versicherten?\n\n CHF 700 – das sind 10 % der die Franchise übersteigenden Kosten, gesetzlich gedeckelt.\n\n Merke: Die OKP ist für alle gleich Pflicht und gleich im Leistungsumfang – Unterschiede zwischen Versicherern gibt es nur bei Prämien, Service und den wählbaren Versicherungsformen.\n Fundstelle Art. 3, Art. 4, Art. 7, Art. 62, Art. 64, Art. 65 KVG; Art. 1–2 ATSG (Krankheit, Unfall)."
+    },
+    {
+      "index": 103,
+      "id": "vbv_zusammenfassung_kvg_103",
+      "title": "Zusammenfassung KVG",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Krankenversicherung",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Zusammenfassung KVG"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer ist versichert?"
+        },
+        {
+          "tag": "h3",
+          "text": "Welche Leistungen deckt die OKP?"
+        },
+        {
+          "tag": "h3",
+          "text": "Wahl des Versicherers und Kassenwechsel"
+        },
+        {
+          "tag": "h3",
+          "text": "Leistungserbringer und Spitalbehandlung"
+        },
+        {
+          "tag": "h3",
+          "text": "Prämien und Vergünstigungen"
+        },
+        {
+          "tag": "h3",
+          "text": "Zusatzversicherungen"
+        }
+      ],
+      "text": "Zusammenfassung KVG\n Diese Lektion fasst die Grundlagen der obligatorischen Krankenpflegeversicherung (OKP) zusammen: wer versichert ist, welche Leistungen sie deckt, wie Prämien entstehen und was Zusatzversicherungen dazu unterscheidet. Diese Eckpunkte gehören zum Kernwissen der Prüfung.\n Fristen Monate Kündigungsfrist. Ordentlich auf Ende Juni oder Dezember, bei Prämienerhöhung auf Ende des Monats vor der neuen Prämie.\n\n Wer ist versichert?\n Die OKP ist für die gesamte Wohnbevölkerung der Schweiz obligatorisch, von der Geburt bis zum Tod. Sie endet erst, wenn jemand die Schweiz dauerhaft verlässt. Auch Asylsuchende sind versicherungspflichtig.\n Eltern müssen ihr Neugeborenes innert 3 Monaten versichern.\n Wer aus dem Ausland zuzieht, hat ebenfalls 3 Monate Zeit.\n Welche Leistungen deckt die OKP?\n Ein einheitlicher Leistungskatalog gilt für die ganze Schweiz. Die Krankenkassen dürfen ihn weder kürzen noch erweitern. So erhält jede versicherte Person dieselbe Grundversorgung. Leistungen müssen wirksam, zweckmässig und wirtschaftlich (WZW) sein. Die Tarife für ambulante Behandlungen sind im TARMED-Katalog festgelegt.\n Der Katalog umfasst vier Bereiche:\n allgemeine Leistungen\n medizinische Prävention\n Mutterschaft und legaler Schwangerschaftsabbruch\n zahnärztliche Behandlungen\n Die OKP gilt grundsätzlich nur in der Schweiz. Bei einem medizinischen Notfall im Ausland zahlt sie höchstens den doppelten Betrag, den die gleiche Behandlung in der Schweiz kosten würde. Den Rest trägt die versicherte Person selbst, ausser sie hat eine Zusatzdeckung dafür. Auch Behandlungen, die in der Schweiz nicht möglich sind, werden im Ausland übernommen, allerdings beitragsmässig begrenzt.\n Wahl des Versicherers und Kassenwechsel\n Jede Person kann die Kasse frei wählen, sofern diese am Wohnort tätig ist. Umgekehrt muss jede Kasse alle versicherungspflichtigen Personen an ihrem Tätigkeitsort aufnehmen (Kontrahierungszwang). Ablehnungen wegen Alter oder Gesundheit sowie Vorbehalte sind in der OKP verboten.\n Kündigungsgrund Frist\n Ordentliche Kündigung 3 Monate auf Ende Juni oder Ende Dezember\n Bei Prämienerhöhung 1 Monat auf Ende des Monats vor der neuen Prämie\n Leistungserbringer und Spitalbehandlung\n Nur Leistungen von im KVG anerkannten Erbringern werden vergütet: Ärzte, Chiropraktoren, Spitäler, Physiotherapeuten, Apotheken, Pflegepersonal und weitere.\n Notfall ausserkantonal Wahlbehandlung ausserkantonal\n Muss sich jemand notfallmässig in einem Spital ausserhalb des Wohnkantons behandeln lassen, zahlt die Kasse, wenn das Spital auf der Spitalliste des Behandlungskantons steht.\n\n Wählt jemand freiwillig ein Spital ausserhalb des Wohnkantons, übernimmt die Kasse höchstens den Betrag, den die Behandlung im Wohnkanton gekostet hätte.\n\n Im Wohnkanton selbst zahlt die Kasse automatisch, wenn das Spital auf dessen Spitalliste steht.\n Prämien und Vergünstigungen\n Die Prämie hängt von vier Faktoren ab: Alter, Wohnort, Höhe der Franchise und gewähltes Versicherungsmodell. Die Kostenbeteiligung (Franchise plus Selbstbehalt) ist gesetzlich geregelt, dazu kommt ein Beitrag an Spitalaufenthalte.\n Eine höhere Wahlfranchise senkt die Prämie.\n Kostensparende Modelle senken sie ebenfalls: Hausarzt-Modell, HMO-Modell, Telmed-Modell, Bonus-Modell.\n Wer in bescheidenen wirtschaftlichen Verhältnissen lebt, kann eine Prämienverbilligung beantragen. Massgebend sind Einkommen, Vermögen und Familienverhältnisse. Da die Kantone zuständig sind, unterscheiden sich Einkommensgrenzen und Verfahren von Kanton zu Kanton.\n Zusatzversicherungen\n Zusatzversicherungen laufen nach VVG und sind freiwillig. Im Unterschied zur OKP dürfen Kassen hier Anträge ablehnen oder Vorbehalte anbringen. Typische Bausteine sind Komplementärmedizin, nicht kassenpflichtige Medikamente, Hilfsmittel wie Brillen oder Hörgeräte, Psychotherapie, Vorsorgeuntersuchungen, Haushaltshilfen, Kuren, Spitalzusatz, Reiseversicherung, Zahnversicherung sowie Unfall-Tod- und Invaliditätsversicherung.\n Darf eine Krankenkasse eine Person wegen hohen Alters von der OKP ausschliessen?\n\n Nein. In der obligatorischen Krankenpflegeversicherung gilt Aufnahmepflicht, Ablehnungen wegen Alter oder Gesundheitszustand sind verboten.\n\n Merke: Die OKP nimmt jeden auf und deckt einen einheitlichen Katalog, Zusatzversicherungen sind freiwillig und können abgelehnt werden.\n Fundstelle Art. 3, 7, 41 und 62 KVG"
+    },
+    {
+      "index": 104,
+      "id": "vbv_krankentaggeldversicherung_104",
+      "title": "Krankentaggeldversicherung",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Krankenversicherung",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Krankentaggeldversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Was bedeutet Arbeitsunfähigkeit?"
+        },
+        {
+          "tag": "h3",
+          "text": "Gesetzliche Lohnfortzahlungspflicht des Arbeitgebers"
+        },
+        {
+          "tag": "h3",
+          "text": "Wie lange zahlt der Arbeitgeber?"
+        },
+        {
+          "tag": "h3",
+          "text": "Abweichende Regelung: gleichwertiger Ersatz"
+        },
+        {
+          "tag": "h3",
+          "text": "Versicherungslücken erkennen"
+        },
+        {
+          "tag": "h3",
+          "text": "KTG nach KVG oder nach VVG"
+        },
+        {
+          "tag": "h3",
+          "text": "Abstufung nach Arbeitsunfähigkeitsgrad"
+        }
+      ],
+      "text": "Krankentaggeldversicherung\n X/Y-Skala · KTG X = Anteil am Lohn, Y = Baustein. Hilft, KTG und UVG-Niveau nebeneinander einzuordnen.\n\n Wird jemand krank und kann nicht arbeiten, stellt sich sofort die Frage: Wer zahlt den Lohn? Diese Lektion zeigt, wie weit die gesetzliche Lohnfortzahlung reicht, wo Lücken entstehen und wie Krankentaggeldversicherungen (KTG) diese Lücken schliessen. Das Thema ist ein Kernbereich der Bedarfsanalyse in der Beratung.\n Was bedeutet Arbeitsunfähigkeit?\n Art. 6 ATSG (Allgemeiner Teil des Sozialversicherungsrechts) definiert Arbeitsunfähigkeit als volle oder teilweise Unfähigkeit, im bisherigen Beruf zumutbare Arbeit zu leisten. Grund dafür ist eine Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit. Dauert die Beeinträchtigung lange, wird auch eine zumutbare Tätigkeit in einem anderen Beruf berücksichtigt.\n Gesetzliche Lohnfortzahlungspflicht des Arbeitgebers\n Art. 324a des Obligationenrechts (OR) verpflichtet Arbeitgeber, den Lohn für eine beschränkte Zeit weiterzuzahlen, wenn Angestellte unverschuldet aus persönlichen Gründen nicht arbeiten können: Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder ein öffentliches Amt. Selbstständigerwerbende haben keine solche gesetzliche Absicherung.\n Die Pflicht greift nur unter bestimmten Voraussetzungen:\n bei unbefristeten Arbeitsverhältnissen, die bereits länger als 3 Monate gedauert haben\n bei befristeten Arbeitsverhältnissen, die für mehr als 3 Monate abgeschlossen wurden\n Wie lange zahlt der Arbeitgeber?\n Im ersten Dienstjahr gilt eine Lohnfortzahlung von 3 Wochen zu 100 %. Danach gilt eine «angemessene längere Zeit». Weil das Gesetz diese Zeit nicht beziffert, haben die Arbeitsgerichte in Basel, Bern und Zürich je eigene Skalen entwickelt. Andere Kantone übernehmen eine dieser drei Skalen. Nach Ablauf der jeweiligen Skala stellt der Arbeitgeber die Zahlung vollständig ein.\n Beispiel: Mehrere Absenzen im gleichen Dienstjahr werden zusammengezählt, unabhängig vom Grund.\n Skala Lohnfortzahlung im 2. Dienstjahr\n Basler Skala 2 Monate\n Berner Skala 1 Monat\n Zürcher Skala 2 Monate\n Diese Unterschiede zeigen: Die Lohnfortzahlung ist in der Schweiz nicht einheitlich geregelt. Sie hängt vom Arbeitsort ab.\n Abweichende Regelung: gleichwertiger Ersatz\n Art. 324a OR erlaubt eine abweichende Regelung durch schriftliche Abrede, Normalarbeitsvertrag (NAV) oder Gesamtarbeitsvertrag (GAV), sofern sie für den Arbeitnehmenden gleichwertig ist. Gleichwertigkeit verlangt:\n eine Versicherungsleistung von mindestens 80 % über mindestens 720 Tage\n während einer allfälligen Wartefrist zahlt der Arbeitgeber 80–100 % des Lohnes\n der Arbeitgeber trägt mindestens 50 % der Prämie\n Genau das erreichen Arbeitgeber typischerweise mit einer kollektiven Krankentaggeldversicherung, die 720 Tage lang 80 % des Lohnes deckt.\n Versicherungslücken erkennen\n Für die Bedarfsanalyse musst du klären, wie die Lohnfortzahlung des Kunden geregelt ist: nach OR, mit einer KTG-Versicherung, oder mit einer KTG-Versicherung plus Arbeitgeberleistung. Bei Selbstständigerwerbenden gibt es keine gesetzliche Lohnfortzahlung, hier zählt allein die freiwillige Versicherung.\n KTG nach KVG oder nach VVG\n Es gibt zwei Wege, eine Taggeldlücke zu schliessen. Beide sichern den krankheitsbedingten Erwerbsausfall, unterscheiden sich aber in Rechtsform und Bedingungen.\n Taggeld nach KVG Taggeld nach VVG\n Sozialversicherung. Für die versicherte Person freiwillig, für den Krankenversicherer besteht Aufnahmepflicht. Einzel- oder Kollektivversicherung möglich, ab dem 15. Geburtstag bis zum AHV-Referenzalter. Vorbehalte für Vorerkrankungen sind erlaubt, gelten aber höchstens 5 Jahre. Deckt Krankheit, Unfall und Mutterschaft, Unfall kann ausgeschlossen werden. Wartefrist gesetzlich 2 Tage, verschiebbar gegen Prämienanpassung. Maximal 720 Taggelder innert 900 Tagen. Anspruch ab 50 % Arbeitsunfähigkeit, Kassen dürfen tiefere Schwellen anbieten. Bei Mutterschaft nötig: 270 Tage ununterbrochene Versicherung (Unterbruch bis 3 Monate zulässig) vor der Geburt. Prämienfaktoren nur Eintrittsalter und Region, meist hälftig zwischen Arbeitgeber und Arbeitnehmendem geteilt. Wer die Stelle verlässt, hat innert 3 Monaten das Recht auf Übertritt in die Einzelversicherung, ohne neue Risikoprüfung, wenn die Leistung nicht erhöht wird.\n\n Reine Privatversicherung. Keine Aufnahmepflicht, der Versicherer verlangt eine Gesundheitsdeklaration und kann ablehnen, einen Vorbehalt anbringen oder einen Prämienzuschlag verlangen. Vorbehalte gelten meist zeitlich unbegrenzt. Einzel- oder Kollektivversicherung möglich, als Schaden- oder Summenversicherung ausgestaltet. Wartefrist frei vereinbar, die Leistungsdauer beträgt meistens 730 Tage pro Krankheitsfall abzüglich Wartefrist. Prämienfaktoren können Alter, Geschlecht, Beruf, Nationalität oder Raucherstatus sein, bei Vorerkrankungen sind Zuschläge möglich. Bei schlechtem Schadenverlauf kann der Versicherer die Prämie im Rahmen einer Sanierung anpassen.\n\n Bei einer Schadenversicherung wird nur der tatsächlich entstandene Lohnausfall ersetzt. In der Kollektivversicherung ist dabei oft ein Prozentsatz des AHV-Lohns vereinbart, verbreitet sind 80 % des versicherten Lohns bis zu einem maximal versicherbaren Lohn, zum Beispiel CHF 200’000. Bei einer Summenversicherung, wie sie Selbstständigerwerbende meist wählen, wird ein fest vereinbarter Betrag ausbezahlt, zum Beispiel CHF 200 pro Tag, unabhängig vom tatsächlichen Ausfall.\n Abstufung nach Arbeitsunfähigkeitsgrad\n Grad der Arbeitsunfähigkeit Taggeldhöhe\n unter 25 % kein Taggeld\n 25 % bis 66 2/3 % abgestuftes Taggeld, z. B. bei 50 % Arbeitsunfähigkeit 50 % des Taggeldes, bei 75 % Arbeitsunfähigkeit 75 % des Taggeldes\n über 66 2/3 % volles Taggeld\n Herr Weber ist über den Arbeitgeber zu 80 % gegen Lohnausfall versichert. Wie kann er die verbleibende Lücke von 20 % schliessen?\n\n Er schliesst privat eine ergänzende Taggeldversicherung nach VVG ab, dafür verlangt der Versicherer eine Gesundheitsdeklaration.\n\n Merke: Die Lohnfortzahlung des Arbeitgebers ist zeitlich begrenzt, eine KTG-Versicherung nach KVG oder VVG schliesst die Lücke bis zur Invalidenrente.\n Fundstelle Art. 6 ATSG, Art. 324a OR, Art. 67–77 KVG"
+    },
+    {
+      "index": 105,
+      "id": "vbv_zusammenfassung_ktg_105",
+      "title": "Zusammenfassung KTG",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Krankenversicherung",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Zusammenfassung KTG"
+        },
+        {
+          "tag": "h3",
+          "text": "Gesetzliche Grundlagen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer kann versichert werden?"
+        },
+        {
+          "tag": "h3",
+          "text": "Deckungsumfang im Vergleich"
+        },
+        {
+          "tag": "h3",
+          "text": "Annahmekriterien bei erhöhtem Risiko"
+        },
+        {
+          "tag": "h3",
+          "text": "Prämienberechnung und Überschüsse"
+        },
+        {
+          "tag": "h3",
+          "text": "Beginn, Ende und Übertrittsrecht"
+        },
+        {
+          "tag": "h3",
+          "text": "Leistungen im Überblick"
+        },
+        {
+          "tag": "h3",
+          "text": "Auszahlung und Forderungsrecht"
+        }
+      ],
+      "text": "Zusammenfassung KTG\n Diese Lektion fasst die Krankentaggeldversicherung (KTG) noch einmal kompakt zusammen: Rechtsgrundlagen, wer versichert werden kann, was die beiden Deckungsarten unterscheidet und wie Prämien sowie Leistungen funktionieren. Für die Prüfung zählt hier vor allem der direkte Vergleich KVG-Taggeld gegen VVG-Taggeld.\n Zusammenfassung Die 720 Tage Leistungsdauer laufen innerhalb von 900 Tagen ab Beginn der Arbeitsunfähigkeit — nicht kalenderjahrbezogen.\n\n Gesetzliche Grundlagen\n Massgebend sind Art. 324a und 324b OR, das Erwerbsersatzgesetz (EOG) für die Mutterschaftsentschädigung sowie Gesamtarbeitsverträge (GAV), Normalarbeitsverträge (NAV) und Einzelarbeitsverträge. Weil die gesetzliche Lohnfortzahlung bescheiden ausfällt, schliessen viele Arbeitgeber freiwillig eine KTG-Versicherung ab. Ein GAV kann sie für die unterstellten Betriebe aber auch obligatorisch machen.\n Wer kann versichert werden?\n Bei Arbeitnehmenden stützt sich die Versicherung meist auf den AHV-Lohn, der Schutz wird in Prozenten davon ausgedrückt, häufig 80 %. Ist eine KTG-Versicherung einmal abgeschlossen, müssen grundsätzlich alle im Vertrag genannten Angestellten versichert werden, Ausnahmen müssen im Vertrag klar umschrieben sein.\n Bei Selbstständigerwerbenden schwankt der AHV-Lohn zu stark, deshalb wird eine feste Lohnsumme vereinbart. Das ergibt eine Summenversicherung mit einem fixen Taggeld. Für diese Personengruppe ist der Abschluss immer freiwillig.\n Deckungsumfang im Vergleich\n Nach KVG Nach VVG\n Leistungspflicht: 720 Tage innerhalb von 900 Tagen, für eine oder mehrere Krankheiten zusammen. Vorbehalte höchstens 5 Jahre. Wird das Taggeld wegen Überentschädigung mit einer anderen Sozialversicherung gekürzt, verlängert sich die Leistungsdauer entsprechend. Bei teilweiser Arbeitsunfähigkeit wird der ungenutzte Taggeldanteil zurückgestellt und erst bei einer Verschlechterung ausgezahlt. Das Übertrittsrecht in die Einzelversicherung ist gesetzlich zwingend.\n\n Weitgehende Vertragsfreiheit. Leistungspflicht meist 730 Tage pro Krankheitsfall, abzüglich Wartefrist. Vorbehalte dürfen zeitlich unbegrenzt gelten. Ein Übertrittsrecht ist gesetzlich nicht vorgeschrieben, findet sich aber in den meisten Allgemeinen Versicherungsbedingungen (AVB).\n\n Annahmekriterien bei erhöhtem Risiko\n Prüft der Versicherer ein erhöhtes Risiko, stehen ihm mehrere Mittel offen:\n Vorbehalt: Ausschluss der Leistung für bestimmte Gesundheitsstörungen\n Prämienzuschlag\n erschwerte Vertragsbedingungen\n Reduktion der Leistungen, vor allem bei Selbstständigerwerbenden mit überdurchschnittlichem Risiko\n Verlängerung der Wartefrist\n Ablehnung, wenn das Risiko zu hoch ist\n Sanierung des Vertrages bei hoher Schadenbelastung im Kollektiv\n Kollektivversicherungen laufen meist nach VVG. Bei den einzelnen Angestellten wird häufig auf eine Gesundheitsprüfung verzichtet, dadurch entfallen individuelle Vorbehalte, auch bereits bestehende Leiden sind dann mitversichert.\n Prämienberechnung und Überschüsse\n Die Prämie wird aufgrund der vereinbarten Taggelder oder der Lohnsumme berechnet, zunächst provisorisch. Am Jahresende folgt eine Nachkalkulation anhand der effektiven AHV-Lohndeklaration, das führt zu einer Nachbelastung oder einer Rückvergütung. Bleibt nach Abzug von Verwaltungskosten und Schadenzahlungen ein Überschuss, wird die im Voraus vereinbarte Überschussbeteiligung ausgezahlt. Finanziert wird die KTG-Versicherung, ob nach KVG oder VVG, nach dem Bedarfsdeckungsverfahren: Die Prämien eines Jahres müssen die Leistungen desselben Jahres sowie die Reservenbildung decken.\n Beginn, Ende und Übertrittsrecht\n Für die Firma beginnt die Kollektivversicherung mit dem Vertragsbeginn, für die einzelne angestellte Person mit dem Stellenantritt. Sie endet für die Firma bei Vertragsauflösung, für die versicherte Person beim Austritt aus dem Betrieb. Ist jemand vor dem Austritt bereits erkrankt, laufen die Leistungen nach Ablauf der Wartefrist trotzdem weiter.\n Beim Austritt aus dem Betrieb bleibt das erworbene Eintrittsalter und der Gesundheitszustand aus der Kollektivversicherung erhalten.\n Arbeitnehmende können innert 30 bis 90 Tagen in eine Einzeltaggeldversicherung übertreten. Weil Eintrittsalter und Gesundheitszustand aus der Kollektivversicherung angerechnet werden, schliesst dieser Übertritt eine Deckungslücke, die sonst bei bereits erkrankten Personen entstehen würde.\n Leistungen im Überblick\n Leistung Kernpunkt\n Kollektivtaggeld Beginnt ab 25 % Arbeitsunfähigkeit, volles Taggeld ab 70 %, nach Ablauf der vertraglichen Wartefrist\n Unfalltaggeld Sinnvoll für Personen ohne UVG-Deckung\n Mutterschaftsentschädigung 14 Wochen zu 80 % des durchschnittlichen Erwerbseinkommens, auch für im Betrieb des Ehemannes gegen Lohn mitarbeitende Frauen\n Spitaltaggeld Für die Dauer des Spitalaufenthalts\n Lohnnachgenuss 1 Monat Lohn nach Tod des Arbeitnehmenden, ab 5 Dienstjahren 2 Monate, wenn Ehegatte oder minderjährige Kinder zu unterstützen waren\n Geburtengeld Schliesst Lücken der gesetzlichen Mutterschaftsleistungen\n Auszahlung und Forderungsrecht\n Krankentaggelder gehen grundsätzlich an den Arbeitgeber. Erfüllt dieser seine Pflichten nicht oder nur ungenügend, kann die versicherte Person ihre Forderung direkt beim Versicherer geltend machen. Dieses selbstständige Forderungsrecht entsteht bereits mit dem Eintritt der Krankheit oder des Unfalls.\n Wie lange dauert die Leistungspflicht beim Taggeld nach KVG höchstens?\n\n 720 Taggelder innerhalb eines Rahmens von 900 Tagen, für eine oder mehrere Krankheiten zusammen.\n\n Merke: KVG-Taggeld ist eine Sozialversicherung mit Aufnahmepflicht und zwingendem Übertrittsrecht, VVG-Taggeld ist eine Privatversicherung mit Vertragsfreiheit.\n Fundstelle Art. 324a/324b OR, Art. 67–77 KVG"
+    },
+    {
+      "index": 106,
+      "id": "vbv_private_unfallversicherung_106",
+      "title": "Private Unfallversicherung",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Unfall und berufliche Vorsorge",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Private Unfallversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Ein privater Vertrag, kein Sozialversicherungsgesetz"
+        },
+        {
+          "tag": "h3",
+          "text": "Einzel- oder Kollektivversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Was zählt als Unfall?"
+        },
+        {
+          "tag": "h3",
+          "text": "Die wählbaren Bausteine"
+        },
+        {
+          "tag": "h3",
+          "text": "Prämie und Finanzierung"
+        },
+        {
+          "tag": "h3",
+          "text": "Wo sie heute noch gebraucht wird"
+        }
+      ],
+      "text": "Private Unfallversicherung\n Die obligatorische Unfallversicherung (UVG) schützt die meisten Arbeitnehmenden gut, lässt aber Lücken offen. Die private Unfallversicherung schliesst diese Lücken. In der Prüfung musst du sie klar von der UVG abgrenzen können, denn die beiden Versicherungen funktionieren nach völlig unterschiedlichen Regeln.\n Abgrenzung Private Unfallversicherung Obligatorische UVG\n Rechtsgrundlage VVG UVG\n Antrag ablehnen möglich ja, mit Vorbehalt nein\n Vertragsart Einzel- oder Kollektivversicherung gesetzliches Obligatorium\n Private Unfallversicherung und UVG folgen unterschiedlichen Regeln: Nur beim privaten Vertrag kann der Versicherer einen Antrag ablehnen oder mit Vorbehalt annehmen.\n\n Ein privater Vertrag, kein Sozialversicherungsgesetz\n Anbieter der privaten Unfallversicherung sind Privatversicherer und Krankenversicherer mit einer Bewilligung der Finanzmarktaufsicht ( FINMA ). Für den Vertrag gilt nicht das UVG, sondern das VVG (Bundesgesetz über den Versicherungsvertrag). Kunde und Versicherer vereinbaren den Schutz frei miteinander. Die Police hält das Ergebnis fest, die Allgemeinen Versicherungsbedingungen ( AVB ) regeln die Details: was als Unfall gilt, welche Leistungen eingeschlossen sind und was ausgeschlossen bleibt.\n Ein wichtiger Unterschied zeigt sich schon beim Vertragsabschluss: Ein privater Versicherer darf einen Antrag ablehnen oder nur mit Vorbehalt annehmen. Der obligatorische Unfallversicherer nach UVG darf das nicht.\n Einzel- oder Kollektivversicherung\n Einzelversicherung Kollektivversicherung\n Eine einzelne Person schliesst den Vertrag ab. Das betrifft Selbstständigerwerbende und Nichterwerbstätige, die gar keinen UVG-Schutz haben, oder Angestellte, die ihren bestehenden UVG-Schutz privat ausbauen wollen.\n\n Eine ganze Gruppe wird über eine einzige Police versichert, etwa die Besucher eines Anlasses oder einer Festwirtschaft. Achtung: Der Begriff «Kollektivversicherung» taucht auch in der beruflichen Vorsorge auf. Er meint dort etwas anderes.\n\n Was zählt als Unfall?\n Nicht das UVG, sondern die AVB des jeweiligen Versicherers legen fest, was als Unfall gilt. In der Praxis lehnen sich die meisten Anbieter an die UVG-Definition an: Ein Unfall ist die plötzliche, nicht beabsichtigte schädigende Einwirkung eines ungewöhnlichen äusseren Faktors auf den Körper, die eine körperliche oder geistige Schädigung zur Folge hat.\n Die wählbaren Bausteine\n Anders als die UVG mit ihrem gesetzlich fixen Leistungspaket lässt die private Unfallversicherung dem Kunden die Wahl. Er stellt sich seinen Schutz aus einzelnen Bausteinen zusammen.\n Baustein Was er abdeckt\n Heilungskosten Arztkosten, Spital, Medikamente, Hilfsmittel – als Ergänzung zu KVG oder UVG\n Taggeld Erwerbsausfall während unfallbedingter Arbeitsunfähigkeit\n Spitaltaggeld Mehrauslagen im Spital, z. B. Telefon, Fernsehmiete\n Invaliditätskapital Einmalzahlung bei bleibender Gesundheitsschädigung\n Todesfallkapital Einmalzahlung an die Hinterbliebenen\n Prämie und Finanzierung\n Die Prämie richtet sich vor allem nach dem gewählten Schutzumfang, dem Beruf, dem Alter und dem Geschlecht der versicherten Person. Werden mehrere Personen im selben Vertrag versichert, gewähren Versicherer meist einen Rabatt. Finanziert wird die private Unfallversicherung nach dem Bedarfsdeckungsverfahren: Die laufenden Prämien decken die laufenden Leistungen, für gemeldete Schäden bildet der Versicherer zusätzlich Rückstellungen.\n Wo sie heute noch gebraucht wird\n Früher war die private Unfallversicherung ein bedeutender Zweig der Personenversicherung. Heute deckt die UVG die meisten Arbeitnehmenden mit tiefem und mittlerem Einkommen ausreichend ab. Wichtig bleibt die private Lösung vor allem für Selbstständigerwerbende ohne UVG-Schutz und für Personen, die höhere Leistungen als das UVG-Maximum wünschen.\n Darf ein privater Unfallversicherer einen Versicherungsantrag ablehnen?\n\n Ja. Weil das VVG und nicht das UVG gilt, besteht kein Kontrahierungszwang. Der Versicherer kann den Antrag ablehnen oder nur mit Vorbehalt annehmen.\n\n Merke: Die private Unfallversicherung ergänzt die UVG freiwillig, wählbar und nach VVG-Regeln.\n Fundstelle VVG (Bundesgesetz über den Versicherungsvertrag); massgebend sind zudem die AVB des jeweiligen Versicherers, nicht das UVG."
+    },
+    {
+      "index": 107,
+      "id": "vbv_obligatorische_unfallversicherung_nach_uvg_107",
+      "title": "Obligatorische Unfallversicherung nach UVG",
+      "bereich": "krankenzusatz",
+      "fach": "krankenzusatz",
+      "thema": "Unfall und berufliche Vorsorge",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Obligatorische Unfallversicherung nach UVG"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer ist versichert?"
+        },
+        {
+          "tag": "h3",
+          "text": "Berufsunfall, Nichtberufsunfall, Berufskrankheit"
+        },
+        {
+          "tag": "h3",
+          "text": "Beginn und Ende des Schutzes"
+        },
+        {
+          "tag": "h3",
+          "text": "Was gilt als Unfall?"
+        },
+        {
+          "tag": "h3",
+          "text": "Berufskrankheiten"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer bezahlt die Prämien?"
+        },
+        {
+          "tag": "h3",
+          "text": "Die Leistungen im Überblick"
+        },
+        {
+          "tag": "h3",
+          "text": "Leistungen an die Hinterlassenen"
+        },
+        {
+          "tag": "h3",
+          "text": "Kürzung und Verweigerung von Leistungen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer bietet die UV an?"
+        }
+      ],
+      "text": "Obligatorische Unfallversicherung nach UVG\n X/Y-Skala · UVG-Leistungen X = Anteil am versicherten Verdienst, Y = Leistungsart. So liest du die gesetzlichen UVG-Sätze auf einen Blick.\n\n Die UVG ist eine der wichtigsten Sozialversicherungen der Schweiz. Sie schützt Arbeitnehmende vor den finanziellen Folgen von Unfällen und Berufskrankheiten. Diese Lektion ist prüfungsrelevant, weil hier viele Fristen, Prozentsätze und Abgrenzungen abgefragt werden.\n Wer ist versichert?\n Obligatorisch versichert sind alle in der Schweiz beschäftigten Arbeitnehmenden, auch Heimarbeiter, Lehrlinge, Praktikanten und Volontäre. Ebenso versichert sind Arbeitslose, solange sie Taggelder der Arbeitslosenversicherung beziehen. Seit dem 1. Januar 2022 gilt das Obligatorium auch für Personen, die in einem arbeitsvertragsähnlichen Verhältnis an Eingliederungsmassnahmen der Invalidenversicherung teilnehmen; die Prämie übernimmt in diesem Fall die IV.\n Anders als bei der beruflichen Vorsorge verlangt die UV weder ein Mindesteinkommen noch ein Mindestalter.\n Nicht automatisch versichert sind Selbstständigerwerbende und Nichterwerbstätige, etwa Studierende, Pensionierte oder Hausfrauen und Hausmänner. Sie müssen den Unfallschutz stattdessen über ihre obligatorische Krankenversicherung (KVG) einschliessen. Selbstständigerwerbende mit Wohnsitz und Arbeitsort in der Schweiz können sich zudem freiwillig nach UVG versichern.\n Berufsunfall, Nichtberufsunfall, Berufskrankheit\n Ein Berufsunfall (BU) passiert, während der Arbeitnehmer im Auftrag und Interesse des Arbeitgebers tätig ist, auch ausserhalb des Betriebs, etwa auf einer Baustelle. Ein Nichtberufsunfall (NBU) ereignet sich im Privatleben, zum Beispiel beim Sport oder in der Freizeit. Eine Berufskrankheit (BK) liegt vor, wenn eine Krankheit ausschliesslich oder stark überwiegend durch die berufliche Tätigkeit verursacht wurde.\n Der Umfang des Schutzes hängt vom Beschäftigungsgrad ab. Wer wöchentlich mindestens 8 Stunden bei einem Arbeitgeber arbeitet, ist gegen BU und NBU versichert; der Arbeitsweg zählt dann als Nichtberufsunfall. Wer weniger arbeitet, ist nur gegen Berufsunfälle versichert; der Arbeitsweg gilt dann als Berufsunfall.\n Beginn und Ende des Schutzes\n Der Versicherungsschutz beginnt an dem Tag, an dem das Arbeitsverhältnis anfängt oder erstmals Lohnanspruch besteht, spätestens aber sobald sich die Person auf den Arbeitsweg macht.\n Ereignis Regel\n Ende Schutz für BU/BK in der Regel mit Ende des Arbeitsverhältnisses; bei laufendem Taggeldanspruch von mindestens dem halben Lohn dauert der Schutz entsprechend länger\n Ende Schutz für NBU 31 Tage Nachdeckung über das Vertragsende hinaus\n Abredeversicherung verlängert den NBU-Schutz um bis zu 6 Monate; muss vor Ablauf der 31-tägigen Frist angemeldet und bezahlt sein; nur möglich für Personen, die zuvor für BU und NBU versichert waren\n Beginnt die versicherte Person innerhalb der 31 Tage eine neue Stelle, greift sofort der Schutz des neuen Arbeitgebers. Die Abredeversicherung lohnt sich vor allem bei einer längeren Pause zwischen zwei Anstellungen, etwa bei unbezahltem Urlaub.\n Was gilt als Unfall?\n Massgebend ist die Definition in Art. 4 ATSG: Ein Unfall ist die plötzliche, nicht beabsichtigte schädigende Einwirkung eines ungewöhnlichen äusseren Faktors auf den Körper, die eine Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit oder den Tod zur Folge hat.\n Daneben kennt das UVG die unfallähnlichen Körperschädigungen : eine abschliessende Liste von acht Verletzungsarten (z. B. Bänderrisse), die auch ohne ungewöhnlichen äusseren Faktor versichert sind. Der Versicherer muss nur dann nicht leisten, wenn die Schädigung überwiegend auf Abnützung oder Krankheit zurückgeht.\n Berufskrankheiten\n Weil der Beweis eines beruflichen Zusammenhangs oft schwierig ist, führt die Verordnung zum UVG (UVV) eine Liste anerkannter Berufskrankheiten. Steht ein Leiden auf dieser Liste, gilt es als Berufskrankheit, ausser es steht fest, dass eine andere Ursache überwiegt. Steht ein Leiden nicht auf der Liste, muss die betroffene Person beweisen, dass es ausschliesslich oder stark überwiegend beruflich verursacht wurde.\n Wer bezahlt die Prämien?\n Gegenüber dem Versicherer schuldet der Arbeitgeber die gesamte Prämie. Er darf jedoch einen Teil weiterreichen:\n Die Prämie für Berufsunfälle und Berufskrankheiten trägt der Arbeitgeber vollständig.\n Die Prämie für Nichtberufsunfälle darf er auf die Mitarbeitenden abwälzen.\n Die Prämien werden in Promille des Bruttolohns festgelegt, bis zu einem Höchstlohn. Die Höhe hängt von der Gefahrenklasse ab, in die der Betrieb je nach Tätigkeit eingestuft wird.\n Die Leistungen im Überblick\n Bei Pflegeleistungen und Kostenvergütungen übernimmt die UV ohne Franchise und ohne Selbstbehalt unter anderem Behandlungskosten, Hilfsmittel, bestimmte Sachschäden sowie Rettungs-, Bergungs- und Transportkosten. Stirbt die versicherte Person, zahlt die UV auch Leichentransport und einen Beitrag an die Bestattungskosten.\n Geldleistung Kernpunkte\n Taggeld 80 % des versicherten Verdienstes, ausbezahlt ab dem 3. Tag nach dem Unfall; endet bei voller Arbeitsfähigkeit, bei Beginn der Invalidenrente oder beim Tod\n Invalidenrente bei voller Invalidität 80 % des versicherten Verdienstes, sonst anteilig nach Invaliditätsgrad; wird lebenslang ausgerichtet\n Integritätsentschädigung einmalige Kapitalabfindung bei bleibendem, erheblichem Gesundheitsschaden, vergleichbar mit einem Schmerzensgeld\n Hilflosenentschädigung monatlich, gestaffelt nach Grad der Hilflosigkeit: das 2-, 4- oder 6-Fache des maximal versicherten Tagesverdiensts (2025: CHF 148 200 : 365 = CHF 406)\n Leistungen an die Hinterlassenen\n Stirbt die versicherte Person an den Folgen eines Unfalls oder einer Berufskrankheit, erhalten Ehepartner und Kinder eine Hinterlassenenrente. Eine Witwe hat Anspruch, wenn sie rentenberechtigte Kinder hat, zu mehr als zwei Dritteln invalid ist oder 45 Jahre oder älter ist. Ein Witwer oder eingetragener Partner erhält nur eine Rente, wenn er rentenberechtigte Kinder hat oder selbst zu zwei Dritteln invalid ist. Die Waisenrente beträgt 15 % des versicherten Verdienstes für eine Halbwaise und 25 % für eine Vollwaise.\n Für alle Hinterlassenenrenten einer versicherten Person zusammen gilt ein Maximum von 70 % des versicherten Verdienstes; wird dieses überschritten, kürzt der Versicherer alle Renten gleichmässig. Läuft zusätzlich eine Rente der AHV oder IV, dürfen UV- und Sozialversicherungsrente zusammen 90 % des versicherten Verdienstes nicht übersteigen. Die UVG-Rente wird in diesem Fall zur Komplementärrente und entsprechend gekürzt.\n Kürzung und Verweigerung von Leistungen\n Der Unfallversicherer darf Geldleistungen kürzen oder verweigern, etwa bei grobfahrlässiger oder absichtlicher Herbeiführung des Unfalls, bei Verbrechen und Vergehen sowie bei aussergewöhnlichen Gefahren und Wagnissen.\n Wer bietet die UV an?\n Träger der obligatorischen Unfallversicherung sind die Suva, zugelassene Privatversicherer und anerkannte Krankenkassen. Bestimmte Branchen mit erhöhtem Unfallrisiko sind der Suva zwingend unterstellt, etwa das Baugewerbe, die Industrie, Transportunternehmen, Betriebe für Temporärarbeit sowie die Bundesverwaltung. Alle anderen Betriebe versichern sich bei einem Privatversicherer oder einer Krankenkasse.\n Kommt ein Arbeitgeber seiner Versicherungspflicht nicht nach oder wird sein Versicherer zahlungsunfähig, springt die Ersatzkasse ein. Sie wurde von den Privatversicherern als Auffangbecken geschaffen.\n Ab welchem Tag wird das UVG-Taggeld ausbezahlt, und wie hoch ist es?\n\n Ab dem 3. Tag nach dem Unfall, in Höhe von 80 % des versicherten Verdienstes.\n\n Merke: Die UVG-Leistungen orientieren sich fast immer am versicherten Verdienst, mit einer Obergrenze bei 90 % im Zusammenspiel mit AHV und IV.\n Fundstelle Art. 117 BV; Bundesgesetz über die Unfallversicherung (UVG); Art. 4 ATSG (Unfallbegriff); Art. 6 UVG (unfallähnliche Körperschädigungen)."
+    }
+  ]
+}

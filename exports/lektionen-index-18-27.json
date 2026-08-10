@@ -1,0 +1,292 @@
+{
+  "note": "Batch 10er Index 18-27 mit Kontrolle",
+  "count": 10,
+  "lessons": [
+    {
+      "index": 18,
+      "id": "vbv_schaden_oder_summenversicherung_18",
+      "title": "Schaden- oder Summenversicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Schaden- oder Summenversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Der Unterschied bei Doppelversicherung"
+        }
+      ],
+      "text": "Schaden- oder Summenversicherung\n Dieses Kriterium klärt, wie hoch die Auszahlung im Leistungsfall ausfällt. Bei der einen Versicherungsart zählt der tatsächliche Schaden, bei der anderen eine fest vereinbarte Summe. Der Unterschied ist prüfungsrelevant, besonders bei Doppelversicherungen.\n Einteilung Art Leistung im Ereignisfall Beispiel\n Schadenversicherung effektiv entstandener Schaden (Vermögensbedarf) Hausrat-, Kaskoversicherung\n Summenversicherung fest vereinbarte Summe, unabhängig vom effektiven Schaden Lebens-, Unfall-Kapitalversicherung\n Der Unterschied entscheidet über die Auszahlung: Schadenversicherungen zahlen den tatsächlichen Schaden, Summenversicherungen die vereinbarte Summe.\n\n Schadenversicherung Summenversicherung\n Bei der Schadenversicherung richtet sich die Leistung nach dem effektiv entstandenen Schaden, dem sogenannten Vermögensbedarf. Meist wird eine Maximalsumme vereinbart. Ist der tatsächliche Schaden höher, erhältst du nur die Maximalsumme. Ist er tiefer, zählt der tatsächliche Schaden. Beispiele: Haftpflichtversicherung, Kaskoversicherung, Heilungskosten in der Krankenversicherung.\n\n Bei der Summenversicherung legst du die Auszahlungssumme schon beim Vertragsabschluss fest. Der tatsächliche Vermögensbedarf spielt keine Rolle. Die Summe wird immer vollständig ausbezahlt, sobald das versicherte Ereignis eintritt. Beispiele: Lebensversicherung, Todesfallkapital in der Autoinsassenversicherung.\n\n Der Unterschied bei Doppelversicherung\n Ist ein Risiko bei zwei Versicherungen gleichzeitig gedeckt, macht die Art der Versicherung einen grossen Unterschied.\n Bei zwei Schadenversicherungen erhältst du insgesamt nie mehr als den tatsächlichen Schaden.\n Bei zwei Summenversicherungen erhältst du beide Summen vollständig, unabhängig vom tatsächlichen Bedarf.\n Beispiel Versicherung Leistung\n Autounfall, Beifahrer stirbt Lebensversicherung (Ehefrau) CHF 100 000\n gleicher Unfall Insassenversicherung (Erben) CHF 50 000\n Beide Beträge werden ausbezahlt, weil beides Summenversicherungen sind.\n Ein Verunfallter ist bei zwei Summenversicherungen gegen den Todesfall versichert. Wie viel erhalten die Begünstigten?\n\n Beide vereinbarten Summen in voller Höhe – der tatsächliche Vermögensbedarf spielt keine Rolle.\n\n Merke: Schadenversicherung deckt den effektiven Schaden, Summenversicherung zahlt immer die vereinbarte Summe.\n In der Praxis Prüfe bei jeder Police, ob eine Maximalsumme vereinbart ist. Das ist ein starker Hinweis auf eine Schadenversicherung, keine Summenversicherung."
+    },
+    {
+      "index": 19,
+      "id": "vbv_privatversicherung_oder_ffentlich_rechtliche_versi_19",
+      "title": "Privatversicherung oder öffentlich-rechtliche Versicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Privatversicherung oder öffentlich-rechtliche Versicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Warum diese Unterscheidung zählt"
+        }
+      ],
+      "text": "Privatversicherung oder öffentlich-rechtliche Versicherung\n Dieses Kriterium stellt auf den Anbieter der Versicherung ab. Wer steht hinter der Police – ein privates Unternehmen oder der Staat? Für die Prüfung musst du die wichtigsten öffentlich-rechtlichen Versicherer benennen können.\n Einteilung Art Träger Beispiel\n Privatversicherung privatrechtlich organisiertes Unternehmen Hausrat-, Lebensversicherung\n Öffentlich-rechtliche Versicherung Staat / staatlich beauftragte Anstalt AHV/IV, SUVA (obligatorischer Teil)\n Massgebend ist, wer hinter der Police steht: ein privates Unternehmen oder der Staat.\n\n Privatversicherer Öffentlich-rechtliche Versicherer\n Die meisten Versicherer in der Schweiz sind privatrechtlich organisiert. Sie führen ihr Geschäft wie andere Unternehmen und müssen sich am Markt behaupten. Meist sind sie als Aktiengesellschaft organisiert, seltener als Genossenschaft, Stiftung oder Verein.\n\n Bei öffentlich-rechtlichen Versicherern tritt der Staat selbst als Versicherer auf, etwa bei AHV und IV. Oder der Staat gründet eine öffentlich-rechtliche Anstalt, die er vollständig kontrolliert. Beispiele dafür sind die SUVA und die kantonalen Gebäudeversicherungen.\n\n Warum diese Unterscheidung zählt\n Öffentlich-rechtliche Versicherer verfolgen oft sozialpolitische Ziele und unterstehen anderen Regeln als private Unternehmen. Private Versicherer stehen dagegen im Wettbewerb und unterliegen der FINMA-Aufsicht.\n Nenne zwei öffentlich-rechtliche Versicherer in der Schweiz.\n\n AHV/IV, bei denen der Staat direkt als Versicherer auftritt, sowie die SUVA oder kantonale Gebäudeversicherungen als staatlich kontrollierte Anstalten.\n\n Merke: Privatversicherer stehen im Wettbewerb, öffentlich-rechtliche Versicherer werden vom Staat betrieben oder kontrolliert.\n In der Praxis Kunden verwechseln häufig SUVA und private Unfallversicherer. Kläre in der Beratung immer, wer für Berufs- und wer für Nichtberufsunfälle zuständig ist."
+    },
+    {
+      "index": 20,
+      "id": "vbv_freiwillige_oder_obligatorische_versicherung_20",
+      "title": "Freiwillige oder obligatorische Versicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Freiwillige oder obligatorische Versicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Die wichtigsten Versicherungspflichten"
+        }
+      ],
+      "text": "Freiwillige oder obligatorische Versicherung\n Dieses Kriterium fragt, ob du eine Versicherung selbst wählst oder ob der Staat sie vorschreibt. Bei Schlüsselgefahren greift der Staat ein, weil die Folgen sonst zu gross wären. Für die Prüfung musst du die wichtigsten Versicherungspflichten kennen.\n Einteilung Art Wer entscheidet Beispiel\n Freiwillige Versicherung die versicherte Person selbst Hausrat-, Reiseversicherung\n Obligatorische Versicherung der Staat schreibt sie vor Krankenversicherung KVG, UVG\n Bei Schlüsselgefahren greift der Staat ein, weil die Folgen für den Einzelnen und die Allgemeinheit sonst zu gross wären.\n\n Freiwillige Versicherung Obligatorische Versicherung\n Bei freiwilligen Versicherungen entscheidest du selbst, ob und wie du dich absicherst. Deine persönliche Risikobereitschaft ist ausschlaggebend. Beispiele: Hausratversicherung, Autokaskoversicherung, Privathaftpflichtversicherung, Rechtsschutzversicherung, Lebensversicherung.\n\n Bei obligatorischen Versicherungen schreibt der Staat den Abschluss vor. Er verfolgt damit sozialpolitische Ziele und will verhindern, dass Menschen elementaren Gefahren ungeschützt ausgesetzt sind.\n\n Die wichtigsten Versicherungspflichten\n Gefahr Obligatorische Versicherung Für wen\n Krankheit Krankenversicherung (Grundversicherung) alle Personen mit Wohnsitz in der Schweiz\n Unfall Berufs- und Nichtberufsunfallversicherung fast alle Arbeitnehmenden\n Arbeitslosigkeit Arbeitslosenversicherung (ALV) alle Arbeitnehmenden\n Invalidität Invalidenversicherung und berufliche Vorsorge alle Arbeitnehmenden\n Alter AHV und berufliche Vorsorge alle Personen bzw. fast alle Arbeitnehmenden\n Strassenverkehr Motorfahrzeughaftpflichtversicherung alle Halter eines Fahrzeugs\n Welche Versicherung muss jeder abschliessen, der ein Fahrzeug in Verkehr setzt?\n\n Die Motorfahrzeughaftpflichtversicherung.\n\n Merke: Der Staat macht Versicherungen nur bei elementaren Gefahren obligatorisch, die der Einzelne allein nicht tragen könnte.\n Fundstelle Art. 3 KVG (Versicherungspflicht Krankenversicherung), Art. 63 SVG (Motorfahrzeughaftpflichtversicherung)"
+    },
+    {
+      "index": 21,
+      "id": "vbv_einzel_oder_kollektivversicherung_21",
+      "title": "Einzel- oder Kollektivversicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Einzel- oder Kollektivversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Vorteile der Kollektivversicherung"
+        }
+      ],
+      "text": "Einzel- oder Kollektivversicherung\n Dieses Kriterium zählt, wie viele Personen oder Sachen ein Vertrag umfasst. Ein Vertrag kann eine einzelne Person oder ein einzelnes Objekt schützen oder gleich mehrere zusammen. Für die Prüfung musst du beide Formen an Beispielen erkennen.\n Einteilung Art Umfang eines Vertrags Beispiel\n Einzelversicherung eine Person oder ein Objekt private Hausratversicherung\n Kollektivversicherung mehrere Personen oder Objekte in einem Vertrag Krankentaggeld einer Belegschaft, BVG\n Ein Vertrag kann ein einzelnes Risiko abdecken oder gleich eine ganze Gruppe zusammenfassen.\n\n Einzelversicherung Kollektivversicherung\n Bei der Einzelversicherung deckt ein Vertrag eine einzelne Person oder ein einzelnes Objekt. Das ist der häufigste Fall. Beispiel: Frau Beeler schliesst für ihre Tochter eine Unfallversicherung ab. Ein weiteres Beispiel: Frau Beeler versichert ihr Einfamilienhaus gegen Feuer.\n\n Bei der Kollektivversicherung fasst ein einziger Vertrag mehrere Personen oder Sachen zusammen. Beispiel: Ein Unternehmen schliesst für alle Mitarbeitenden eine Unfallversicherung ab. Ein weiteres Beispiel: Ein Unternehmen versichert seinen ganzen Fahrzeugpark in einem Flottenvertrag.\n\n Vorteile der Kollektivversicherung\n Weil viele Personen oder Objekte gemeinsam versichert sind, lässt sich das Risiko besser verteilen. Das senkt oft die Kosten pro versicherter Person oder Sache.\n Frau Beeler versichert nur ihr eigenes Haus gegen Feuer. Um welche Versicherungsart handelt es sich?\n\n Um eine Einzelversicherung – der Vertrag deckt nur ein einzelnes Objekt.\n\n Merke: Zähl die versicherten Objekte oder Personen im Vertrag – eins bedeutet Einzel-, mehrere bedeuten Kollektivversicherung.\n In der Praxis Kollektivverträge sind pro Kopf meist günstiger, weil das Risiko auf viele verteilt wird. Das ist ein typisches Argument bei Betriebs-Unfallversicherungen für Firmenkunden."
+    },
+    {
+      "index": 22,
+      "id": "vbv_einkommens_oder_verm_gensversicherung_22",
+      "title": "Einkommens- oder Vermögensversicherung",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Einkommens- oder Vermögensversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Warum diese Einteilung?"
+        },
+        {
+          "tag": "h3",
+          "text": "Einkommen absichern"
+        },
+        {
+          "tag": "h3",
+          "text": "Vermögen absichern"
+        },
+        {
+          "tag": "h3",
+          "text": "Vermögenssicherung ist nicht Vermögensversicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Beispiel"
+        }
+      ],
+      "text": "Einkommens- oder Vermögensversicherung\n\n Hier lernst du eine weitere Art, Versicherungen einzuteilen: nach dem Schutzgegenstand. Sie unterscheidet, ob eine Lösung das Einkommen oder das Vermögen einer Person absichert. Diese Sicht steht im Zentrum jeder ganzheitlichen Kundenberatung und wird in der Prüfung regelmässig verlangt.\n Einteilung Art Geschütztes Interesse Beispiel\n Einkommensversicherung laufendes Erwerbseinkommen Krankentaggeld, Erwerbsausfallversicherung\n Vermögensversicherung vorhandenes Vermögen als Ganzes Rechtsschutz-, Haftpflichtversicherung\n Beide schützen finanzielle Interessen — die eine den laufenden Lohn, die andere das bereits vorhandene Vermögen.\n\n Warum diese Einteilung?\n\n Die Einteilung nach Schutzgegenstand kommt aus dem Risikomanagement für Privatkunden. Eine gute Beratung erfasst den gesamten Versicherungsbedarf einer Person. Dazu unterscheidest du zwei Bereiche: Lösungen, die einen Ausfall des Einkommens auffangen, und Lösungen, die einen Verlust von Vermögen auffangen.\n\n Einkommen absichern\n\n Das Einkommen sichert den Lebensunterhalt der Person und ihrer Familie. Die grössten Risiken dafür sind Krankheit, Unfall und Alter. Eine Beraterin prüft deshalb die gesamte Einkommenssituation und schlägt passende Lösungen vor.\n\n Alter: Reichen AHV und berufliche Vorsorge, oder braucht es eine private Vorsorge (3. Säule)?\n\n Erwerbsausfall durch Krankheit oder Unfall: Welche Ansprüche bestehen bereits, wo lohnt sich eine Taggeldversicherung?\n\n Vorzeitiger Tod des Ernährers oder der Ernährerin: Können die Hinterbliebenen genug Einkommen erzielen?\n\n Vermögen absichern\n\n Wer nicht das ganze Einkommen für den Lebensunterhalt braucht, baut damit Vermögen auf. Vermögen meint hier alles, was einen Wert hat – nicht nur Bankguthaben oder Wertschriften. Die Beraterin prüft, ob dieses Vermögen genug geschützt ist.\n\n Unvorhergesehene Forderungen: Sind Heilungskosten gedeckt? Ist die Person gegen Haftpflichtansprüche Dritter versichert?\n\n Sachwerte: Hausrat, Eigenheim und Fahrzeuge gegen Zerstörung, Beschädigung oder Diebstahl.\n\n Reisen und Ferien: Schutz unterwegs.\n\n Vermögenssicherung ist nicht Vermögensversicherung\n\n Diese beiden Begriffe klingen ähnlich, meinen aber Verschiedenes.\n\n Klassische Einteilung Einteilung nach Schutzgegenstand\n\n Bei der Einteilung in Personen-, Sach- und Vermögensversicherung meint Vermögensversicherung nur die Versicherung von Geldvermögen.\n\n Bei der Einteilung nach Schutzgegenstand meint Vermögenssicherung den Schutz von allem, was einen Wert besitzt – also auch Hausrat, Fahrzeuge oder ein Eigenheim.\n\n Beispiel\n\n Herr Zehnder bremst zu spät und fährt ins Heck des wartenden Fahrzeugs vor ihm. Schaden: CHF 2500. Seine Motorfahrzeughaftpflichtversicherung zahlt diesen Schaden, weil er ihn verschuldet hat. An seinem eigenen Wagen entstehen aber auch Schäden an Kühlerhaube und Stossstange. Dafür zahlt weder seine Haftpflichtversicherung noch jene des unschuldigen Lenkers vor ihm. Nur eine Kaskoversicherung für seinen eigenen Wagen würde diesen Schaden decken.\n\n Worin unterscheidet sich die Vermögenssicherung von der klassischen Vermögensversicherung?\n\n Vermögenssicherung schützt jeden Wert einer Person, auch Sachwerte. Vermögensversicherung im klassischen Sinn meint nur die Versicherung von Geldvermögen.\n\n Merke: Einkommenssicherung schützt die laufenden Einnahmen, Vermögenssicherung schützt alles, was bereits einen Wert besitzt.\n\n In der Praxis Nutze diese Einteilung im Beratungsgespräch als Checkliste: Frage zuerst nach Risiken für das Einkommen, danach nach Risiken für bestehendes Vermögen. So deckst du den Bedarf systematisch ab."
+    },
+    {
+      "index": 23,
+      "id": "vbv_die_drei_finanzierungssysteme_deckungsverfahren__23",
+      "title": "Die drei Finanzierungssysteme (Deckungsverfahren)",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Die drei Finanzierungssysteme (Deckungsverfahren)"
+        },
+        {
+          "tag": "h3",
+          "text": "Umlageverfahren"
+        },
+        {
+          "tag": "h3",
+          "text": "Kapitaldeckungsverfahren"
+        },
+        {
+          "tag": "h3",
+          "text": "Bedarfsdeckungsverfahren"
+        },
+        {
+          "tag": "h3",
+          "text": "Reserven und Rückstellungen – nicht verwechseln"
+        },
+        {
+          "tag": "h3",
+          "text": "Die drei Verfahren im Überblick"
+        },
+        {
+          "tag": "h3",
+          "text": "Wie wird die Prämie auf die Kunden verteilt?"
+        }
+      ],
+      "text": "Die drei Finanzierungssysteme (Deckungsverfahren)\n\n Ein Versicherer braucht zum richtigen Zeitpunkt genug Geld, um Leistungen auszuzahlen. Dafür stehen ihm drei Finanzierungssysteme zur Verfügung: das Umlageverfahren, das Kapitaldeckungsverfahren und das Bedarfsdeckungsverfahren. Die Prüfung verlangt, dass du die drei Systeme unterscheiden und Beispiele nennen kannst.\n Finanzierung Verfahren Prinzip Anwendung in der Schweiz\n Umlageverfahren Laufende Prämien finanzieren laufende Leistungen AHV/IV\n Kapitaldeckungsverfahren Jeder Versicherte spart für sich selbst (Deckungskapital) Berufliche Vorsorge (2. Säule), Sparanteil Lebensversicherung\n Bedarfsdeckungsverfahren Prämien im Voraus berechnet, Reserven und Rückstellungen gebildet Übrige Privatversicherung (1–5 Jahre Laufzeit)\n Die drei Finanzierungssysteme unterscheiden sich darin, wann die Mittel für die Leistung bereitstehen müssen — sofort, individuell angespart oder vorausberechnet mit Reserve.\n\n Umlageverfahren\n\n Beim Umlageverfahren gilt: Was ausgegeben wird, muss gleichzeitig eingenommen werden. Die laufend eingehenden Prämien finanzieren direkt die laufenden Leistungen. Das Verfahren passt zu obligatorischen Versicherungen mit sehr grossen Versichertenbeständen.\n\n Wenn sich die Prämien rasch anpassen lassen, braucht das Umlageverfahren theoretisch keine Reserven. In der Praxis bilden Versicherer aber aus Sicherheitsgründen trotzdem Reserven.\n\n Die Schweizer AHV/IV (Alters-, Hinterlassenen- und Invalidenversicherung) arbeitet nach dem Umlageverfahren und sichert ein Grundeinkommen in der Grössenordnung von CHF 2 000 im Monat. Erwerbstätige zahlen Beiträge, Alte, Hinterlassene und Invalide erhalten daraus ihre Rente. Der Kreis der Zahlenden ist nicht identisch mit dem Kreis der Empfänger – die Generationen zahlen füreinander. Weil die Lebenserwartung steigt und die Geburtenrate sinkt, müssen immer weniger junge Menschen für immer mehr alte Menschen aufkommen. Die AHV/IV erhält deshalb bereits heute Zuschüsse vom Staat. Ein Ausgleichsfonds soll in guten Jahren gefüllt werden, damit die AHV in schlechten Jahren zahlungsfähig bleibt.\n\n Kapitaldeckungsverfahren\n\n Beim Kapitaldeckungsverfahren spart jede versicherte Person mit ihren eigenen Prämien für sich selbst. Aus diesen Prämien, dem technischen Zins und allfälligen Überschüssen bildet der Versicherer ein Deckungskapital , das er den Reserven zuweist. Aus diesem Kapital zahlt er später die Leistung aus.\n\n Das Verfahren passt zu Verträgen mit langer Laufzeit: zur beruflichen Vorsorge (2. Säule) und zum Sparanteil von Lebensversicherungen.\n\n Beispiel: Lorenz Wehrli, 28, schliesst eine gemischte Lebensversicherung ab. Er und seine Frau wollen eine Weltreise machen, sobald ihr Kind 20 Jahre alt ist. Stirbt er während der Vertragsdauer, erhält seine Frau die Versicherungssumme als Todesfallkapital. Erlebt er das Vertragsende, erhält er sein angespartes Deckungskapital ausbezahlt und finanziert damit die Reise. Ein Teil seiner Prämie sichert also das Todesfallrisiko, ein anderer Teil spart nach dem Kapitaldeckungsverfahren an: Der Versicherer verzinst das Deckungskapital zu einem technischen Zinssatz von 0.25 % pro Jahr und schreibt zusätzlich eine Überschussbeteiligung gut, sobald die Marktzinsen darüber liegen.\n\n Bedarfsdeckungsverfahren\n\n Das Umlageverfahren reagiert empfindlich auf Schwankungen im Versichertenbestand: Verlassen viele Kundinnen und Kunden gleichzeitig eine Rechtsschutzversicherung, sinken die Prämieneinnahmen sofort, während laufende Fälle aus früheren Jahren die Leistungen noch länger belasten. Für freiwillige Privatversicherungen eignet sich das Umlageverfahren deshalb wenig.\n\n Rechenbeispiel Umlageverfahren Betrag\n\n Versichertengemeinschaft im Jahr 1: 20 000 Mitglieder Prozesskosten CHF 2 Mio./Jahr → Risikoprämie CHF 100 pro Mitglied\n\n Im Jahr 2 kündigen 1 000 Mitglieder Prämieneinnahmen sinken auf CHF 1,9 Mio.\n\n Laufende Prozesse dauern Jahre, die Leistungen sinken kaum Der Versicherer verliert fast CHF 100 000 – oder muss die Prämien sofort erhöhen\n\n Hier arbeiten die meisten Versicherer mit dem Bedarfsdeckungsverfahren. Die Prämie wird vorausberechnet (Wahrscheinlichkeitsrechnung). Ein Teil davon bildet eine technische Reserve für Irrtums- und Zufallsrisiken sowie künftige Fälle. Der Rest deckt die laufenden Leistungen. Für Fälle, die im laufenden Jahr gemeldet, aber erst später ausbezahlt werden, bildet der Versicherer Rückstellungen .\n\n Das Bedarfsdeckungsverfahren passt zu Risiken, die konstant und gut schätzbar sind, und zu Verträgen mit eher kurzer Laufzeit, meist ein bis fünf Jahre. Es ist in der Schweizer Privatversicherung das am weitesten verbreitete Verfahren – ausser beim Sparanteil der Lebensversicherung und in der beruflichen Vorsorge.\n\n Reserven und Rückstellungen – nicht verwechseln\n\n Reserven Rückstellungen\n\n Ein Unternehmen behält allgemein Mittel als Sicherheitspolster für schlechte Zeiten zurück, insbesondere für Irrtums- und Zufallsrisiken.\n\n Ein Unternehmen bildet sie für Auslagen, die absehbar sind, deren genaue Höhe aber noch nicht feststeht – etwa für einen gemeldeten, aber noch nicht ausbezahlten Schadenfall.\n\n Die drei Verfahren im Überblick\n\n Verfahren Prinzip Beispiel\n\n Umlageverfahren Laufende Prämien finanzieren laufende Leistungen AHV/IV\n\n Kapitaldeckungsverfahren Jede Person spart für sich selbst Berufliche Vorsorge, Sparanteil Lebensversicherung\n\n Bedarfsdeckungsverfahren Vorausberechnete Prämie mit Reserven und Rückstellungen Die meisten Privatversicherungen\n\n Wie wird die Prämie auf die Kunden verteilt?\n\n Unabhängig vom Finanzierungssystem stellt sich noch eine zweite Frage: Wie verteilt der Versicherer das nötige Prämienvolumen auf die einzelnen Kunden? Dafür gibt es zwei Wege.\n\n Prämiendurchschnittsverfahren: Alle Versicherten zahlen die gleiche Prämie, unabhängig vom individuellen Risiko. Üblich in der Sozialversicherung, vereinzelt auch in der Individualversicherung, zum Beispiel bei der Reiseversicherung.\n\n Individuelle Prämienbemessung: Die Prämie richtet sich nach dem persönlichen Risiko, gestützt auf Erfahrungswerte und Statistik. Üblich, wo Kundinnen und Kunden den Versicherer frei wechseln können, etwa in der Motorfahrzeugversicherung.\n\n Nach welchem Finanzierungssystem arbeitet die AHV/IV, und warum eignet sich dieses System dafür?\n\n Nach dem Umlageverfahren: Es passt zu obligatorischen Versicherungen mit sehr grossen, stabilen Versichertenbeständen, weil die laufenden Beiträge direkt die laufenden Renten finanzieren.\n\n Merke: Umlageverfahren finanziert aus laufenden Prämien, Kapitaldeckungsverfahren spart individuell an, Bedarfsdeckungsverfahren sichert sich mit Reserven und Rückstellungen ab.\n\n Fundstelle Art. 17 ff. VAG (gebundenes Vermögen und technische Rückstellungen der Versicherer)"
+    },
+    {
+      "index": 24,
+      "id": "vbv_versicherungslexikon_a_z_24",
+      "title": "Versicherungslexikon A–Z",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Versicherungslexikon A–Z"
+        },
+        {
+          "tag": "h3",
+          "text": "Wie du das Lexikon nutzt"
+        },
+        {
+          "tag": "h3",
+          "text": "Grundbegriffe der Versicherung"
+        },
+        {
+          "tag": "h3",
+          "text": "Sozialversicherung und drei Säulen"
+        },
+        {
+          "tag": "h3",
+          "text": "Vertrag und Schaden"
+        },
+        {
+          "tag": "h3",
+          "text": "Anlage und Vorsorgeprodukte"
+        }
+      ],
+      "text": "Versicherungslexikon A–Z\n\n Die Lernplattform enthält ein alphabetisches Lexikon mit über 600 Fachbegriffen aus Versicherung, Vorsorge und Anlage. Es dient als Nachschlagewerk, wenn dir in einer Lektion ein Begriff unbekannt ist. Für die Prüfung lohnt es sich, die häufigsten Begriffe aus jedem Themenbereich sicher zu kennen, statt das ganze Lexikon auswendig zu lernen.\n\n Wie du das Lexikon nutzt\n\n Schlage einen Begriff nach, sobald er dir in einer Lektion begegnet und unklar ist.\n\n Achte auf Begriffe, die sich ähnlich schreiben, aber Verschiedenes bedeuten, zum Beispiel Vermögenssicherung und Vermögensversicherung.\n\n Wiederhole vor der Prüfung gezielt jene Begriffe, die in deinen bisherigen Lektionen mehrfach vorkamen.\n\n Grundbegriffe der Versicherung\n\n Begriff Kurzerklärung\n\n Police Das Dokument, das den Versicherungsvertrag bestätigt.\n\n Prämie Der Preis, den die versicherte Person für den Schutz bezahlt.\n\n Selbstbehalt Der Anteil, den die versicherte Person bei einem Schaden selbst trägt.\n\n Franchise Der jährliche Kostenanteil, den die versicherte Person selbst übernimmt, bevor der Versicherer zahlt.\n\n Regress Das Recht des Versicherers, Geld von der schuldigen Person zurückzufordern.\n\n Sozialversicherung und drei Säulen\n\n Begriff Kurzerklärung\n\n AHV Alters- und Hinterlassenenversicherung, die 1. Säule.\n\n BVG Bundesgesetz über die berufliche Vorsorge, die 2. Säule.\n\n Säule 3a Gebundene private Vorsorge mit Steuervorteil.\n\n Säule 3b Freie private Vorsorge ohne besondere Steuervergünstigung.\n\n Koordinierter Lohn Der Lohnteil, der in der beruflichen Vorsorge versichert ist.\n\n Vertrag und Schaden\n\n Begriff Kurzerklärung\n\n Anzeigepflicht Die Pflicht, dem Versicherer beim Vertragsschluss alle relevanten Risiken mitzuteilen.\n\n Obliegenheit Eine Verhaltensregel, deren Verletzung Nachteile für die versicherte Person hat.\n\n Doppelversicherung Dasselbe Risiko ist bei mehreren Versicherern gedeckt.\n\n Unterversicherung Die Versicherungssumme deckt den tatsächlichen Wert nicht vollständig ab.\n\n Kulanz Eine freiwillige Leistung des Versicherers ohne rechtliche Pflicht.\n\n Anlage und Vorsorgeprodukte\n\n Begriff Kurzerklärung\n\n Rückkaufswert Der Betrag, den eine Lebensversicherung bei vorzeitiger Auflösung auszahlt.\n\n Technischer Zins Der garantierte Mindestzinssatz einer Lebensversicherung.\n\n Deckungskapital Das angesparte Kapital, aus dem später die Leistung finanziert wird.\n\n Freizügigkeitsleistung Das Vorsorgeguthaben, das beim Stellenwechsel mitgenommen wird.\n\n Diversifikation Die Streuung von Anlagen zur Reduktion des Risikos.\n\n Was ist der Unterschied zwischen Selbstbehalt und Franchise?\n\n Beide sind Kostenanteile der versicherten Person. Die Franchise ist meist ein fixer Jahresbetrag, der Selbstbehalt oft ein Prozentsatz der Kosten oberhalb der Franchise.\n\n Merke: Ein Fachbegriff, den du einmal nachgeschlagen und verstanden hast, bleibt besser hängen als eine auswendig gelernte Definition.\n\n In der Praxis Lege dir während des Lernens eine eigene Liste mit Begriffen an, die dir immer wieder Mühe bereiten, und wiederhole diese kurz vor der Prüfung gezielt."
+    },
+    {
+      "index": 25,
+      "id": "vbv_basiswissen_versicherung_intro_25",
+      "title": "Basiswissen Versicherung – Intro",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Einteilung der Versicherungen und Prämie",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Basiswissen Versicherung – Intro"
+        },
+        {
+          "tag": "h3",
+          "text": "Was dich in diesem Kapitel erwartet"
+        },
+        {
+          "tag": "h3",
+          "text": "Warum das für die Prüfung zählt"
+        }
+      ],
+      "text": "Basiswissen Versicherung – Intro\n\n Dieses Kapitel legt das Fundament für die ganze Prüfung: Was ist Risiko, was ist Sicherheit, und wie funktioniert eine Versicherung als Unternehmen? Die folgenden Lektionen bauen direkt darauf auf, darum lohnt sich hier ein sorgfältiger Einstieg.\n\n Was dich in diesem Kapitel erwartet\n\n Das Kapitel gliedert sich in zwei grosse Blöcke.\n\n Sicherheit & Risiko: Wie schätzen Menschen Risiken im Alltag ein, was bedeutet Risikomanagement, und wie zeigt sich das am Beispiel einer Familie? Dieser Block klärt auch, was eine Versicherung überhaupt ist und wie vielfältig Versicherungsprodukte sind.\n\n Unternehmung Versicherung: Wie erbringt ein Versicherer seine Leistung? Du lernst die Wertschöpfungsprozesse eines Versicherers kennen, die Rolle der Mitarbeitenden, die Unterstützungsprozesse im Hintergrund sowie den Unterschied zwischen Aussendienst und Innendienst.\n\n Warum das für die Prüfung zählt\n\n Die Zulassungsprüfung verlangt nicht nur Produktwissen, sondern auch ein Verständnis dafür, wie eine Versicherung als Betrieb funktioniert und weshalb sich Menschen überhaupt versichern. Diese Grundlagen tauchen später in vielen anderen Themen wieder auf, etwa bei der Beratung oder bei den einzelnen Versicherungszweigen.\n\n Aus welchen zwei Blöcken besteht das Kapitel «Basiswissen Versicherung»?\n\n Aus «Sicherheit & Risiko» und «Unternehmung Versicherung».\n\n Merke: Wer versteht, warum Risiko und Sicherheit für Menschen wichtig sind, versteht auch, warum es Versicherungen gibt.\n\n In der Praxis Lies die Lektionen dieses Kapitels der Reihe nach: Die späteren Lektionen setzen die Begriffe aus den ersten Lektionen voraus."
+    },
+    {
+      "index": 26,
+      "id": "vbv_weshalb_stellt_der_staat_regeln_f_r_das_versicheru_26",
+      "title": "Weshalb stellt der Staat Regeln für das Versicherungswesen auf?",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Versicherungsrecht",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Weshalb stellt der Staat Regeln für das Versicherungswesen auf?"
+        },
+        {
+          "tag": "h3",
+          "text": "Jedes Geschäft ist ein Vertrag"
+        },
+        {
+          "tag": "h3",
+          "text": "Wenn ein Vertrag nicht eingehalten wird"
+        },
+        {
+          "tag": "h3",
+          "text": "Zwei Arten, wie der Staat eingreift"
+        },
+        {
+          "tag": "h3",
+          "text": "Zwei Säulen des Versicherungsrechts"
+        },
+        {
+          "tag": "h3",
+          "text": "Drei Gründe, warum Versicherte Schutz brauchen"
+        }
+      ],
+      "text": "Weshalb stellt der Staat Regeln für das Versicherungswesen auf?\n\n Jeder Vertrag beruht auf Vertrauen. Bei Versicherungen braucht es besonders viel davon: Sie sind kompliziert, und ob der Schutz wirklich hält, zeigt sich oft erst Jahre später im Schadenfall. Deshalb hat der Staat für die Versicherungsbranche eigene Regeln aufgestellt. Für die Prüfung musst du wissen, warum es diese Regeln gibt und wie sie sich einteilen lassen.\n\n Jedes Geschäft ist ein Vertrag\n\n Ob du ein Brot kaufst, eine Wohnung mietest oder eine Versicherung abschliesst: Immer treffen sich ein Anbieter und ein Nachfrager. Der Nachfrager hat ein Bedürfnis. Der Anbieter deckt es gegen eine Gegenleistung, meistens Geld. Einigen sich beide, entsteht ein Vertrag. Das Obligationenrecht (OR) legt fest, welche Rechte und Pflichten daraus entstehen.\n\n Wenn ein Vertrag nicht eingehalten wird\n\n Meistens halten beide Seiten ihre Versprechen. Kommt es doch zum Streit, versuchen die Parteien zuerst, sich selbst zu einigen. Viele Branchen haben dafür eine Ombudsstelle: eine unabhängige Stelle, die zwischen den Parteien vermittelt. Gelingt keine Einigung, entscheidet am Ende ein staatliches Gericht verbindlich.\n\n Zwei Arten, wie der Staat eingreift\n\n Für viele Wirtschaftszweige reichen dem Staat diese Grundregeln nicht. Er greift zusätzlich auf zwei unterschiedliche Arten ein.\n\n Öffentliches Recht Privatrecht\n\n Der Staat verlangt für eine Tätigkeit eine Bewilligung oder stellt Vorschriften auf. Eine Behörde überwacht die Einhaltung von sich aus und schreitet bei Verstössen selbst ein. Beispiel: Eine Arztpraxis braucht eine Bewilligung, die nur erteilt wird, wenn die verantwortliche Person das Medizinstudium abgeschlossen hat.\n\n Der Staat regelt einzelne Vertragsbeziehungen, weil eine Seite dem Unternehmen sonst unterlegen wäre. Keine Behörde überwacht von sich aus. Wird eine Regel verletzt, muss die betroffene Person selbst klagen. Beispiel: Das Mietrecht schützt Mieter vor überhöhten Zinsen, das Arbeitsrecht schützt Angestellte.\n\n Zwei Säulen des Versicherungsrechts\n\n Im Versicherungswesen kombiniert der Staat beide Ansätze.\n\n Bereich Rechtsgebiet Gesetz Wer überwacht\n Versicherungsaufsicht Öffentliches Recht Versicherungsaufsichtsgesetz (VAG) FINMA\n Versicherungsvertrag Privatrecht Versicherungsvertragsgesetz (VVG) niemand – Klage nötig\n\n Das Versicherungsaufsichtsrecht regelt, unter welchen Bedingungen ein Versicherungsunternehmen überhaupt tätig sein darf und wie die FINMA (Eidgenössische Finanzmarktaufsicht) das überwacht. Das Versicherungsvertragsrecht regelt die Beziehung zwischen Versicherungsunternehmen und Kunde: Wie entsteht der Vertrag, welche Pflichten haben beide Seiten, wie endet er?\n\n Drei Gründe, warum Versicherte Schutz brauchen\n\n Artikel 1 Absatz 2 VAG sagt, das Gesetz schütze die Versicherten vor Insolvenzrisiken der Versicherungsunternehmen und vor Missbräuchen. Dahinter stehen drei konkrete Anliegen.\n\n Insolvenzschutz: Ein Versicherungsunternehmen muss jederzeit fähig sein, seine Leistungen zu bezahlen. Sonst ist der Versicherungsschutz wertlos.\n Übervorteilungsschutz: Versicherung ist kompliziert. Kaum ein Kunde durchschaut ein Produkt vollständig. Die Regeln verhindern, dass Anbieter diesen Wissensvorsprung ausnützen.\n Missbrauchschutz: Verliert die Allgemeinheit das Vertrauen in Versicherungen, schadet das der ganzen Wirtschaft. Die Regeln sollen verhindern, dass einzelne unseriöse Anbieter dieses Vertrauen zerstören.\n\n Nenne die drei Gründe, warum der Staat Versicherte besonders schützt.\n\n Insolvenzschutz, Übervorteilungsschutz und Missbrauchschutz (Schutz der Allgemeinheit).\n\n Merke: Mit dem VAG schützt der Staat Versicherte vor Insolvenz und Missbrauch, mit dem VVG regelt er den Vertrag zwischen Versicherer und Kunde.\n\n Fundstelle Art. 1 Abs. 2 VAG"
+    },
+    {
+      "index": 27,
+      "id": "vbv_aufsicht_des_staates_ber_die_versicherungen_27",
+      "title": "Aufsicht des Staates über die Versicherungen",
+      "bereich": "grundwissen",
+      "fach": "krankenzusatz",
+      "thema": "Versicherungsrecht",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Aufsicht des Staates über die Versicherungen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wer dem VAG untersteht"
+        },
+        {
+          "tag": "h3",
+          "text": "Die Aufgaben der FINMA"
+        },
+        {
+          "tag": "h3",
+          "text": "Bewilligung zum Geschäftsbetrieb"
+        },
+        {
+          "tag": "h3",
+          "text": "Zwei Regeln, die bei der Prüfung besonders zählen"
+        },
+        {
+          "tag": "h3",
+          "text": "Wenn ein Versicherungsunternehmen aufhört"
+        },
+        {
+          "tag": "h3",
+          "text": "Sanierung statt Konkurs"
+        },
+        {
+          "tag": "h3",
+          "text": "Aufsicht über Versicherungsvermittler"
+        }
+      ],
+      "text": "Aufsicht des Staates über die Versicherungen\n\n Das Versicherungsaufsichtsgesetz (VAG) und die dazugehörende Aufsichtsverordnung (AVO) regeln, wie der Bund Versicherungsunternehmen und Versicherungsvermittler überwacht. Für die Prüfung musst du die wichtigsten Stationen kennen: von der Bewilligung bis zur Beendigung des Geschäftsbetriebs. Ziel des Gesetzes ist der Schutz der Versicherten vor Insolvenz und vor Missbrauch.\n Aufsicht Die FINMA steht an der Spitze der Aufsicht über Versicherer und Vermittler. Ziel der ganzen Pyramide ist zuunterst der Schutz der Versicherten vor Insolvenz und Missbrauch.\n\n Wer dem VAG untersteht\n\n Versicherungsunternehmen mit Sitz in der Schweiz, Erst- und Rückversicherer\n Ausländische Versicherungsunternehmen, soweit sie in der Schweiz oder von der Schweiz aus tätig sind\n Versicherungsvermittler\n Versicherungsgruppen und Versicherungskonglomerate\n\n Die Aufgaben der FINMA\n\n Die Eidgenössische Finanzmarktaufsicht (FINMA) ist die zuständige Aufsichtsbehörde (VAG 46). Sie überwacht die Einhaltung von Versicherungs- und Aufsichtsrecht, prüft, ob Versicherungsunternehmen eine einwandfreie Geschäftstätigkeit gewährleisten, und kontrolliert deren Solvenz, technische Rückstellungen sowie Vermögensanlage. Zusätzlich überwacht sie die Schadenregulierung in der Motorfahrzeughaftpflichtversicherung und schützt die Versicherten vor Missbrauch durch Versicherungsunternehmen und Vermittler. Stellt sie Missstände fest, schreitet sie ein.\n\n Bewilligung zum Geschäftsbetrieb\n\n Ein Versicherungsunternehmen darf erst tätig werden, wenn es eine Bewilligung besitzt. Das gilt für jede Versicherungsart einzeln (VAG 4 Abs. 3): Will ein bereits bewilligtes Unternehmen eine neue Sparte anbieten, zum Beispiel neu auch Motorfahrzeughaftpflicht, braucht es dafür eine zusätzliche Bewilligung.\n\n Schritt Was passiert\n 1. Geschäftsplan Das Unternehmen legt seine geplante Tätigkeit dar.\n 2. Gesuch Es reicht Geschäftsplan und Bewilligungsgesuch bei der FINMA ein.\n 3. Prüfung Die FINMA prüft Solvenz, Organisation, Geschäftsführung, Rechtsform, versicherungsfremdes Geschäft und Spartentrennung (VAG 7–14).\n 4. Erteilung Sind alle Voraussetzungen erfüllt, erteilt die FINMA die Bewilligung.\n\n Zwei Regeln, die bei der Prüfung besonders zählen\n\n Rechtsform Spartentrennung\n\n Ein Versicherungsunternehmen muss eine Aktiengesellschaft oder eine Genossenschaft sein. Nur diese Rechtsformen eignen sich für das langfristige Versicherungsgeschäft. Auch Beteiligungen an fremden Geschäften sind eingeschränkt: Gelder der Versicherungsnehmenden dürfen nicht den Risiken anderer Geschäfte ausgesetzt sein.\n\n Ein Unternehmen ist entweder Lebensversicherer oder Schadenversicherer. Ein Lebensversicherer darf daneben nur Invaliditäts-, Unfall- und Krankenversicherung anbieten. Ein Schadenversicherer darf keine Lebensversicherung anbieten. Will ein Konzern beides betreiben, geschieht das über zwei rechtlich getrennte Tochtergesellschaften unter einer gemeinsamen Holdinggesellschaft.\n\n Wenn ein Versicherungsunternehmen aufhört\n\n Auch das Ende der Geschäftstätigkeit regelt das VAG, damit die Versicherten geschützt bleiben. Es gibt vier Gründe.\n\n Grund Was heisst das\n Verzicht Freiwillige Aufgabe der ganzen Tätigkeit oder einzelner Zweige (VAG 60). Die FINMA muss einen Abwicklungsplan genehmigen. Während dessen Laufzeit sind keine neuen Verträge und keine Vertragsverlängerungen erlaubt.\n Entzug der Bewilligung Erzwungene Aufgabe (FINMAG 37, VAG 61), etwa wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder das Geschäft seit über 6 Monaten ohne Abwicklungsplan ruht.\n Übertragung des Bestands Das Unternehmen verkauft seinen Versicherungsbestand an ein anderes Unternehmen (VAG 62). Die Kunden werden innert 30 Tagen informiert und können innert 3 Monaten kündigen.\n Konkurs Liquidation bei Zahlungsunfähigkeit oder Überschuldung (VAG 52–59). Das Konkursgericht darf den Konkurs nur mit Zustimmung der FINMA eröffnen.\n\n Die ersten drei Fälle laufen ohne Konkurs ab. Wichtige Verfügungen dazu – Genehmigung des Abwicklungsplans, Bewilligungsentzug, Bewilligung zur Bestandesübertragung – werden veröffentlicht, auf Kosten des Versicherungsunternehmens.\n\n Sanierung statt Konkurs\n\n Besteht begründete Aussicht auf eine Sanierung, kann die FINMA ein Sanierungsverfahren einleiten (VAG 52a–52m). Ziel ist, die Insolvenzgefahr abzuwenden.\n\n Übertragung des Versicherungsbestands auf ein anderes Unternehmen\n Herabsetzung des bisherigen und Schaffung von neuem Eigenkapital\n Wandlung von Fremd- in Eigenkapital, Reduktion von Forderungen\n Materielle Anpassung bestehender Versicherungsverträge\n\n Dabei darf kein Gläubiger schlechter gestellt werden, als er im Versicherungskonkurs stünde.\n\n Aufsicht über Versicherungsvermittler\n\n Auch für dich als Vermittlerin oder Vermittler gelten Schutzregeln zugunsten der Kunden.\n\n Registerpflicht für ungebundene Versicherungsvermittler\n Nachweis der nötigen Fachkenntnisse, regelmässig zu erneuern\n Informationspflicht nach VAG 45\n Vorschriften zur Vermeidung von Interessenkonflikten\n Offenlegung der Entschädigung durch Dritte, für ungebundene Vermittler\n Basisinformationsblatt und Angemessenheitsprüfung beim Vertrieb qualifizierter Lebensversicherungen\n\n Ein Versicherungsunternehmen stellt seine Geschäftstätigkeit seit 7 Monaten ein, ohne einen Abwicklungsplan vorzulegen. Was kann die FINMA tun?\n\n Sie kann ihm die Bewilligung entziehen (FINMAG 37, VAG 61), weil das Geschäft seit mehr als 6 Monaten ruht.\n\n Merke: Ohne FINMA-Bewilligung darf kein Versicherungsunternehmen tätig sein, und ohne FINMA-Zustimmung endet keine Versicherungstätigkeit ordnungsgemäss.\n\n Fundstelle Art. 4, 46, 52a–63 VAG"
+    }
+  ]
+}

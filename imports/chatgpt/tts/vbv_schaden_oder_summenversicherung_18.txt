@@ -1,0 +1,13 @@
+Schaden- oder Summenversicherung.
+
+Dieses Kriterium bestimmt die Höhe der Leistung. Bei der Schadenversicherung zählt der effektiv entstandene Schaden, bei der Summenversicherung eine beim Vertragsabschluss vereinbarte Summe.
+
+Die Schadenversicherung richtet ihre Leistung nach dem Vermögensbedarf. Häufig gilt eine Maximalsumme. Ist der Schaden höher, wird höchstens diese Grenze bezahlt. Ist er tiefer, zählt der tatsächliche Schaden. Beispiele sind Haftpflicht-, Kasko- und Hausratversicherung sowie Heilungskosten in der Krankenversicherung.
+
+Bei der Summenversicherung wird die Auszahlung beim Vertragsabschluss festgelegt. Sobald das Ereignis eintritt, wird die vereinbarte Summe unabhängig vom tatsächlichen Bedarf vollständig bezahlt. Beispiele sind Lebensversicherung und Todesfallkapital in der Autoinsassenversicherung.
+
+Bei Doppelversicherung zeigt sich der Unterschied deutlich. Zwei Schadenversicherungen bezahlen zusammen nie mehr als den tatsächlichen Schaden. Bei zwei Summenversicherungen werden beide Summen vollständig ausbezahlt.
+
+Stirbt ein Beifahrer bei einem Autounfall, kann seine Ehefrau aus einer Lebensversicherung einhunderttausend Franken erhalten. Die Erben erhalten zusätzlich fünfzigtausend Franken aus der Insassenversicherung. Beide Beträge werden bezahlt, weil beide Verträge Summenversicherungen sind.
+
+Merke: Die Schadenversicherung deckt den effektiven Schaden. Die Summenversicherung bezahlt die vereinbarte Summe.

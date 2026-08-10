@@ -1,0 +1,19 @@
+{
+  "name": "vbv.agenticit.ch — VBV-Prüfungsvorbereitung",
+  "short_name": "vbv",
+  "description": "Vorbereitung auf die VBV-Prüfung — Grundwissen, Krankenzusatz und Nullserien. Von der AgenticIT GmbH.",
+  "lang": "de",
+  "id": "/",
+  "start_url": "/login.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["education", "business"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,11 @@
+const fs = require('fs');
+const h = fs.readFileSync('C:/Users/sr/vbv-dev/protected/app.html', 'utf8');
+const T = eval(h.match(/const THEMES=(\[[\s\S]*?\]);/)[1]);
+const M = eval(h.match(/const MODULES=(\[[\s\S]*?\]);/)[1]);
+const wz = T.find((t) => t.name === 'Werkzeugkasten');
+console.log('Werkzeugkasten', wz && wz.idx.length);
+if (wz) wz.idx.forEach((i) => console.log(i, M[i].title));
+console.log('vizbox', (h.match(/class="vizbox"/g) || []).length);
+console.log('donut/heatmap hits', (h.match(/donut|heatmap|piechart|viz-donut|vizbar|vizpie/gi) || []).length);
+const fn = h.match(/function ckpWerkzeugkasten[\s\S]{0,1800}/);
+console.log(fn ? fn[0] : 'no fn');

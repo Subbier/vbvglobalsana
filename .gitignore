@@ -1,0 +1,19 @@
+# Abhängigkeiten & Build
+node_modules/
+# LAUFZEITDATEN – NIE committen (echte Nutzer/PII, Secrets)
+data/
+.env
+.env.local
+# Content-Kanal Signaturschlüssel (nie committen)
+keys/
+# TTS-Cache / grosse Binärdateien
+audio/
+# lokale Arbeits-/Batch-Artefakte
+_*/
+# Backups & System
+*.bak_vor_*
+.DS_Store
+.vercel/
+
+.vercel
+.env*
