@@ -452,17 +452,6 @@ async function sendHtmlMail(to, subject, innerHtml) {
 function escMail(s) {
   return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
-async function sendWelcomeMail(email, firstName) {
-  const hello = firstName ? ("Hallo " + escMail(firstName) + ",") : "Hallo,";
-  return sendHtmlMail(
-    email,
-    "Dein Konto bei vbv.gs-academy.ch",
-    "<p>" + hello + "</p>"
-      + "<p>Dein Konto auf der Lernplattform der <b>Global Sana AG</b> ist eingerichtet.</p>"
-      + "<p>Anmelden: <a href=\"" + DOMAIN + "/login.html\">" + DOMAIN + "/login.html</a></p>"
-      + "<p>Passwort vergessen? Auf der Anmeldeseite kannst du es per E-Mail zurücksetzen.</p>"
-  );
-}
 const RESET_DB = path.join(__dirname, "data", "password-resets.json");
 const RESET_TTL_MS = 2 * 60 * 60 * 1000;
 const resetHits = {};
@@ -568,7 +557,6 @@ app.post("/api/register", async (req, res) => {
   }
   setUser(email, u);
   if (inv) { const d = loadInv(); delete d[req.body.invite]; saveInv(d); }
-  sendWelcomeMail(email, u.firstName).catch(() => {});
   res.setHeader("Set-Cookie", cookie.serialize("vbv_token", sign(email), cookieOpts(req, { maxAge: 60 * 60 * 24 * 30 })));
   res.json({ ok: true, invited: !!inv });
 });
@@ -630,6 +618,7 @@ app.post("/api/reset-password", async (req, res) => {
   const u = getUser(row.email);
   if (!u) return res.status(400).json({ error: "Link ungültig oder abgelaufen. Bitte neu anfordern." });
   u.passwordHash = await bcrypt.hash(password, 10);
+  delete u.mustSetPassword;
   setUser(row.email, u);
   delete d[key];
   saveResets(d);
@@ -1391,10 +1380,7 @@ app.get("/api/admin/data", (req, res) => {
   res.json({ role, branches: BRANCHES, positions: POSITIONS, isRoot: false, entitlements: me.entitlements || [], company: me.company || "", users: teamUsers, invites: pend, limit: TEAM_LIMIT, mailer: !!mailer });
 });
 
-// ── Benutzer direkt anlegen (kein Einladungsweg): Login, Passwort, Vor-/
-// Nachname, Rolle — alles händisch durch Superadmin/Admin. Konto ist sofort
-// aktiv, kein Abo-Umweg. Superadmin darf superadmin/admin/employee anlegen,
-// Admin ausschliesslich employee im eigenen Team. ─────────────────────────
+// ── Benutzer anlegen: Login, Passwort, Vor-/Nachname, Rolle — sofort aktiv.
 app.post("/api/admin/create-user", async (req, res) => {
   const ctx = requireTeamManager(req, res); if (!ctx) return;
   const { email: caller, role: callerRole } = ctx;
@@ -1460,7 +1446,6 @@ app.post("/api/admin/create-user", async (req, res) => {
     if (!u.company) { const chef = getUser(teamId); if (chef && chef.company) u.company = chef.company; }
   }
   setUser(login, u);
-  if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(login)) sendWelcomeMail(login, firstName).catch(() => {});
   res.json({ ok: true, login });
 });
 

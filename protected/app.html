@@ -5404,7 +5404,7 @@ function auCreateFormHTML(d) {
     var creates = d.managerPosition === 'vertriebsleiter' ? 'Verkaufsleiter' : 'Berater';
     return '<div class="au-card">'
       + '<h2 class="au-card-t">Neuen ' + creates + ' anlegen</h2>'
-      + '<p class="au-muted" style="margin-top:-4px">Nur Name und Zugangsdaten — Position und Vorgesetzte/r werden automatisch gesetzt (du selbst). Firma und Firmen-Admin brauchst du nicht zu kennen.</p>'
+      + '<p class="au-muted" style="margin-top:-4px">Nur Name und Zugangsdaten — Position und Vorgesetzte/r werden automatisch gesetzt (du selbst).</p>'
       + '<div class="au-grid">'
       + '<div class="au-field"><label class="au-label">Benutzername oder E-Mail</label><input id="auLogin" class="au-input" placeholder="z. B. name@firma.ch" autocomplete="off"></div>'
       + '<div class="au-field"><label class="au-label">Passwort</label><input id="auPassword" class="au-input" type="text" placeholder="mind. 8 Zeichen" autocomplete="new-password"></div>'
@@ -5446,7 +5446,7 @@ function auCreateFormHTML(d) {
     + '<h2 class="au-card-t">' + (isSuper ? 'Firma erstellen / Benutzer anlegen' : 'Neuen Benutzer anlegen') + '</h2>'
     + (isSuper ? '<p class="au-muted" style="margin-top:-4px">Eine neue Firma entsteht über die Rolle «Firmen-Admin» mit Firmenname. Danach legst du in der Firma die Positionen an: Vertriebsleiter → Verkaufsleiter → Berater.</p>' : '')
     + '<div class="au-grid">'
-    + '<div class="au-field"><label class="au-label">Benutzername oder E-Mail</label><input id="auLogin" class="au-input" placeholder="z. B. zeus oder name@firma.ch" autocomplete="off"></div>'
+    + '<div class="au-field"><label class="au-label">Benutzername oder E-Mail</label><input id="auLogin" class="au-input" placeholder="z. B. name@firma.ch" autocomplete="off"></div>'
     + '<div class="au-field"><label class="au-label">Passwort</label><input id="auPassword" class="au-input" type="text" placeholder="mind. 8 Zeichen" autocomplete="new-password"></div>'
     + '<div class="au-field"><label class="au-label">Vorname</label><input id="auFirst" class="au-input"></div>'
     + '<div class="au-field"><label class="au-label">Nachname</label><input id="auLast" class="au-input"></div>'
@@ -6644,7 +6644,7 @@ function ckpFaqData(){
     ]},
     {group:'Konto &amp; Zugang',items:[
       {q:'Wie bekomme ich ein Konto?',a:'Konten werden von deiner Firma angelegt — durch euren Admin oder Superadmin. Eine offene Selbstregistrierung gibt es nicht.'},
-      {q:'Ich habe mein Passwort vergessen — was jetzt?',a:'Auf der Anmeldeseite auf «Passwort vergessen?» klicken, deine E-Mail eintragen und den Link in der Mail öffnen. Dort setzt du ein neues Passwort. Der Link gilt zwei Stunden.'},
+      {q:'Ich habe mein Passwort vergessen — was jetzt?',a:'Wende dich an deinen Admin oder Superadmin: Er oder sie setzt dir über die Benutzerverwaltung ein neues Passwort.'},
       {q:'Wo wird mein Lernfortschritt gespeichert?',a:'Gelesene Lektionen und Nullserien-Ergebnisse werden lokal in deinem Browser gespeichert. Wechselst du Gerät oder Browser, beginnt der Fortschritt dort neu. Kontodaten wie Name und Firma liegen zusätzlich auf dem Server.'},
       {q:'Wer sieht meinen Fortschritt?',a:'Dein Admin sieht die verfügbaren Werte deines eigenen Teams, nie von anderen Firmen oder Teams. Der Superadmin sieht alle Firmen und Teams.'}
     ]}

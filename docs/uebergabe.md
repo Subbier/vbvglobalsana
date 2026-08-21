@@ -120,7 +120,7 @@ Storage-Schlüssel nur im Portal unter `vbvgsfiles21` → Zugriffsschlüssel, ni
 ## 7. Checkliste Übergabe-Termin
 
 - [ ] Kunde öffnet https://vbv.gs-academy.ch/login.html und meldet sich an
-- [ ] SMTP für Einladungen, Willkommen und Passwort-Reset gesetzt (`SMTP_HOST` / User / Passwort)
+- [ ] Superadmin der Global Sana gesetzt, Implementierer-Passwort geändert
 - [ ] Azure-Zugriff der Kunden-IT getestet (RG `vbv-academy` sichtbar)
 - [ ] GitHub-Zugriff geklärt
 - [ ] Diese Datei ausgehändigt (PDF oder Repo)
