@@ -63,6 +63,11 @@ h1,h2,h3{margin:0;letter-spacing:-.03em}
 .brand.has-logo .brand-logo{display:block}
 .brand.has-logo .brand-text{display:none}
 .nav .sp{margin-left:auto}
+#navReg,.nav-pill[data-tab="register"],
+#tabRegister,.tabs,
+#panelLogin .alt,
+#footBrand,#trustInvite,
+#loginPoints li:nth-child(3){display:none!important}
 .nav-pill{
   border:0;background:rgba(23,112,183,.08);color:var(--primary);font:inherit;font-weight:750;font-size:13px;
   padding:10px 14px;border-radius:999px;cursor:pointer;text-decoration:none;
@@ -394,7 +399,9 @@ function setTxt(id, text){
   el.hidden = false;
   el.textContent = t;
 }
-  applyLoginCopy(b);
+function applyLoginCopy(b){
+  if(!b) return;
+  setTxt('loginEyebrow', b.login_eyebrow || b.name || '');
   var title = document.getElementById('loginTitle');
   if(title && (b.login_title || b.login_emphasis)){
     var main = String(b.login_title || '').trim();
