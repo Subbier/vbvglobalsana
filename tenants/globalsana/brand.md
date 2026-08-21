@@ -9,7 +9,7 @@ muted: "#777777"
 bg: "#F5F8FC"
 email: info@globalsana.ch
 phone: "+41 44 501 50 10"
-domain: vbvglobalsana.agenticit.ch
+domain: vbv.gs-academy.ch
 footer: Global Sana · Powered by AgenticIT
 tenant_id: globalsana
 form_hint: Interne Ausbildungsunterlagen — vertraulich

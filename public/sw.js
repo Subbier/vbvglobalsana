@@ -1,4 +1,4 @@
-// vbv.agenticit.ch Service Worker — Offline-Shell + Push-bereit
+// vbv.gs-academy.ch Service Worker — Offline-Shell + Push-bereit
 const CACHE = "vbvglobalsana-v44-login-bullets";
 // login.html NICHT precachen — ist host-/tenant-spezifisch (Logo-Inject)
 const ASSETS = [
@@ -49,9 +49,9 @@ self.addEventListener("fetch", (e) => {
 });
 
 self.addEventListener("push", (e) => {
-  let data = { title: "vbv.agenticit.ch", body: "" };
+  let data = { title: "vbv.gs-academy.ch", body: "" };
   try { if (e.data) data = e.data.json(); } catch (_) { if (e.data) data.body = e.data.text(); }
-  e.waitUntil(self.registration.showNotification(data.title || "vbv.agenticit.ch", {
+  e.waitUntil(self.registration.showNotification(data.title || "vbv.gs-academy.ch", {
     body: data.body || "",
     icon: "/icon-192.png",
     badge: "/icon-192.png",

@@ -1,4 +1,4 @@
-# vbvglobalsana.agenticit.ch hinter Traefik
+# vbv.gs-academy.ch hinter Traefik (VPS-Fallback waehrend Azure-Migration)
 # Eigenständiges Projekt: https://github.com/Subbier/vbvglobalsana
 services:
   vbvapp:
@@ -21,7 +21,7 @@ services:
       - traefik.enable=true
       - traefik.http.services.vbvglobalsana.loadbalancer.server.port=3000
 
-      - traefik.http.routers.vbvglobalsana.rule=Host(`vbvglobalsana.agenticit.ch`)
+      - traefik.http.routers.vbvglobalsana.rule=Host(`vbv.gs-academy.ch`)
       - traefik.http.routers.vbvglobalsana.entrypoints=websecure
       - traefik.http.routers.vbvglobalsana.tls.certresolver=letsencrypt
       - traefik.http.routers.vbvglobalsana.service=vbvglobalsana

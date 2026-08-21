@@ -1,6 +1,6 @@
 # vbvglobalsana — Lernplattform Global Sana AG
 
-Eigenständiges Projekt für **https://vbvglobalsana.agenticit.ch**  
+Eigenständiges Projekt für **https://vbv.gs-academy.ch**
 (VBV-Prüfungsvorbereitung, White-Label Global Sana AG).
 
 Repo: https://github.com/Subbier/vbvglobalsana  
@@ -10,7 +10,7 @@ Vercel: Redirect auf die Live-App (Express/Docker auf dem VPS).
 
 | Projekt | Domain | Repo |
 |---------|--------|------|
-| **Dieses** | `vbvglobalsana.agenticit.ch` | `Subbier/vbvglobalsana` |
+| **Dieses** | `vbv.gs-academy.ch` | `Subbier/vbvglobalsana` |
 | Plattform AgenticIT | `vbv.agenticit.ch` | `Subbier/vbv-white` |
 | Marketing-Site Global Sana | `globalsana.ch` | `Subbier/globalsana` |
 
@@ -31,10 +31,10 @@ npm install
 npm start
 ```
 
-## Deploy (VPS)
+## Deploy
 
-```powershell
-.\deploy-atomar.ps1
-```
+Der produktive Zielbetrieb ist Azure Container Apps. Das Image nutzt `/mnt/vbv`
+als persistenten Speicher (`PERSIST_ROOT=/mnt/vbv`) und erwartet dort die
+Unterordner `data`, `brand`, `tenants`, `content` und `audio`.
 
-Live läuft hinter Traefik auf dem Host `vbvglobalsana.agenticit.ch`.
+Der bisherige VPS bleibt bis zum geprüften DNS-Cutover als Rückfallziel bestehen.

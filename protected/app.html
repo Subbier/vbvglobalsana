@@ -5056,8 +5056,8 @@ const AI={open:false,busy:false,embedded:false,onboarding:false,onboardStep:0,on
     var b=p.querySelector('.ai-size');if(b)b.textContent=p.classList.contains('ai-tall')?'⤡':'⤢';
   },
   shareUrl(){
-    if(typeof mIdx==='number'&&mIdx>=0&&!this.embedded) return 'https://vbv.agenticit.ch/app#module/'+mIdx;
-    return 'https://vbv.agenticit.ch/app#chats';
+    if(typeof mIdx==='number'&&mIdx>=0&&!this.embedded) return 'https://vbv.gs-academy.ch/app#module/'+mIdx;
+    return 'https://vbv.gs-academy.ch/app#chats';
   },
   sharePanel(){
     var box=document.getElementById('aiShareBox');if(!box)return;
@@ -7635,7 +7635,7 @@ function buildLessonTools(){var box=document.getElementById("lTools"),art=docume
  box.innerHTML=coachSec+noteSec+shareSec;}
 function coachExplain(t){if(!coachOn("master"))return;AI.openLesson();setTimeout(function(){AI.sendText("Kannst du mir «"+t+"» aus dieser Lektion besser und einfacher erklären?");},350);}
 function coachFree(){var el=document.getElementById("lCoachQ");var q=(el&&el.value||"").trim();if(!q)return;el.value="";if(!coachOn("master"))return;AI.openLesson();setTimeout(function(){AI.sendText(q);},350);}
-function lShareUrl(){return "https://vbv.agenticit.ch/app#module/"+mIdx;}
+function lShareUrl(){return "https://vbv.gs-academy.ch/app#module/"+mIdx;}
 function lSharePanel(){var box=document.getElementById("lShareBox");if(!box)return;
  if(box.style.display!=="none"){box.style.display="none";return;}
  var url=lShareUrl();

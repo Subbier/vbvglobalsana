@@ -1,4 +1,4 @@
-// vbvglobalsana.agenticit.ch — Lernplattform Global Sana: Login + Stripe-Abo + Zugangsschranke
+// vbv.gs-academy.ch — Lernplattform Global Sana: Login + Stripe-Abo + Zugangsschranke
 // Ein Container, kein Postgres/Redis. Nutzerdaten in data/users.json (Volume).
 // Keys/Secrets NUR aus .env. Keine Klartext-Passwörter gespeichert (bcrypt-Hash).
 require("dotenv").config();
@@ -16,7 +16,7 @@ const tenantsLib = require("./lib/tenants");
 
 const stripe = Stripe(process.env.STRIPE_SECRET_KEY || "");
 const app = express();
-const DOMAIN = process.env.PUBLIC_URL || "https://vbvglobalsana.agenticit.ch";
+const DOMAIN = process.env.PUBLIC_URL || "https://vbv.gs-academy.ch";
 const JWT_SECRET = process.env.JWT_SECRET || "bitte-in-env-setzen";
 
 try {
@@ -423,14 +423,14 @@ function inviteLink(tok) { return DOMAIN + "/register.html?invite=" + tok; }
 async function sendInvite(to, name, role, link) {
   if (!mailer) return false;
   const isAdmin = role === "admin";
-  const subj = isAdmin ? "Ihre Admin-Einladung zu vbv.agenticit.ch" : "Ihre Einladung zu vbv.agenticit.ch";
+  const subj = isAdmin ? "Ihre Admin-Einladung zu vbv.gs-academy.ch" : "Ihre Einladung zu vbv.gs-academy.ch";
   const html = '<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#12162e;line-height:1.6">'
     + '<p>Hallo ' + (name || "") + ',</p>'
-    + '<p>Sie wurden zu <b>vbv.agenticit.ch</b> – der Vorbereitung auf die Schweizer VBV-Prüfung – eingeladen' + (isAdmin ? " (Rolle: Administrator)" : "") + '.</p>'
+    + '<p>Sie wurden zu <b>vbv.gs-academy.ch</b> – der Vorbereitung auf die Schweizer VBV-Prüfung – eingeladen' + (isAdmin ? " (Rolle: Administrator)" : "") + '.</p>'
     + '<p>Bitte schliessen Sie Ihre Registrierung über folgenden Link ab:</p>'
     + '<p><a href="' + link + '" style="background:#0ea5e9;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;display:inline-block;font-weight:700">Registrierung abschliessen</a></p>'
     + '<p style="font-size:13px;color:#64748b">Falls der Button nicht funktioniert, kopieren Sie diesen Link: ' + link + '</p>'
-    + '<p style="font-size:12px;color:#94a3b8;margin-top:22px">Diese Einladung wurde von AgenticIT · vbv.agenticit.ch versendet. Wenn Sie sie nicht erwartet haben, ignorieren Sie diese E-Mail.</p></div>';
+    + '<p style="font-size:12px;color:#94a3b8;margin-top:22px">Diese Einladung wurde von AgenticIT · vbv.gs-academy.ch versendet. Wenn Sie sie nicht erwartet haben, ignorieren Sie diese E-Mail.</p></div>';
   try { await mailer.sendMail({ from: MAIL_FROM, to, subject: subj, html }); return true; }
   catch (e) { console.error("sendMail:", e.message); return false; }
 }
@@ -470,7 +470,7 @@ app.use(express.json({ limit: "6mb" }));
 app.use(express.urlencoded({ extended: true, limit: "6mb" }));
 
 // CORS: Login-Maske auf vbv.app (Vercel) darf sich hier anmelden (mit Cookie)
-const CORS_ORIGINS = (process.env.CORS_ORIGINS || "https://vbvglobalsana.agenticit.ch,https://globalsana.ch,https://www.globalsana.ch,https://agenticit.ch").split(",");
+const CORS_ORIGINS = (process.env.CORS_ORIGINS || "https://vbv.gs-academy.ch,https://globalsana.ch,https://www.globalsana.ch,https://agenticit.ch").split(",");
 app.use((req, res, next) => {
   const o = req.headers.origin;
   if (o && CORS_ORIGINS.includes(o)) {
@@ -754,7 +754,7 @@ app.post("/api/portal", async (req, res) => {
 
 // ── KI-Hilfe (Infomaniak AI, OpenAI-kompatibel) ───────────────────────────
 const AI_LIMIT = parseInt(process.env.AI_DAILY_LIMIT || "40", 10);
-const AI_SYS = "Du bist der KI-Lernassistent von vbv.agenticit.ch (Schweizer VBV-Prüfung). Antworte auf Deutsch, klar und knapp: maximal 5–8 kurze Sätze oder eine kurze Bullet-Liste. Keine langen Einleitungen, keine Wiederholung der Frage. Beziehe dich nur auf Versicherungs-/Vorsorgethemen der VBV-Prüfung. Keine verbindliche Rechts- oder Finanzberatung.";
+const AI_SYS = "Du bist der KI-Lernassistent von vbv.gs-academy.ch (Schweizer VBV-Prüfung). Antworte auf Deutsch, klar und knapp: maximal 5–8 kurze Sätze oder eine kurze Bullet-Liste. Keine langen Einleitungen, keine Wiederholung der Frage. Beziehe dich nur auf Versicherungs-/Vorsorgethemen der VBV-Prüfung. Keine verbindliche Rechts- oder Finanzberatung.";
 app.post("/api/ask", async (req, res) => {
   const email = authFromReq(req);
   if (!email) return res.status(401).json({ error: "Bitte zuerst einloggen." });
@@ -2013,4 +2013,4 @@ app.get("/", (_req, res) => res.redirect("/login.html"));
 try { formsLib.ensureSeed(); } catch (e) { console.warn("forms seed", e.message); }
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log("vbvglobalsana.agenticit.ch läuft auf :" + PORT));
+app.listen(PORT, () => console.log("vbv.gs-academy.ch läuft auf :" + PORT));

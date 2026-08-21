@@ -4,7 +4,10 @@
   "private": true,
   "description": "VBV Global Sana — Lernplattform für die VBV-Prüfungsvorbereitung (White-Label Global Sana AG)",
   "type": "commonjs",
-  "scripts": { "start": "node server.js" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cookie": "^0.6.0",
