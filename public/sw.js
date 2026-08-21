@@ -1,5 +1,5 @@
 // vbv.gs-academy.ch Service Worker — Offline-Shell + Push-bereit
-const CACHE = "vbvglobalsana-v44-login-bullets";
+const CACHE = "vbvglobalsana-v45-gs-exam-nav";
 // login.html NICHT precachen — ist host-/tenant-spezifisch (Logo-Inject)
 const ASSETS = [
   "/manifest.webmanifest",
