@@ -430,9 +430,49 @@ async function sendInvite(to, name, role, link) {
     + '<p>Bitte schliessen Sie Ihre Registrierung über folgenden Link ab:</p>'
     + '<p><a href="' + link + '" style="background:#0ea5e9;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;display:inline-block;font-weight:700">Registrierung abschliessen</a></p>'
     + '<p style="font-size:13px;color:#64748b">Falls der Button nicht funktioniert, kopieren Sie diesen Link: ' + link + '</p>'
-    + '<p style="font-size:12px;color:#94a3b8;margin-top:22px">Diese Einladung wurde von AgenticIT · vbv.gs-academy.ch versendet. Wenn Sie sie nicht erwartet haben, ignorieren Sie diese E-Mail.</p></div>';
+    + '<p style="font-size:12px;color:#94a3b8;margin-top:22px">Diese Einladung wurde von der Global Sana Lernplattform (vbv.gs-academy.ch) versendet. Wenn Sie sie nicht erwartet haben, ignorieren Sie diese E-Mail.</p></div>';
   try { await mailer.sendMail({ from: MAIL_FROM, to, subject: subj, html }); return true; }
   catch (e) { console.error("sendMail:", e.message); return false; }
+}
+function mailWrap(inner) {
+  return '<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#12162e;line-height:1.6">'
+    + inner
+    + '<p style="font-size:12px;color:#94a3b8;margin-top:22px">Global Sana Lernplattform · vbv.gs-academy.ch</p></div>';
+}
+async function sendHtmlMail(to, subject, innerHtml) {
+  if (!mailer) return false;
+  try {
+    await mailer.sendMail({ from: MAIL_FROM, to, subject, html: mailWrap(innerHtml) });
+    return true;
+  } catch (e) {
+    console.error("sendMail:", e.message);
+    return false;
+  }
+}
+function escMail(s) {
+  return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+async function sendWelcomeMail(email, firstName) {
+  const hello = firstName ? ("Hallo " + escMail(firstName) + ",") : "Hallo,";
+  return sendHtmlMail(
+    email,
+    "Dein Konto bei vbv.gs-academy.ch",
+    "<p>" + hello + "</p>"
+      + "<p>Dein Konto auf der Lernplattform der <b>Global Sana AG</b> ist eingerichtet.</p>"
+      + "<p>Anmelden: <a href=\"" + DOMAIN + "/login.html\">" + DOMAIN + "/login.html</a></p>"
+      + "<p>Passwort vergessen? Auf der Anmeldeseite kannst du es per E-Mail zurücksetzen.</p>"
+  );
+}
+const RESET_DB = path.join(__dirname, "data", "password-resets.json");
+const RESET_TTL_MS = 2 * 60 * 60 * 1000;
+const resetHits = {};
+function loadResets() { try { return JSON.parse(fs.readFileSync(RESET_DB, "utf8")); } catch { return {}; } }
+function saveResets(d) { fs.mkdirSync(path.dirname(RESET_DB), { recursive: true }); fs.writeFileSync(RESET_DB, JSON.stringify(d, null, 2)); }
+function resetKey(token) { return crypto.createHash("sha256").update(String(token || ""), "utf8").digest("hex"); }
+function purgeResets(d) {
+  const now = Date.now();
+  Object.keys(d).forEach((k) => { if (!d[k] || !d[k].exp || d[k].exp < now) delete d[k]; });
+  return d;
 }
 function requireRole(req, res, roles) {
   const email = authFromReq(req);
@@ -528,8 +568,72 @@ app.post("/api/register", async (req, res) => {
   }
   setUser(email, u);
   if (inv) { const d = loadInv(); delete d[req.body.invite]; saveInv(d); }
+  sendWelcomeMail(email, u.firstName).catch(() => {});
   res.setHeader("Set-Cookie", cookie.serialize("vbv_token", sign(email), cookieOpts(req, { maxAge: 60 * 60 * 24 * 30 })));
   res.json({ ok: true, invited: !!inv });
+});
+
+// ── Passwort vergessen / neu setzen ───────────────────────────────────────
+app.post("/api/forgot-password", async (req, res) => {
+  if (!mailer) {
+    return res.status(503).json({ error: "E-Mail-Versand ist nicht eingerichtet. Bitte wende dich an deine Betreuung." });
+  }
+  const ip = (req.headers["x-forwarded-for"] || req.socket.remoteAddress || "?").toString().split(",")[0].trim();
+  const now = Date.now();
+  resetHits[ip] = (resetHits[ip] || []).filter((t) => now - t < 3600000);
+  if (resetHits[ip].length >= 8) {
+    return res.status(429).json({ error: "Zu viele Anfragen. Bitte später erneut versuchen." });
+  }
+  resetHits[ip].push(now);
+  const email = (req.body.email || req.body.login || "").toString().trim().toLowerCase().replace(/\s+/g, "");
+  const generic = { ok: true, message: "Wenn ein Konto zu dieser Adresse existiert, haben wir eine E-Mail geschickt. Prüfe auch den Spam-Ordner." };
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return res.json(generic);
+  const u = getUser(email);
+  if (!u) return res.json(generic);
+  const token = crypto.randomBytes(24).toString("hex");
+  const d = purgeResets(loadResets());
+  Object.keys(d).forEach((k) => { if (d[k] && d[k].email === email) delete d[k]; });
+  d[resetKey(token)] = { email, exp: Date.now() + RESET_TTL_MS };
+  saveResets(d);
+  const link = publicUrlFor(req) + "/login.html?reset=" + encodeURIComponent(token);
+  const hello = u.firstName ? ("Hallo " + escMail(u.firstName) + ",") : "Hallo,";
+  await sendHtmlMail(
+    email,
+    "Passwort zurücksetzen — vbv.gs-academy.ch",
+    "<p>" + hello + "</p>"
+      + "<p>Du hast ein neues Passwort für die Lernplattform der Global Sana AG angefordert.</p>"
+      + "<p><a href=\"" + link + "\" style=\"background:#1770B7;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;display:inline-block;font-weight:700\">Neues Passwort setzen</a></p>"
+      + "<p style=\"font-size:13px;color:#64748b\">Der Link gilt zwei Stunden. Falls der Button nicht funktioniert:<br>" + escMail(link) + "</p>"
+      + "<p>Wenn du das nicht warst, ignoriere diese E-Mail — dein Passwort bleibt unverändert.</p>"
+  );
+  res.json(generic);
+});
+
+app.get("/api/reset-password", (req, res) => {
+  const token = (req.query.token || "").toString();
+  if (!token) return res.status(400).json({ ok: false });
+  const d = purgeResets(loadResets());
+  saveResets(d);
+  const row = d[resetKey(token)];
+  if (!row) return res.status(400).json({ ok: false, error: "Link ungültig oder abgelaufen." });
+  res.json({ ok: true });
+});
+
+app.post("/api/reset-password", async (req, res) => {
+  const token = (req.body.token || "").toString();
+  const password = (req.body.password || "").toString();
+  if (password.length < 8) return res.status(400).json({ error: "Passwort mind. 8 Zeichen." });
+  const d = purgeResets(loadResets());
+  const key = resetKey(token);
+  const row = d[key];
+  if (!row || !row.email) return res.status(400).json({ error: "Link ungültig oder abgelaufen. Bitte neu anfordern." });
+  const u = getUser(row.email);
+  if (!u) return res.status(400).json({ error: "Link ungültig oder abgelaufen. Bitte neu anfordern." });
+  u.passwordHash = await bcrypt.hash(password, 10);
+  setUser(row.email, u);
+  delete d[key];
+  saveResets(d);
+  res.json({ ok: true });
 });
 
 // ── Login ─────────────────────────────────────────────────────────────────
@@ -1356,6 +1460,7 @@ app.post("/api/admin/create-user", async (req, res) => {
     if (!u.company) { const chef = getUser(teamId); if (chef && chef.company) u.company = chef.company; }
   }
   setUser(login, u);
+  if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(login)) sendWelcomeMail(login, firstName).catch(() => {});
   res.json({ ok: true, login });
 });
 
@@ -1611,7 +1716,7 @@ app.post("/api/admin/delete-superadmin", (req, res) => {
 
 // ── Termin-Anfragen (öffentliches Buchungs-Widget auf vbv.app) ────────────
 const BOOKINGS = path.join(__dirname, "data", "bookings.json");
-const BOOK_TO = process.env.BOOKING_EMAIL || "info@agenticit.ch";
+const BOOK_TO = process.env.BOOKING_EMAIL || "info@globalsana.ch";
 const bookHits = {};
 app.post("/api/book", async (req, res) => {
   try {
@@ -1627,7 +1732,7 @@ app.post("/api/book", async (req, res) => {
     all.push(b); fs.mkdirSync(path.dirname(BOOKINGS), { recursive: true }); fs.writeFileSync(BOOKINGS, JSON.stringify(all, null, 2));
     let mailed = false;
     if (mailer) {
-      const html = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6"><h2 style="margin:0 0 10px">Neue Termin-Anfrage (vbv.agenticit.ch · Firmen)</h2>'
+      const html = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6"><h2 style="margin:0 0 10px">Neue Termin-Anfrage (vbv.gs-academy.ch · Global Sana)</h2>'
         + '<p><b>Termin:</b> ' + b.slot + ' (60 Min · Online)<br><b>Name:</b> ' + b.name + '<br><b>Firma:</b> ' + (b.company || "–") + '<br><b>E-Mail:</b> ' + b.email + '<br><b>Telefon:</b> ' + (b.phone || "–") + '</p>'
         + (b.note ? '<p><b>Nachricht:</b><br>' + b.note.replace(/</g, "&lt;") + '</p>' : "")
         + '<p style="color:#64748b;font-size:13px">Bitte Termin bestätigen und Online-Link an den Interessenten senden.</p></div>';

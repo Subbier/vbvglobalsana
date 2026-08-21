@@ -123,7 +123,7 @@ Umstellung: Super-Admin → Tenant `globalsana` → Domain ändern. Brand-Pack b
 
 ### Footer-Zeile
 
-`Global Sana · Powered by AgenticIT`
+`© Global Sana AG` — technisch umgesetzt von AgenticIT, inhaltlich verantwortlich Sabir Rastoder.
 
 ---
 

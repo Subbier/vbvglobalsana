@@ -165,6 +165,7 @@ button.go:hover{filter:brightness(1.04)}
 button.go:active{transform:scale(.985)}
 button.go:disabled{opacity:.6;cursor:default;transform:none}
 .err{color:var(--bad);font-size:13px;margin-top:10px;min-height:18px;font-weight:600}
+.okmsg{color:#2d6a1e;font-size:13px;margin-top:10px;min-height:18px;font-weight:600}
 .legal{display:block;margin-top:12px;font-size:11.5px;line-height:1.45;color:var(--muted);font-weight:500}
 .legal a{font-weight:700}
 .alt{text-align:center;margin-top:14px;font-size:13px;color:var(--muted);font-weight:500}
@@ -281,7 +282,32 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
           <input id="pw" type="password" autocomplete="current-password" placeholder="Passwort" enterkeyhint="go">
           <button class="go" id="go" type="button">Anmelden</button>
           <div class="err" id="err" role="alert"></div>
+          <div class="alt"><button type="button" data-tab="forgot">Passwort vergessen?</button></div>
           <div class="alt">Noch kein Konto? <button type="button" data-tab="register">Jetzt registrieren</button></div>
+        </div>
+
+        <div class="panel" id="panelForgot" role="tabpanel" hidden>
+          <h2>Passwort vergessen</h2>
+          <p class="csub">Gib die E-Mail deines Kontos ein. Wenn sie bei uns hinterlegt ist, erhältst du einen Link zum Zurücksetzen.</p>
+          <label for="forgotEmail">E-Mail</label>
+          <input id="forgotEmail" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="name@firma.ch" enterkeyhint="go">
+          <button class="go" id="forgotGo" type="button">Link senden</button>
+          <div class="err" id="forgotErr" role="alert"></div>
+          <div class="okmsg" id="forgotOk"></div>
+          <div class="alt"><button type="button" data-tab="login">Zurück zur Anmeldung</button></div>
+        </div>
+
+        <div class="panel" id="panelReset" role="tabpanel" hidden>
+          <h2>Neues Passwort</h2>
+          <p class="csub">Wähle ein neues Passwort (mindestens 8 Zeichen).</p>
+          <label for="resetPw">Neues Passwort</label>
+          <input id="resetPw" type="password" autocomplete="new-password" placeholder="mindestens 8 Zeichen">
+          <label for="resetPw2">Passwort wiederholen</label>
+          <input id="resetPw2" type="password" autocomplete="new-password" placeholder="nochmals eingeben">
+          <button class="go" id="resetGo" type="button">Passwort speichern</button>
+          <div class="err" id="resetErr" role="alert"></div>
+          <div class="okmsg" id="resetOk"></div>
+          <div class="alt"><button type="button" data-tab="login">Zur Anmeldung</button></div>
         </div>
 
         <div class="panel" id="panelRegister" role="tabpanel" aria-labelledby="tabRegister" hidden>
@@ -330,7 +356,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
 <footer>
   <div class="fin">
     <span class="brandf" id="footBrand">Global Sana</span>
-    <span id="footLine">Powered by <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a> · © <span id="yr"></span></span>
+    <span id="footLine">© <span id="yr"></span> Global Sana AG · Umsetzung <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a></span>
     <a href="/agb.html">AGB</a>
     <a href="/datenschutz.html">Datenschutz</a>
     <a href="/kontakt.html">Kontakt</a>
@@ -466,21 +492,26 @@ function paintBrand(b){
 }
 
 function showTab(name){
-  var login = name !== 'register';
-  document.getElementById('tabLogin').setAttribute('aria-selected', login ? 'true' : 'false');
-  document.getElementById('tabRegister').setAttribute('aria-selected', login ? 'false' : 'true');
-  var pLogin = document.getElementById('panelLogin');
-  var pReg = document.getElementById('panelRegister');
-  pLogin.classList.toggle('active', login);
-  pReg.classList.toggle('active', !login);
-  pLogin.hidden = !login;
-  pReg.hidden = login;
-  if(!login){
-    var focus = document.getElementById(INVITE_ONLY && !INVITE_TOKEN ? 'inviteCode' : 'firstName');
-    if(focus) setTimeout(function(){ focus.focus(); }, 40);
-  } else {
-    setTimeout(function(){ document.getElementById('user').focus(); }, 40);
-  }
+  var panels = {
+    login: document.getElementById('panelLogin'),
+    register: document.getElementById('panelRegister'),
+    forgot: document.getElementById('panelForgot'),
+    reset: document.getElementById('panelReset')
+  };
+  var which = panels[name] ? name : 'login';
+  document.getElementById('tabLogin').setAttribute('aria-selected', which === 'login' ? 'true' : 'false');
+  document.getElementById('tabRegister').setAttribute('aria-selected', which === 'register' ? 'true' : 'false');
+  Object.keys(panels).forEach(function(k){
+    if(!panels[k]) return;
+    var on = k === which;
+    panels[k].classList.toggle('active', on);
+    panels[k].hidden = !on;
+  });
+  var focusId = which === 'register'
+    ? (INVITE_ONLY && !INVITE_TOKEN ? 'inviteCode' : 'firstName')
+    : (which === 'forgot' ? 'forgotEmail' : (which === 'reset' ? 'resetPw' : 'user'));
+  var focus = document.getElementById(focusId);
+  if(focus) setTimeout(function(){ focus.focus(); }, 40);
 }
 document.querySelectorAll('[data-tab]').forEach(function(el){
   el.addEventListener('click', function(){ showTab(el.getAttribute('data-tab')); });
@@ -521,6 +552,63 @@ async function doLogin(){
 document.getElementById('go').addEventListener('click', doLogin);
 document.getElementById('user').addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); document.getElementById('pw').focus(); }});
 document.getElementById('pw').addEventListener('keydown', function(e){ if(e.key==='Enter') doLogin(); });
+
+async function doForgot(){
+  var b = document.getElementById('forgotGo');
+  var err = document.getElementById('forgotErr');
+  var ok = document.getElementById('forgotOk');
+  var email = (document.getElementById('forgotEmail').value || '').trim();
+  err.textContent = ''; ok.textContent = '';
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ err.textContent = 'Bitte eine gültige E-Mail angeben.'; return; }
+  b.disabled = true; b.textContent = 'Wird gesendet…';
+  try{
+    var r = await fetch('/api/forgot-password', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email })
+    });
+    var d = {};
+    try{ d = await r.json(); }catch(e){}
+    if(r.status === 429 || r.status === 503){ err.textContent = d.error || 'Bitte später erneut versuchen.'; }
+    else { ok.textContent = d.message || 'Wenn ein Konto existiert, haben wir eine E-Mail geschickt.'; }
+  }catch(e){ err.textContent = 'Netzwerkfehler. Bitte versuche es erneut.'; }
+  b.disabled = false; b.textContent = 'Link senden';
+}
+document.getElementById('forgotGo').addEventListener('click', doForgot);
+document.getElementById('forgotEmail').addEventListener('keydown', function(e){ if(e.key==='Enter') doForgot(); });
+
+var RESET_TOKEN = '';
+async function doReset(){
+  var b = document.getElementById('resetGo');
+  var err = document.getElementById('resetErr');
+  var ok = document.getElementById('resetOk');
+  var p1 = document.getElementById('resetPw').value || '';
+  var p2 = document.getElementById('resetPw2').value || '';
+  err.textContent = ''; ok.textContent = '';
+  if(p1.length < 8){ err.textContent = 'Passwort mindestens 8 Zeichen.'; return; }
+  if(p1 !== p2){ err.textContent = 'Die Passwörter stimmen nicht überein.'; return; }
+  if(!RESET_TOKEN){ err.textContent = 'Link ungültig. Bitte Passwort-Reset neu anfordern.'; return; }
+  b.disabled = true; b.textContent = 'Wird gespeichert…';
+  try{
+    var r = await fetch('/api/reset-password', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: RESET_TOKEN, password: p1 })
+    });
+    var d = {};
+    try{ d = await r.json(); }catch(e){}
+    if(r.ok){
+      ok.textContent = 'Passwort gespeichert. Du kannst dich jetzt anmelden.';
+      RESET_TOKEN = '';
+      setTimeout(function(){ showTab('login'); }, 1200);
+    } else {
+      err.textContent = d.error || 'Link ungültig oder abgelaufen.';
+    }
+  }catch(e){ err.textContent = 'Netzwerkfehler. Bitte versuche es erneut.'; }
+  b.disabled = false; b.textContent = 'Passwort speichern';
+}
+document.getElementById('resetGo').addEventListener('click', doReset);
+document.getElementById('resetPw2').addEventListener('keydown', function(e){ if(e.key==='Enter') doReset(); });
 
 function val(id){ return (document.getElementById(id).value || '').trim(); }
 
@@ -571,6 +659,22 @@ document.getElementById('regPw').addEventListener('keydown', function(e){ if(e.k
   }catch(e){}
 
   var params = new URLSearchParams(location.search);
+  var resetTok = params.get('reset') || '';
+  if(resetTok){
+    RESET_TOKEN = resetTok;
+    try{
+      var rr = await fetch('/api/reset-password?token=' + encodeURIComponent(resetTok));
+      if(!rr.ok){
+        showTab('forgot');
+        document.getElementById('forgotErr').textContent = 'Dieser Link ist ungültig oder abgelaufen. Bitte neu anfordern.';
+        document.body.setAttribute('data-ready', '1');
+        return;
+      }
+    }catch(e){}
+    showTab('reset');
+    document.body.setAttribute('data-ready', '1');
+    return;
+  }
   var token = params.get('token') || params.get('invite') || '';
   if(token){
     INVITE_TOKEN = token;

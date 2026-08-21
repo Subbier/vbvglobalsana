@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="vbv-build" content="build-20260807-0809">
-<title>vbv.agenticit.ch — Vorbereitung auf die VBV-Prüfung</title>
-<meta name="description" content="vbv.agenticit.ch: Strukturierte Vorbereitung auf die VBV-Prüfung mit Lernmodulen, Fallstudien und Prüfungsfragen. Ein Angebot von AgenticIT.">
-<meta property="og:title" content="vbv.agenticit.ch — Vorbereitung auf die VBV-Prüfung">
-<meta property="og:description" content="Lernmodule, Fallstudien und Nullserien für die VBV-Prüfung. Von AgenticIT.">
+<title>Global Sana — Vorbereitung auf die VBV-Prüfung</title>
+<meta name="description" content="Lernplattform der Global Sana AG: strukturierte Vorbereitung auf die VBV-Prüfung mit Lernmodulen, Fallstudien und Prüfungsfragen.">
+<meta property="og:title" content="Global Sana — Vorbereitung auf die VBV-Prüfung">
+<meta property="og:description" content="Lernmodule, Fallstudien und Nullserien für die VBV-Prüfung. Ein Angebot der Global Sana AG.">
 <meta property="og:type" content="website">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#F7F8FA">
@@ -3409,7 +3409,7 @@ footer.foot{
 
 </style></head><body>
 <header class="top"><div class="nav">
-  <a class="brand" id="topBrand" onclick="go('cockpit');closeNav()" title="Zum Cockpit"><span class="logo" id="topBrandLogo" aria-hidden="true">vbv</span><div><b id="topBrandName">vbv.agenticit.ch</b><small id="topBrandClaim">Prüfungsvorbereitung</small></div></a>
+  <a class="brand" id="topBrand" onclick="go('cockpit');closeNav()" title="Zum Cockpit"><span class="logo" id="topBrandLogo" aria-hidden="true">GS</span><div><b id="topBrandName">Global Sana</b><small id="topBrandClaim">Prüfungsvorbereitung</small></div></a>
   <a class="link" data-t="cockpit" onclick="go('cockpit')">Cockpit</a>
   <span class="hasmenu"><a class="link" data-t="themen" onclick="go('themen')">Themen</a><span class="submenu" id="fachMenu"></span></span>
   <span class="hasmenu"><a class="link" data-t="nullserie" onclick="go('nullserie')">Nullserien <span class="caret">▾</span></a><span class="submenu" id="nsMenu"></span></span>
@@ -3454,9 +3454,9 @@ footer.foot{
 <footer class="foot"><div class="in">
   <div class="foot-top">
     <div class="foot-brand">
-      <div class="foot-wm">agentic<i>it</i></div>
-      <p class="foot-claim">Von Agenten erledigt.</p>
-      <p class="foot-adr">AgenticIT · Bern · Schweiz<br><a href="mailto:info@agenticit.ch">info@agenticit.ch</a></p>
+      <div class="foot-wm" id="footWm">Global Sana</div>
+      <p class="foot-claim" id="footClaim">Versicherungen, Finanzen und Vorsorge</p>
+      <p class="foot-adr" id="footAdr">Global Sana AG · Schweiz<br><a href="mailto:info@globalsana.ch">info@globalsana.ch</a></p>
     </div>
     <div class="foot-col">
       <h4>Lernbereich</h4>
@@ -3478,12 +3478,12 @@ footer.foot{
       <h4>Rechtliches</h4>
       <a onclick="go('impressum')">Impressum</a>
       <a onclick="go('datenschutz')">Datenschutz</a>
-      <a href="https://agenticit.ch" target="_blank" rel="noopener">agenticit.ch</a>
+      <a id="footSiteLink" href="https://globalsana.ch" target="_blank" rel="noopener">globalsana.ch</a>
     </div>
   </div>
   <div class="foot-bar">
-    <span id="footBrandLine">Made by <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a> in Switzerland &middot; &copy; <span id="yr"></span> AgenticIT</span>
-    <span class="sp">AgenticIT Mitglied von swissICT, SWICO, swiss MARKETING</span>
+    <span id="footBrandLine">&copy; <span id="yr"></span> Global Sana AG</span>
+    <span class="sp" id="footBarNote">Technisch umgesetzt von AgenticIT · Inhaltlich verantwortlich: Sabir Rastoder</span>
   </div>
 </div></footer>
 <script>
@@ -4816,7 +4816,7 @@ const AI={open:false,busy:false,embedded:false,onboarding:false,onboardStep:0,on
     const panel=document.createElement('div');panel.id='aiPanel';panel.className='ai-panel';
     if(!isPro()){
       panel.innerHTML='<div class="ai-head"><button class="ai-size" type="button" title="Vergrössern / verkleinern" onclick="AI.toggleSize()">⤢</button><b>KI-Coach</b><button class="ai-x" type="button" onclick="AI.closePanel()">✕</button>'+
-        '<div class="ai-note">Ich bin der KI-Assistent von vbv.agenticit.ch.</div></div>'+
+        '<div class="ai-note">Ich bin der KI-Assistent der Global Sana Lernplattform.</div></div>'+
         '<div class="ai-msgs"><div class="ai-m bot">Der persönliche KI-Coach ist im <b>Pro</b>-Paket enthalten – er beantwortet Fragen direkt in jeder Lektion, macht dir Vorschläge und merkt sich alle Gespräche.</div>'+
         '<div style="text-align:center;margin-top:8px"><a class="btn2" style="display:inline-block;text-decoration:none" href="/preise.html">Auf Pro upgraden →</a></div></div>';
       document.body.appendChild(fab);document.body.appendChild(panel);return;
@@ -4824,7 +4824,7 @@ const AI={open:false,busy:false,embedded:false,onboarding:false,onboardStep:0,on
     panel.innerHTML='<div class="ai-head"><button class="ai-size" type="button" title="Chat vergrössern / verkleinern" onclick="AI.toggleSize()">⤢</button><b>KI-Coach</b>'+
       '<span class="ai-tools"><button class="ai-tb" type="button" title="QR / Link teilen" onclick="AI.sharePanel()">QR</button><button class="ai-tb" type="button" title="Meine Gespräche" onclick="go(\'coachchats\')">🗂</button><button class="ai-tb" type="button" title="Neuer Chat" onclick="AI.resetPage()">↻</button></span>'+
       '<button class="ai-x" type="button" onclick="AI.closePanel()">✕</button>'+
-      '<div class="ai-note">Ich bin der KI-Assistent von vbv.agenticit.ch. Antworten können Fehler enthalten – bitte kritisch prüfen.</div></div>'+
+      '<div class="ai-note">Ich bin der KI-Assistent der Global Sana Lernplattform. Antworten können Fehler enthalten – bitte kritisch prüfen.</div></div>'+
       '<div id="aiShareBox" style="display:none;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--panel)"></div>'+
       coachFreezeHint(true)+
       '<div class="ai-msgs" id="aiMsgs"></div>'+
@@ -6640,11 +6640,11 @@ function ckpFaqData(){
     ]},
     {group:'Zertifikat',items:[
       {q:'Wie verdiene ich das Zertifikat?',a:'Du brauchst alle 132 Lektionen als gelesen markiert sowie je eine bestandene Nullserie pro Prüfung — also mindestens eine bestandene Serie aus A1–A4 und eine aus B1–B4.'},
-      {q:'Ist das Zertifikat ein offizieller VBV-Ausweis?',a:'Nein. Es ist das Abschlusszertifikat von vbv.agenticit.ch für die interaktive Vorbereitung, kein offizieller Prüfungsausweis des VBV.'}
+      {q:'Ist das Zertifikat ein offizieller VBV-Ausweis?',a:'Nein. Es ist das Abschlusszertifikat der Global Sana Lernplattform für die interaktive Vorbereitung, kein offizieller Prüfungsausweis des VBV.'}
     ]},
     {group:'Konto &amp; Zugang',items:[
       {q:'Wie bekomme ich ein Konto?',a:'Konten werden von deiner Firma angelegt — durch euren Admin oder Superadmin. Eine offene Selbstregistrierung gibt es nicht.'},
-      {q:'Ich habe mein Passwort vergessen — was jetzt?',a:'Wende dich an deinen Admin oder Superadmin: Er oder sie setzt dir über die Benutzerverwaltung ein neues Passwort.'},
+      {q:'Ich habe mein Passwort vergessen — was jetzt?',a:'Auf der Anmeldeseite auf «Passwort vergessen?» klicken, deine E-Mail eintragen und den Link in der Mail öffnen. Dort setzt du ein neues Passwort. Der Link gilt zwei Stunden.'},
       {q:'Wo wird mein Lernfortschritt gespeichert?',a:'Gelesene Lektionen und Nullserien-Ergebnisse werden lokal in deinem Browser gespeichert. Wechselst du Gerät oder Browser, beginnt der Fortschritt dort neu. Kontodaten wie Name und Firma liegen zusätzlich auf dem Server.'},
       {q:'Wer sieht meinen Fortschritt?',a:'Dein Admin sieht die verfügbaren Werte deines eigenen Teams, nie von anderen Firmen oder Teams. Der Superadmin sieht alle Firmen und Teams.'}
     ]}
@@ -7341,8 +7341,6 @@ let kAvatarNew=null;
 function pv(id){const e=document.getElementById(id);return e?e.value.trim():'';}
 function escA(s){return String(s||'').replace(/"/g,'&quot;');}
 function kontoBodyHTML(){
-  const planName=PLAN==='pro'?'Pro':(PLAN==='starter'?'Starter':'Free');
-  const iv=ME.interval==='year'?'jährlich':(ME.interval==='month'?'monatlich':'');
   kAvatarNew=null;
   const ava=ME.avatar?`<img id="kAva" src="${ME.avatar}" class="k-ava">`:`<div id="kAva" class="k-ava k-ava-ph">${((ME.firstName||ME.email||'?').slice(0,1)).toUpperCase()}</div>`;
   const full=((ME.firstName||'')+' '+(ME.lastName||'')).trim()||ME.email;
@@ -7363,12 +7361,10 @@ function kontoBodyHTML(){
     </div>
     <div style="margin-top:16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="btn primary" onclick="saveProfile()">Profil speichern</button><span id="pMsg" style="color:var(--muted);font-size:13px"></span></div></div>
     </details>
-    <div class="k-sec"><h3>Mitgliedschaft &amp; Konto</h3>
-    <div class="k-actions">
-      ${PLAN!=='free'?`<button class="mark" onclick="portal()">Abo verwalten / kündigen</button>`:`<a class="btn primary" href="/preise.html">Paket wählen / upgraden</a>`}
-      <button class="mark" onclick="logout()">Abmelden</button>
-    </div>
-    <p style="color:var(--muted);font-size:13px;margin:14px 0 0">Kündigung, Zahlungsmittel und Rechnungen verwaltest du sicher über das Stripe-Kundenportal.</p>
+    <div class="k-sec">
+      <div class="k-actions">
+        <button class="mark" onclick="logout()">Abmelden</button>
+      </div>
     </div>
   </div>`;
 }
@@ -7404,12 +7400,11 @@ function zert(){
       <h1>Abschluss der Prüfungsvorbereitung</h1>
       <div class="c-body">Hiermit wird bestätigt, dass</div>
       <div class="c-name">${escA(name)}</div>
-      <div class="c-body">die interaktive Vorbereitung auf die VBV-Prüfung (Versicherungsvermittler/-in) auf vbv.agenticit.ch erfolgreich abgeschlossen hat — inklusive aller Lektionen und je einer bestandenen Nullserie pro Prüfung.</div>
+      <div class="c-body">die interaktive Vorbereitung auf die VBV-Prüfung (Versicherungsvermittler/-in) auf vbv.gs-academy.ch erfolgreich abgeschlossen hat — inklusive aller Lektionen und je einer bestandenen Nullserie pro Prüfung.</div>
       <div class="c-meta"><div><b>${read}/${needRead}</b><span>Lektionen abgeschlossen</span></div><div><b>${best}%</b><span>Beste Nullserie</span></div><div><b>${today}</b><span>Datum</span></div></div>
-      <div class="c-sign">AgenticIT · vbv.agenticit.ch</div>
-      <div class="c-note">Kurs-Abschlusszertifikat von vbv.agenticit.ch. Kein offizieller VBV-Prüfungsausweis.</div>
+      <div class="c-sign">Global Sana AG · vbv.gs-academy.ch</div>
+      <div class="c-note">Kurs-Abschlusszertifikat der Global Sana AG. Kein offizieller VBV-Prüfungsausweis.</div>
     </div></div>`;}
-function portal(){fetch('/api/portal',{method:'POST',credentials:'include'}).then(r=>r.json()).then(d=>{if(d.url)location.href=d.url;else alert(d.error||'Kein Abo gefunden.');}).catch(()=>alert('Netzwerkfehler'));}
 function logout(){try{store.set('themaopen',{});}catch(e){}fetch('/api/logout',{method:'POST',credentials:'include'}).then(()=>location.href='/login.html').catch(()=>location.href='/login.html');}
 function mcard(m,i,k){const done=(store.get('read',[])||[]).includes(i);const dl=` style="animation-delay:${(k||0)*45}ms"`;
   if(modLocked(i))return `<div class="mcard locked"${dl} onclick="location.href='/preise.html'"><div class="mrow"><div class="mchip">🔒</div><div class="n">Lektion ${lekLabel(i)} · <span class="lock">ab Starter</span></div></div><h3>${m.title}</h3></div>`;
@@ -7750,23 +7745,23 @@ function uPrint(){const d=U_LAST;if(!d){alert("Bitte zuerst eine Lösung überpr
  const ev=d.ev?mdToHtml(d.ev):"<p>(keine Bewertung)</p>";
  const sit=d.situation?'<h2>Situation</h2><div class="box">'+uEsc(d.situation)+'</div>':"";
  const auf=d.aufgabe?'<h2>Aufgabe</h2><div class="box">'+uEsc(d.aufgabe)+'</div>':"";
- const html='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="vbv-build" content="build-20260807-0809"><title>'+uEsc(d.title)+' — vbv.agenticit.ch</title>'
+ const html='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="vbv-build" content="build-20260807-0809"><title>'+uEsc(d.title)+' — Global Sana</title>'
   +'<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:30px auto;padding:0 22px;color:#101418;font-size:16px;line-height:1.6}h1{font-size:25px;margin:0 0 4px}h2{font-size:18px;margin:22px 0 6px;color:#18824c}.box{background:#e3f5ea;border:1px solid #c7e8d3;border-radius:10px;padding:12px 16px;margin:8px 0}.top{color:#4a545f;font-size:13px;margin-bottom:16px;border-bottom:1px solid #e1e4e8;padding-bottom:10px;display:flex;align-items:center;gap:8px}.lg{background:#18824c;color:#fff;font-weight:800;border-radius:7px;padding:3px 9px;font-size:14px}.pbtn{display:inline-block;margin:0 8px 16px 0;padding:11px 17px;border:1px solid #18824c;background:#18824c;color:#fff;border-radius:8px;cursor:pointer;font-size:15px}table{border-collapse:collapse}table,th,td{border:1px solid #e1e4e8}th,td{padding:6px 10px}.foot{color:#4a545f;font-size:12px;margin-top:26px;border-top:1px solid #e1e4e8;padding-top:10px}@media print{.pbtn{display:none}body{margin:0 auto}}</style></head><body>'
   +'<button class="pbtn" onclick="window.print()">🖨️ Drucken / als PDF speichern</button>'
-  +'<div class="top"><span class="lg">vbv</span><span>vbv.agenticit.ch · Prüfungsvorbereitung · Fallstudie</span></div>'
+  +'<div class="top"><span class="lg">GS</span><span>Global Sana · Prüfungsvorbereitung · Fallstudie</span></div>'
   +'<h1>'+uEsc(d.title)+'</h1>'+sit+auf
   +'<h2>Deine Lösung</h2>'+rows
   +'<h2>Bewertung des Coachs</h2>'+ev
-  +'<div class="foot">Die Coach-Bewertung stammt von einem KI-Assistenten und kann Fehler enthalten — kein offizieller Prüfungsentscheid. © AgenticIT · vbv.agenticit.ch</div>'
+  +'<div class="foot">Die Coach-Bewertung stammt von einem KI-Assistenten und kann Fehler enthalten — kein offizieller Prüfungsentscheid. © Global Sana AG · vbv.gs-academy.ch</div>'
   +'</body></html>';
- const w=window.open("","_blank");if(!w){alert("Bitte Pop-ups für vbv.agenticit.ch erlauben, um die druckbare Version zu öffnen.");return;}
+ const w=window.open("","_blank");if(!w){alert("Bitte Pop-ups für vbv.gs-academy.ch erlauben, um die druckbare Version zu öffnen.");return;}
  w.document.open();w.document.write(html);w.document.close();
  setTimeout(function(){try{w.focus();w.print();}catch(e){}},450);}
 function uShare(){const d=U_LAST;if(!d){alert("Bitte zuerst eine Lösung überprüfen.");return;}
  const rows=(d.rows||[]).map(r=>"• "+(r.b||"(kein Thema)")+": "+(r.l||"")).join("\n");
- const txt="vbv.agenticit.ch — Fallstudie: "+d.title+(d.situation?"\n\nSituation:\n"+d.situation:"")+(d.aufgabe?"\n\nAufgabe:\n"+d.aufgabe:"")+"\n\nMeine Lösung:\n"+rows+"\n\nBewertung des Coachs:\n"+(d.ev||"")+"\n\n(Erstellt mit vbv.agenticit.ch. Die Bewertung ist ein KI-Assistent und kann Fehler enthalten.)";
- if(navigator.share){navigator.share({title:"vbv.agenticit.ch — "+d.title,text:txt}).catch(function(){});return;}
- location.href="mailto:?subject="+encodeURIComponent("vbv.agenticit.ch — Fallstudie: "+d.title)+"&body="+encodeURIComponent(txt);}
+ const txt="Global Sana — Fallstudie: "+d.title+(d.situation?"\n\nSituation:\n"+d.situation:"")+(d.aufgabe?"\n\nAufgabe:\n"+d.aufgabe:"")+"\n\nMeine Lösung:\n"+rows+"\n\nBewertung des Coachs:\n"+(d.ev||"")+"\n\n(Erstellt auf vbv.gs-academy.ch. Die Bewertung ist ein KI-Assistent und kann Fehler enthalten.)";
+ if(navigator.share){navigator.share({title:"Global Sana — "+d.title,text:txt}).catch(function(){});return;}
+ location.href="mailto:?subject="+encodeURIComponent("Global Sana — Fallstudie: "+d.title)+"&body="+encodeURIComponent(txt);}
 function renderSolver(c,gen){U_CUR=c;
  view.innerHTML=`
   <div class="backbar"><button class="mark" onclick="go('faelle')">← Fallstudien</button><span class="rdcount">${gen?'🤖 KI-Fall':c.br+' · '+c.topic}</span><span></span></div>
@@ -7952,9 +7947,9 @@ function qresult(){const pct=Math.round(score/pool.length*100);const best=store.
    ${isPro()?`<button class="btn primary" onclick="qstartWrong()">🎯 Fehlerquiz</button>`:''}
    <button class="btn tonal" onclick="go('module')">Zum Lehrgang</button></div></div>`;}
 function contactCards(){return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin:16px 0">'
- +'<a href="tel:+41762020136" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);display:block"><b style="color:var(--navy)">Direkt anrufen</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">076 202 01 36</div><div style="color:var(--muted);font-size:12.5px">Sabir Rastoder</div></a>'
- +'<a href="mailto:info@agenticit.ch" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);display:block"><b style="color:var(--navy)">E-Mail</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">info@agenticit.ch</div><div style="color:var(--muted);font-size:12.5px">Antwort meist am selben Tag</div></a>'
- +'<div onclick="go(\'fehler\')" style="cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm)"><b style="color:var(--navy)">Fehler melden</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">Kurz beschreiben →</div><div style="color:var(--muted);font-size:12.5px">Hilf uns, vbv.agenticit.ch zu verbessern</div></div>'
+ +'<a href="tel:+41445015010" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);display:block"><b style="color:var(--navy)">Direkt anrufen</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">+41 44 501 50 10</div><div style="color:var(--muted);font-size:12.5px">Global Sana AG</div></a>'
+ +'<a href="mailto:info@globalsana.ch" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);display:block"><b style="color:var(--navy)">E-Mail</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">info@globalsana.ch</div><div style="color:var(--muted);font-size:12.5px">Antwort meist am selben Tag</div></a>'
+ +'<div onclick="go(\'fehler\')" style="cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm)"><b style="color:var(--navy)">Fehler melden</b><div style="color:var(--accent-hover);font-weight:800;margin-top:2px">Kurz beschreiben →</div><div style="color:var(--muted);font-size:12.5px">Hilf uns, die Lernplattform zu verbessern</div></div>'
  +'</div>';}
 async function support(){
   view.innerHTML='<article class="legal"><div class="sup-hero">'
@@ -7962,8 +7957,8 @@ async function support(){
     +'<div><h1 style="margin:0 0 6px">Support</h1>'
     +'<p style="margin:0;color:var(--muted);font-size:14px;line-height:1.55">Screen-Sharing per Zoom oder Telefon — wir helfen dir persönlich weiter.</p></div></div>'
     +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px">'
-    +'<a href="tel:+41762020136" class="btn primary" style="text-align:center;text-decoration:none">Anrufen · 076 20 20 136</a>'
-    +'<a href="mailto:info@agenticit.ch" class="btn tonal" style="text-align:center;text-decoration:none">E-Mail</a></div>'
+    +'<a href="tel:+41445015010" class="btn primary" style="text-align:center;text-decoration:none">Anrufen · +41 44 501 50 10</a>'
+    +'<a href="mailto:info@globalsana.ch" class="btn tonal" style="text-align:center;text-decoration:none">E-Mail</a></div>'
     +'<h2 style="margin:0 0 6px;font-size:17px">Termin buchen (30 Min.)</h2>'
     +'<p style="color:var(--muted);font-size:13.5px;margin:0 0 8px">Ab morgen bzw. nächstem Arbeitstag, 09:00–18:00 · 2–3 Slots pro Tag. Dringend? Einfach anrufen.</p>'
     +'<div id="supSlots" class="sup-slots"><p class="ckp-kpi-hint">Lade Termine …</p></div>'
@@ -8002,18 +7997,18 @@ async function supportBook(slotId){
   }catch(e){ if(msg) msg.textContent='Netzwerkfehler.'; }
 }
 function kontakt(){view.innerHTML=`<article class="legal"><h1>Kontakt</h1>
- <p>Fragen, Feedback oder Interesse an einer Firmenlösung? Melde dich direkt bei uns – wir sind für dich da.</p>
+ <p>Fragen, Feedback oder organisatorische Anliegen? Melde dich bei der Global Sana AG.</p>
  ${contactCards()}
- <h2>Anschrift</h2><p><b>AgenticIT GmbH</b><br>Sabir Rastoder<br>Schweiz<br>UID CHE-157.845.314</p>
- <h2>Erreichbarkeit</h2><p>Telefon: <a href="tel:+41762020136">076 202 01 36</a><br>E-Mail: <a href="mailto:info@agenticit.ch">info@agenticit.ch</a></p>
+ <h2>Betreiberin</h2><p><b>Global Sana AG</b><br>Schweiz<br>E-Mail: <a href="mailto:info@globalsana.ch">info@globalsana.ch</a><br>Web: <a href="https://vbv.gs-academy.ch">vbv.gs-academy.ch</a></p>
+ <h2>Inhaltlich verantwortlich</h2><p>AgenticIT GmbH, Sabir Rastoder<br>Schweiz (UID CHE-157.845.314)</p>
  </article>`;window.scrollTo(0,0);}
 function fehler(){view.innerHTML=`<article class="legal"><h1>Fehler melden</h1>
  <p>Etwas funktioniert nicht wie erwartet? Beschreibe kurz, was passiert ist und wo – wir kümmern uns darum.</p>
  <textarea id="fbText" rows="6" placeholder="Was ist passiert? Auf welcher Seite? Was hast du erwartet?" style="width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;resize:vertical;background:var(--panel)"></textarea>
- <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" type="button" onclick="meldeFehler()">Per E-Mail senden</button><a class="btn tonal" href="tel:+41762020136">Anrufen · 076 202 01 36</a></div>
- <p style="color:var(--muted);font-size:13px;margin-top:14px">Deine Meldung öffnet eine vorbereitete E-Mail an info@agenticit.ch. Alternativ ruf uns direkt an.</p>
+ <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" type="button" onclick="meldeFehler()">Per E-Mail senden</button><a class="btn tonal" href="tel:+41445015010">Anrufen · +41 44 501 50 10</a></div>
+ <p style="color:var(--muted);font-size:13px;margin-top:14px">Deine Meldung öffnet eine vorbereitete E-Mail an info@globalsana.ch. Alternativ ruf direkt an.</p>
  </article>`;window.scrollTo(0,0);}
-function meldeFehler(){var t=(document.getElementById('fbText')||{}).value||'';var ctx="\n\n---\nSeite: "+location.hash+"\nKonto: "+((typeof ME!=="undefined"&&ME.email)?ME.email:"");location.href="mailto:info@agenticit.ch?subject="+encodeURIComponent("Fehler melden – vbv.agenticit.ch")+"&body="+encodeURIComponent(t+ctx);}
+function meldeFehler(){var t=(document.getElementById('fbText')||{}).value||'';var ctx="\n\n---\nSeite: "+location.hash+"\nKonto: "+((typeof ME!=="undefined"&&ME.email)?ME.email:"");location.href="mailto:info@globalsana.ch?subject="+encodeURIComponent("Fehler melden – vbv.gs-academy.ch")+"&body="+encodeURIComponent(t+ctx);}
 var MEMO_TYPE_L={wunsch:'Wunsch',korrektur:'Korrektur',fehler:'Fehler',sonstiges:'Sonstiges'};
 function mdEscHtml(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 async function memosPage(){
@@ -8107,21 +8102,20 @@ function roadmap(){var done=["Interaktives Fallstudien-Üben mit Coach-Bewertung
  var next=["Native App (iOS & Android)","Gemeinsames Online-Lernen (Lerngruppen)","Mein Motivator","Download-Bereich: aktuelle Hilfsmittel für die Community","Mein Premium-Rechner","Vergleichs- & Analyse-Tool (Eingabe → Auswertung)","Mehrsprachig: Französisch & Italienisch","White-Label-Akademie (z. B. vbvakademie.deinefirma.ch)","Prüfungssimulation im echten Prüfungsmodus (Timer)","Team-Dashboard für Vorgesetzte + Learn Ranking (Badges & Streaks)"];
  var li=function(arr,ic,col){return arr.map(function(t){return '<div style="display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)"><span style="flex:none;color:'+col+';font-weight:800;font-size:15px">'+ic+'</span><span style="font-size:14.5px">'+t+'</span></div>';}).join("");};
  view.innerHTML=`<article class="legal"><h1>Roadmap</h1>
- <p>Wir entwickeln vbv.agenticit.ch laufend weiter – hier siehst du transparent, was zuletzt kam und was als Nächstes folgt.</p>
+ <p>Wir entwickeln die Lernplattform der Global Sana AG laufend weiter – hier siehst du transparent, was zuletzt kam und was als Nächstes folgt.</p>
  <h2>✅ Zuletzt umgesetzt</h2><div>${li(done,"✓","var(--ok)")}</div>
  <h2 style="margin-top:26px">🚀 Als Nächstes</h2><div>${li(next,"→","var(--accent)")}</div>
  <p style="color:var(--muted);font-size:13px;margin-top:22px">Wunsch oder Idee? <a onclick="go('fehler')" style="cursor:pointer;color:var(--accent);font-weight:700">Sag es uns</a> – wir priorisieren nach eurem Feedback.</p>
  </article>`;window.scrollTo(0,0);}
 function impressum(){view.innerHTML=`<article class="legal"><h1>Impressum</h1>
-  <h2>Betreiberin</h2><p><strong>AgenticIT GmbH</strong><br>Schweiz</p>
-  <h2>Vertreten durch</h2><p>Sabir Rastoder, CTO</p>
-  <h2>Kontakt</h2><p>E-Mail: info@agenticit.ch<br>Web: vbv.agenticit.ch</p>
-  <h2>Handelsregister</h2><p>UID: CHE-157.845.314</p>
-  <h2>Haftungsausschluss</h2><p>Die Inhalte von vbv.agenticit.ch dienen der Prüfungsvorbereitung und werden mit Sorgfalt erstellt. Eine Gewähr für Richtigkeit, Vollständigkeit und Aktualität wird nicht übernommen. vbv.agenticit.ch ersetzt keine offizielle Ausbildung oder Rechtsberatung.</p>
-  <h2>Unabhängigkeit</h2><p>vbv.agenticit.ch ist ein eigenständiges, privates Angebot von AgenticIT zur Prüfungsvorbereitung und steht in keiner Verbindung zum Berufsbildungsverband der Versicherungswirtschaft oder zu offiziellen Prüfungsstellen. Alle Inhalte sind eigenständig erstellt.</p>
-  <h2>Urheberrecht</h2><p>Sämtliche Inhalte auf vbv.agenticit.ch (Texte, Fragen, Fallstudien) sind Eigentum von AgenticIT und urheberrechtlich geschützt.</p></article>`;}
+  <h2>Betreiberin</h2><p><strong>Global Sana AG</strong><br>Schweiz</p>
+  <h2>Inhaltlich verantwortlich</h2><p>AgenticIT GmbH, Sabir Rastoder<br>Schweiz (UID CHE-157.845.314)</p>
+  <h2>Kontakt</h2><p>E-Mail: <a href="mailto:info@globalsana.ch">info@globalsana.ch</a><br>Web: <a href="https://vbv.gs-academy.ch">vbv.gs-academy.ch</a><br>Telefon: <a href="tel:+41445015010">+41 44 501 50 10</a></p>
+  <h2>Haftungsausschluss</h2><p>Die Inhalte von vbv.gs-academy.ch dienen der Prüfungsvorbereitung und werden mit Sorgfalt erstellt. Eine Gewähr für Richtigkeit, Vollständigkeit und Aktualität wird nicht übernommen. Die Lernplattform ersetzt keine offizielle Ausbildung oder Rechtsberatung.</p>
+  <h2>Unabhängigkeit</h2><p>vbv.gs-academy.ch ist ein eigenständiges Angebot der Global Sana AG zur Prüfungsvorbereitung und steht in keiner Verbindung zum Berufsbildungsverband der Versicherungswirtschaft oder zu offiziellen Prüfungsstellen.</p>
+  <h2>Urheberrecht</h2><p>Sämtliche Inhalte auf vbv.gs-academy.ch (Texte, Fragen, Fallstudien) sind Eigentum der Global Sana AG und urheberrechtlich geschützt.</p></article>`;}
 function datenschutz(){view.innerHTML=`<article class="legal"><h1>Datenschutzerklärung</h1>
-  <h2>1. Verantwortliche Stelle</h2><p>AgenticIT GmbH, Schweiz (UID CHE-157.845.314), vertreten durch Sabir Rastoder, CTO. Kontakt: info@agenticit.ch. Wir bearbeiten Personendaten nach dem revidierten Datenschutzgesetz (revDSG) und, soweit anwendbar, der DSGVO.</p>
+  <h2>1. Verantwortliche Stelle</h2><p>Global Sana AG, Schweiz. Kontakt: info@globalsana.ch. Technischer Betrieb und inhaltliche Verantwortung: AgenticIT GmbH, vertreten durch Sabir Rastoder (UID CHE-157.845.314). Wir bearbeiten Personendaten nach dem revidierten Datenschutzgesetz (revDSG) und, soweit anwendbar, der DSGVO.</p>
   <h2>2. Einwilligung (Cookie-Banner)</h2><p>Analyse- und Marketing-Dienste (siehe unten) werden erst geladen, nachdem du im Cookie-Banner zugestimmt hast. Deine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen oder über die Cookie-Einstellungen anpassen. Technisch notwendige Cookies benötigen keine Einwilligung.</p>
   <h2>3. Cookies und ähnliche Technologien</h2><p>Wir verwenden Cookies und vergleichbare Technologien (z. B. localStorage) in folgenden Kategorien:</p>
   <ul>
@@ -8137,8 +8131,8 @@ function datenschutz(){view.innerHTML=`<article class="legal"><h1>Datenschutzerk
   <h2>8. TikTok-Pixel</h2><p>Nach deiner Einwilligung setzen wir das TikTok-Pixel (TikTok Technology Ltd.) ein, um Kampagnen zu messen und zu optimieren. Dabei werden Ereignis- und Gerätedaten an TikTok übermittelt.</p>
   <h2>9. Zahlungsabwicklung (Stripe)</h2><p>Für kostenpflichtige Abos werden Zahlungen über Stripe abgewickelt; die dafür nötigen Daten (z. B. E-Mail, Zahlungs- und Abo-Status) werden an Stripe übermittelt. Vollständige Zahlungsmittel speichern wir nicht.</p>
   <h2>10. Übermittlung ins Ausland</h2><p>Einige Dienste (Google, Meta, TikTok, ggf. Hosting) können Daten in Länder ausserhalb der Schweiz/EU übermitteln, u. a. in die USA. Wir stützen solche Übermittlungen auf geeignete Garantien (z. B. Standardvertragsklauseln). Trotz solcher Massnahmen kann in einzelnen Ländern kein gleichwertiges Datenschutzniveau garantiert werden.</p>
-  <h2>11. Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit sowie das Recht, eine erteilte Einwilligung jederzeit zu widerrufen. Wende dich dafür an info@agenticit.ch.</p>
-  <h2>12. Kontakt</h2><p>Für Datenschutzanliegen: info@agenticit.ch.</p>
+  <h2>11. Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit sowie das Recht, eine erteilte Einwilligung jederzeit zu widerrufen. Wende dich dafür an info@globalsana.ch.</p>
+  <h2>12. Kontakt</h2><p>Für Datenschutzanliegen: info@globalsana.ch.</p>
 </article>`;}
 /* ── White-Label Brand + Admin Brand-Panel ───────────────────────────── */
 var BRAND=null;
@@ -8229,8 +8223,18 @@ function applyBrand(b, opts){
     }
   }
   if(b.name) document.title=b.name+' — Prüfungsvorbereitung';
+  var y=new Date().getFullYear();
   var foot=document.getElementById('footBrandLine');
-  if(foot&&b.footer) foot.textContent=b.footer;
+  if(foot) foot.innerHTML='&copy; '+y+' Global Sana AG';
+  var wm=document.getElementById('footWm');
+  if(wm&&b.name) wm.textContent=b.name;
+  var cl=document.getElementById('footClaim');
+  if(cl&&b.claim) cl.textContent=b.claim;
+  var adr=document.getElementById('footAdr');
+  if(adr){
+    var em=b.email||'info@globalsana.ch';
+    adr.innerHTML=(b.name||'Global Sana AG')+' · Schweiz<br><a href="mailto:'+em.replace(/"/g,'')+'">'+em.replace(/</g,'')+'</a>';
+  }
   brandMarkReady();
 }
 function loadBrand(){
