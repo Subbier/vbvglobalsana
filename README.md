@@ -4,7 +4,8 @@ Eigenständiges Projekt für **https://vbv.gs-academy.ch**
 (VBV-Prüfungsvorbereitung, White-Label Global Sana AG).
 
 Repo: https://github.com/Subbier/vbvglobalsana  
-Vercel: Redirect auf die Live-App (Express/Docker auf dem VPS).
+Live: **https://vbv.gs-academy.ch** (Azure Container Apps).  
+Übergabe / Betrieb: [docs/uebergabe.md](docs/uebergabe.md)
 
 ## Abgrenzung
 
@@ -33,8 +34,8 @@ npm start
 
 ## Deploy
 
-Der produktive Zielbetrieb ist Azure Container Apps. Das Image nutzt `/mnt/vbv`
-als persistenten Speicher (`PERSIST_ROOT=/mnt/vbv`) und erwartet dort die
-Unterordner `data`, `brand`, `tenants`, `content` und `audio`.
+Produktiv: Azure Container Apps (`vbv-app` in Resource Group `vbv-academy`).
+Persistenz: Azure Files unter `/mnt/vbv` (`PERSIST_ROOT=/mnt/vbv`), Share `vbvdata`
+am Konto `vbvgsfiles21`. Details, Inventar und Do-not-touch: [docs/uebergabe.md](docs/uebergabe.md).
 
-Der bisherige VPS bleibt bis zum geprüften DNS-Cutover als Rückfallziel bestehen.
+Der bisherige Host `vbvglobalsana.agenticit.ch` ist nur noch zeitlich begrenzter Rollback.
