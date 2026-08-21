@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Anmelden — Global Sana</title>
-<meta name="description" content="Lernplattform der Global Sana AG — Anmelden oder Konto erstellen.">
+<meta name="description" content="Lernplattform der Global Sana AG — Anmelden.">
 <link rel="canonical" href="https://vbv.gs-academy.ch/login.html">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1770B7">
@@ -131,7 +131,7 @@ h1,h2,h3{margin:0;letter-spacing:-.03em}
   content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
   background:linear-gradient(180deg,var(--primary),var(--accent));
 }
-.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);padding:6px;gap:4px}
+.tabs{display:none}
 .tab{
   border:0;background:transparent;color:var(--muted);font:inherit;font-weight:800;font-size:14px;
   padding:12px 10px;border-radius:14px;cursor:pointer;min-height:46px;
@@ -224,14 +224,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
         <span class="brand-text" id="topBrandText"><b id="topBrandName">Global Sana</b><small id="topBrandClaim">Lernplattform</small></span>
       </a>
       <span class="sp"></span>
-      <button type="button" class="nav-pill" id="navReg" data-tab="register">Konto erstellen</button>
     </header>
 
     <div class="stage">
       <div class="copy" id="loginCopy">
         <span class="eyebrow" id="loginEyebrow">Global Sana AG</span>
         <h1 id="loginTitle">Lernplattform für deine VBV-Prüfung</h1>
-        <p class="lead" id="loginLead">Klar strukturiert, mobil nutzbar und mit persönlichem Coach — für dich und dein Team.</p>
+        <p class="lead" id="loginLead">Klar strukturiert, mobil nutzbar und mit persönlichem Coach.</p>
 
         <div class="features" id="loginFeatures">
           <section class="feature" id="loginSec1">
@@ -263,14 +262,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
         <ul class="highlights" id="loginPoints">
           <li>Kurze Lektionen &amp; Übungen</li>
           <li>Nullserien wie in der Prüfung</li>
-          <li>Für Firmen &amp; Mitarbeitende</li>
         </ul>
       </div>
 
       <aside class="auth" aria-label="Zugang">
         <div class="tabs" role="tablist" aria-label="Zugang wählen">
           <button type="button" class="tab" role="tab" id="tabLogin" aria-controls="panelLogin" aria-selected="true" data-tab="login">Anmelden</button>
-          <button type="button" class="tab" role="tab" id="tabRegister" aria-controls="panelRegister" aria-selected="false" data-tab="register">Registrieren</button>
+          <button type="button" class="tab" role="tab" id="tabRegister" aria-controls="panelRegister" aria-selected="false" data-tab="register" hidden>Registrieren</button>
         </div>
 
         <div class="panel active" id="panelLogin" role="tabpanel" aria-labelledby="tabLogin">
@@ -282,7 +280,6 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
           <input id="pw" type="password" autocomplete="current-password" placeholder="Passwort" enterkeyhint="go">
           <button class="go" id="go" type="button">Anmelden</button>
           <div class="err" id="err" role="alert"></div>
-          <div class="alt">Noch kein Konto? <button type="button" data-tab="register">Jetzt registrieren</button></div>
         </div>
 
         <div class="panel" id="panelRegister" role="tabpanel" aria-labelledby="tabRegister" hidden>
@@ -323,14 +320,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:r
       <span><i>CH</i> Schweizer Server</span>
       <span><i>DSG</i> Datenschutz</span>
       <span><i>SSL</i> Verschlüsselt</span>
-      <span id="trustInvite"><i>✓</i> Sicherer Zugang</span>
+      <span id="trustInvite" hidden></span>
     </div>
   </div>
 </div>
 
 <footer>
   <div class="fin">
-    <span class="brandf" id="footBrand">Global Sana</span>
     <span id="footLine">© <span id="yr"></span> Global Sana AG · Umsetzung <a href="https://agenticit.ch" target="_blank" rel="noopener">AgenticIT</a></span>
     <a href="/agb.html">AGB</a>
     <a href="/datenschutz.html">Datenschutz</a>
@@ -398,9 +394,7 @@ function setTxt(id, text){
   el.hidden = false;
   el.textContent = t;
 }
-function applyLoginCopy(b){
-  if(!b) return;
-  setTxt('loginEyebrow', b.login_eyebrow || b.name || '');
+  applyLoginCopy(b);
   var title = document.getElementById('loginTitle');
   if(title && (b.login_title || b.login_emphasis)){
     var main = String(b.login_title || '').trim();
@@ -413,11 +407,11 @@ function applyLoginCopy(b){
       title.appendChild(emEl);
     }
   }
-  setTxt('loginLead', b.login_lead);
+  setTxt('loginLead', String(b.login_lead || '').replace(/\s*[—–-]\s*für dich und dein Team\.?/gi, '').trim());
   setFeature('loginSec1', 'loginH21', 'loginP1', b.login_h2_1, b.login_p1);
   setFeature('loginSec2', 'loginH22', 'loginP2', b.login_h2_2, b.login_p2);
   setFeature('loginSec3', 'loginH23', 'loginP3', b.login_h2_3, b.login_p3);
-  setHighlights('loginPoints', b.login_points);
+  setHighlights('loginPoints', String(b.login_points || '').split('|').map(function(x){ return x.trim(); }).filter(function(x){ return x && !/für firmen/i.test(x); }).join('|'));
   var og = document.querySelector('meta[property="og:description"]');
   var desc = document.querySelector('meta[name="description"]');
   var d = (b.login_lead || b.login_title || ('Lernplattform von ' + (b.name || ''))).slice(0, 160);
@@ -454,8 +448,6 @@ function paintBrand(b){
     if(og) og.setAttribute('content', 'Anmelden — ' + b.name);
     var nm = document.getElementById('topBrandName');
     if(nm) nm.textContent = b.name;
-    var fb = document.getElementById('footBrand');
-    if(fb) fb.textContent = b.name;
   }
   if(b.claim){
     var cl = document.getElementById('topBrandClaim');
@@ -597,18 +589,14 @@ document.getElementById('regPw').addEventListener('keydown', function(e){ if(e.k
 
   var note = document.getElementById('inviteNote');
   var wrap = document.getElementById('inviteFieldWrap');
-  var trust = document.getElementById('trustInvite');
   if(INVITE_ONLY){
     note.hidden = false;
     wrap.hidden = false;
-    if(trust) trust.innerHTML = '<i>✓</i> Nur per Einladung';
     document.getElementById('regSub').textContent = 'Mitarbeitende mit Einladungscode — Firmen erhalten die Links von Global Sana.';
   } else {
     note.hidden = true;
     wrap.hidden = true;
-    if(trust) trust.innerHTML = '<i>✓</i> Offene Registrierung';
   }
-  if(params.get('tab') === 'register' || location.hash === '#register') showTab('register');
   document.body.setAttribute('data-ready', '1');
 })();
 
